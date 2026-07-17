@@ -1,0 +1,128 @@
+<p class="lede">A venture fund reports a handful of numbers, and every one of them is a compression of a decade of decisions into a single figure. Learn to read the five that matter — IRR, MOIC, TVPI, DPI, RVPI — and you can tell in seconds whether a fund is genuinely returning money or merely telling a good story about paper it still holds. Confuse them, and you will mistake optimism for cash.</p>
+
+<h3>THE FIVE NUMBERS</h3>
+
+<p>Every performance metric answers a version of the same question — <em>what did we get back relative to what we put in?</em> — but each frames it differently. The inputs are always the same three streams: <strong>paid-in capital</strong> (cash LPs have actually wired to the fund, also called contributions or drawdowns), <strong>distributions</strong> (cash the fund has returned to LPs from exits), and <strong>NAV</strong> or <strong>residual value</strong> (the fund's own estimate of what its still-held positions are worth today).</p>
+
+<ul>
+<li><strong>MOIC</strong> — Multiple on Invested Capital. Total value created divided by the capital actually deployed <em>into deals</em>. Often quoted at the individual-deal level ("we did 8x on that one"). At the deal level MOIC ignores fees entirely.</li>
+<li><strong>TVPI</strong> — Total Value to Paid-In. (Distributions + residual NAV) ÷ paid-in capital. The broadest measure of a fund's total value at any moment, blending realised cash and unrealised markups.</li>
+<li><strong>DPI</strong> — Distributions to Paid-In. Cumulative distributions ÷ paid-in capital. Pure realised cash-on-cash: money returned versus money called. Also called the <em>realisation multiple</em>.</li>
+<li><strong>RVPI</strong> — Residual Value to Paid-In. Current NAV ÷ paid-in capital. The unrealised half of the picture — paper value not yet turned into cash.</li>
+<li><strong>IRR</strong> — Internal Rate of Return. The annualised, time-weighted-for-cash discount rate that sets the net present value of all cash flows (plus terminal NAV) to zero. The only metric that accounts for <em>when</em> money moved, not just how much.</li>
+</ul>
+
+<p>MOIC, TVPI, DPI and RVPI are all <strong>multiples</strong> — dimensionless ratios like 2.4x. IRR is a <strong>rate</strong> — a percentage per year. That distinction is the source of most of the mischief that follows. <a href="https://carta.com/learn/private-funds/management/fund-performance/">Carta's fund-performance primer</a> and <a href="https://www.investeurope.eu/investor-reporting-guidelines/performance-measurement-and-reporting/">Invest Europe's Investor Reporting Guidelines</a> (the EU/UK reference standard) both treat these five as the canonical set.</p>
+
+<h3>HOW THEY FIT TOGETHER</h3>
+
+<p>The single most useful identity in fund reporting is:</p>
+
+<p><strong>TVPI = DPI + RVPI</strong></p>
+
+<p>Total value is realised value plus unrealised value. That is all this says — but it is diagnostic. A fund with TVPI 3.0x made of DPI 2.4x + RVPI 0.6x has already returned most of its value in cash. A fund with the identical TVPI 3.0x made of DPI 0.2x + RVPI 2.8x has returned almost nothing and is asking you to believe its own valuations. Same headline multiple; wildly different truth. Always decompose TVPI before you react to it.</p>
+
+<p>MOIC and TVPI are close cousins and often used loosely as synonyms, but they differ on the denominator: TVPI divides by <em>paid-in capital</em> (which includes fees and expenses), while deal-level MOIC divides by capital <em>invested in the company</em>. Because roughly 15–20% of a fund's called capital is consumed by management fees and expenses rather than deployed, gross deal MOIC is structurally higher than net fund TVPI. Two numbers, two denominators — never compare one fund's MOIC to another's TVPI.</p>
+
+<h3>GROSS VERSUS NET</h3>
+
+<p>Every multiple and rate exists in two versions, and the gap between them is where LPs live.</p>
+
+<p><strong>Gross</strong> figures measure the performance of the <em>investments</em> — before the GP's management fee (typically 2% of committed capital per year) and before <strong>carried interest</strong> (typically 20% of profits above a return of capital, sometimes above a hurdle). <strong>Net</strong> figures measure what the <em>LP</em> actually receives, after both. A fund can report a gross MOIC of 3.5x and a net TVPI of 2.6x; the fee-and-carry wedge ate the difference.</p>
+
+<p>The rule: when a GP quotes a number without saying which, assume it is the flattering one and ask. LPs are judged on net. Benchmarks like <a href="https://www.cambridgeassociates.com/insight/us-pe-vc-benchmark-commentary-first-half-2025/">Cambridge Associates' pooled indices</a> are reported <em>net</em> of fees, expenses and carry precisely so that LP-relevant comparisons are apples-to-apples.</p>
+
+<h3>WHY IRR FLATTERS — AND HOW IT IS GAMED</h3>
+
+<p>IRR is the most cited and least trustworthy venture metric. Three structural features make it flatter early-stage funds and make it manipulable.</p>
+
+<p><strong>1. IRR is exquisitely sensitive to timing.</strong> Because it is an annualised rate, a given multiple achieved <em>fast</em> produces a spectacular IRR, while the same multiple achieved <em>slowly</em> produces a modest one. A 3x return in 2 years is a ~73% IRR; the identical 3x over 10 years is ~12%. Early-stage funds that get one quick markup or one fast exit can post triple-digit IRRs on tiny amounts of realised value — a number that says almost nothing about the fund's eventual size of outcome.</p>
+
+<p><strong>2. IRR assumes reinvestment at the IRR itself.</strong> The maths implicitly assumes every distribution is reinvested at the same high rate — rarely true, which inflates the figure for high-performing early periods.</p>
+
+<p><strong>3. IRR can be engineered with a subscription line.</strong> Modern funds increasingly use a <strong>subscription credit facility</strong> — a bank line secured against LPs' uncalled commitments — to fund deals first and call capital from LPs months later. Because IRR measures return on <em>capital actually outstanding to LPs</em>, delaying the call shortens the time LP money is at work and mechanically lifts IRR, while leaving TVPI, DPI and MOIC completely unchanged (the same cash eventually moves; only the clock changed). This is the cleanest example of an IRR that improves without any real improvement in performance. When you see a strong IRR next to an unremarkable TVPI, suspect timing effects — a subscription line, an early markup, or a quick partial exit — rather than genuine outperformance.</p>
+
+<h3>DPI: THE HONEST NUMBER</h3>
+
+<p>DPI is the metric that cannot be dressed up. NAV is an estimate; the GP marks its own portfolio, and in venture those marks are frequently the price of the last funding round — which may be stale, inflated, or set by a friendly co-investor. RVPI and (through it) TVPI and IRR all inherit that estimation risk. DPI does not. Distributions are wires that either happened or did not. As the saying on LP desks goes, "you can't eat TVPI" — you can only spend DPI.</p>
+
+<p>This is why sophisticated LPs increasingly anchor on DPI, especially for older vintages where the fund has had time to realise. A fund eight years in with DPI 0.3x and RVPI 2.5x is carrying a mountain of unproven paper; the market downturns of 2022–2024 turned many such markups into down-rounds and write-offs, collapsing celebrated TVPIs. DPI is the metric that survives contact with reality.</p>
+
+<h3>THE J-CURVE</h3>
+
+<p>Plot a fund's net value over its life and you get a <strong>J</strong>: it dips below the starting line before rising. In the early years, capital is called and fees are charged, but no company has exited and few have marked up — so paid-in exceeds value, TVPI sits below 1.0x, and net IRR is negative. As winners emerge, mark up, and eventually exit, the curve climbs and (in a good fund) finishes well above the line. <a href="https://avc.com/2006/02/the_j_curve/">Fred Wilson's classic AVC note</a> describes this as the standard shape of value creation in venture and private equity.</p>
+
+<p>The J-curve is why you must never judge a fund by its first few years. Bad deals reveal themselves early (write-downs are quick); good deals take years to compound. A vintage-2024 fund showing TVPI 0.8x in 2026 is not failing — it is in the trough. The metrics only become meaningful as the fund matures, which is exactly why benchmarking is done by <em>vintage year</em>.</p>
+
+<div class="callout"><div class="cl">▸ Worked example</div><p>A £100m fund. It draws capital over four years, returns cash in three tranches, and finishes with some paper still on the books. All figures are net to LPs.</p></div>
+
+<div class="tblwrap"><table class="dt">
+<thead><tr><th>Year</th><th>Capital called (£m)</th><th>Distribution (£m)</th><th>Cumulative paid-in</th><th>Cumulative distributed</th><th>NAV at year-end (£m)</th></tr></thead>
+<tbody>
+<tr><td>0</td><td>25</td><td>—</td><td>25</td><td>0</td><td>23</td></tr>
+<tr><td>1</td><td>25</td><td>—</td><td>50</td><td>0</td><td>44</td></tr>
+<tr><td>2</td><td>25</td><td>—</td><td>75</td><td>0</td><td>66</td></tr>
+<tr><td>3</td><td>25</td><td>—</td><td>100</td><td>0</td><td>80</td></tr>
+<tr><td>6</td><td>—</td><td>20</td><td>100</td><td>20</td><td>140</td></tr>
+<tr><td>8</td><td>—</td><td>120</td><td>100</td><td>140</td><td>90</td></tr>
+<tr><td>10</td><td>—</td><td>100</td><td>100</td><td>240</td><td>60</td></tr>
+</tbody>
+</table></div>
+
+<p><strong>Read the trough first.</strong> At year 3, all £100m has been called, nothing has come back, and NAV is £80m — below cost, because ~£20m has gone to fees and a couple of early positions were written down. So:</p>
+<ul>
+<li>DPI = 0 ÷ 100 = <strong>0.00x</strong></li>
+<li>RVPI = 80 ÷ 100 = <strong>0.80x</strong></li>
+<li>TVPI = 0.00 + 0.80 = <strong>0.80x</strong> (below 1.0x — the bottom of the J-curve)</li>
+</ul>
+
+<p><strong>Now read the finish, at year 10:</strong></p>
+<ul>
+<li>Paid-in = £100m. Cumulative distributions = £240m. Residual NAV = £60m.</li>
+<li>DPI = 240 ÷ 100 = <strong>2.40x</strong> — cash actually returned is 2.4× the cash called.</li>
+<li>RVPI = 60 ÷ 100 = <strong>0.60x</strong> — paper still held.</li>
+<li>TVPI = 2.40 + 0.60 = <strong>3.00x</strong> — and note the identity holds exactly.</li>
+</ul>
+
+<p><strong>The IRR intuition.</strong> Treat the terminal £60m NAV as if distributed at year 10, giving a net cash-flow stream of −25, −25, −25, −25 (years 0–3), then +20 (yr 6), +120 (yr 8), +160 (yr 10). Solving for the rate that zeroes the NPV of this stream gives a net IRR of roughly <strong>16%</strong>. (At a 15% discount rate the NPV is about +£5.4m; at 17% it is about −£5.0m, so the crossing sits near 16%.)</p>
+
+<p><strong>What is "real" here.</strong> Of the 3.00x total value, 2.40x is banked cash (DPI) and only 0.60x is still an estimate (RVPI) — a healthy, mostly-realised fund. The ~16% IRR is respectable but far below what the same 3.0x would have shown had the exits come sooner: pull the £120m year-8 distribution forward to year 5 and the IRR jumps past 20%, with TVPI, DPI and MOIC totally unchanged. That single counterfactual is the whole lesson — <em>the multiples measure how much, the IRR measures how fast, and only cash (DPI) is beyond dispute.</em></p>
+
+<h3>BENCHMARKING: VINTAGE-YEAR QUARTILES</h3>
+
+<p>An absolute multiple is meaningless without context: a 2.0x from a 2012 vintage (a decade to work, into a huge bull market) is unremarkable; a 2.0x from a 2020 vintage might be exceptional. So performance is benchmarked against the <strong>vintage year</strong> — the year the fund began investing — and ranked into <strong>quartiles</strong> against peers of the same vintage. "Top-quartile" is the industry's shorthand for genuine outperformance.</p>
+
+<p>Data providers — <a href="https://www.cambridgeassociates.com/insight/us-pe-vc-benchmark-commentary-first-half-2025/">Cambridge Associates</a>, PitchBook, Preqin — publish pooled net returns and quartile breakpoints by vintage. As rough, illustrative orders of magnitude for a mature US venture vintage: a top-quartile net TVPI often sits around 2.5x or higher and net IRR around 20%+, while the median lands closer to 1.5–1.8x TVPI and low-double-digit IRR. Breakpoints shift materially by vintage and provider, so always cite the specific benchmark and date rather than a folk figure. The methodology matters too: Cambridge builds its index from GP-reported audited financials, net of fees and carry, capitalisation-weighted by vintage — so read the methodology note before trusting any headline.</p>
+
+<div class="tblwrap"><table class="dt">
+<thead><tr><th>Metric</th><th>What it captures</th><th>Estimate or fact?</th><th>Gameable?</th></tr></thead>
+<tbody>
+<tr><td>DPI</td><td>Realised cash returned</td><td>Fact (wires)</td><td>Very hard</td></tr>
+<tr><td>RVPI</td><td>Unrealised paper value</td><td>Estimate (marks)</td><td>Yes — via valuations</td></tr>
+<tr><td>TVPI / MOIC</td><td>Total value per £ in</td><td>Part fact, part estimate</td><td>Via the RVPI half</td></tr>
+<tr><td>IRR</td><td>Annualised, timing-weighted return</td><td>Estimate (uses NAV + timing)</td><td>Yes — timing, sub-lines</td></tr>
+</tbody>
+</table></div>
+
+<h3>WHAT LPS ACTUALLY JUDGE</h3>
+
+<p>Experienced LPs read the five numbers as a system, not a leaderboard:</p>
+<ol>
+<li><strong>DPI for maturity.</strong> For funds past year ~6, has real cash come back? DPI is the anti-spin metric and increasingly the one that decides re-ups.</li>
+<li><strong>TVPI decomposed.</strong> Not the headline — the DPI/RVPI split. High TVPI carried entirely by RVPI is a promissory note, not a track record.</li>
+<li><strong>Net, always.</strong> After fees and carry, benchmarked against the correct vintage quartile.</li>
+<li><strong>IRR with suspicion.</strong> Cross-checked against TVPI. A strong IRR beside a weak multiple signals timing effects (early markups, quick partials, subscription lines), not durable skill.</li>
+<li><strong>Consistency across funds.</strong> One top-quartile fund can be luck; three across different vintages is a pattern. This is why standards bodies like <a href="https://ilpa.org/reporting-template/">ILPA</a> push for uniform reporting templates — so LPs can compare like with like rather than each GP's preferred framing.</li>
+</ol>
+
+<p>The through-line: multiples tell you <em>how much</em>, IRR tells you <em>how fast</em>, and the DPI/RVPI split tells you <em>how much of it is real</em>. Master reading the three together and you cannot be sold a paper story dressed up as a cash record.</p>
+
+<h3>Further reading</h3>
+<ul class="reflist">
+<li><span class="name"><a href="https://carta.com/learn/private-funds/management/fund-performance/">Carta — Fund performance metrics</a></span><span class="desc">Clear, worked definitions of TVPI, DPI, RVPI, IRR and MOIC with formulas, plus deep-dive pages per metric.</span></li>
+<li><span class="name"><a href="https://www.investeurope.eu/investor-reporting-guidelines/performance-measurement-and-reporting/">Invest Europe — Performance Measurement & Reporting</a></span><span class="desc">The EU/UK reference standard for how GPs should define and report gross vs net IRR and multiples to LPs.</span></li>
+<li><span class="name"><a href="https://ilpa.org/reporting-template/">ILPA — Reporting Template</a></span><span class="desc">The LP-driven standard for uniform fee, expense and performance reporting; explains what LPs demand to see.</span></li>
+<li><span class="name"><a href="https://www.cambridgeassociates.com/insight/us-pe-vc-benchmark-commentary-first-half-2025/">Cambridge Associates — US PE/VC Benchmark Commentary</a></span><span class="desc">Canonical net-of-fees pooled returns and vintage-year context for benchmarking a fund against its peers.</span></li>
+<li><span class="name"><a href="https://avc.com/2006/02/the_j_curve/">Fred Wilson (AVC) — The J Curve</a></span><span class="desc">Short primer from a leading GP on why early fund metrics dip before they rise.</span></li>
+<li><span class="name"><a href="https://carta.com/learn/private-funds/management/fund-performance/rvpi/">Carta — RVPI explained</a></span><span class="desc">Focused treatment of the unrealised half of TVPI and why interim paper value needs scepticism.</span></li>
+</ul>

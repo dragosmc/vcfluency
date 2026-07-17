@@ -1,16 +1,30 @@
 # VC Fluency
 
-A free, self-guided 12-week plan for building end-to-end fluency in venture capital — fund economics, portfolio math, cap tables, term sheets, sourcing, diligence, valuation, and exits — learned by building.
+A free, self-guided **handbook** to venture capital — fund economics, portfolio math, returns metrics, funding stages, instruments, cap tables, term sheets, sourcing, diligence, valuation, exits, and the LP world — explained from first principles, with worked numerical examples and references.
 
 Live at **https://vcfluency.com** · hosted on GitHub Pages.
 
 ## What this is
 
-A single self-contained static page: `index.html` with inline CSS/JS. Fonts load from Google Fonts CDN. No build step, no dependencies, no framework.
+A single self-contained static page: `index.html` with inline CSS/JS. Fonts load from Google Fonts CDN. No build step to serve, no dependencies, no framework.
 
-- **Design:** dark field-manual theme; Fraunces (display) / Inter (body) / JetBrains Mono (utility); a phase-banded 12-week track as the primary navigation.
-- **Routing:** client-side hash routing — `#w1`…`#w12`, `#passive`, `#rhythm`, `#capstone` — with back/forward support and shareable deep links.
+- **Design:** dark field-manual theme; Fraunces (display) / Inter (body) / JetBrains Mono (utility); a phase-banded track of twelve numbered chapters as the primary navigation.
+- **Structure:** a topic handbook in four parts — *The Machine* (how a fund makes money), *The Deal* (instruments & mechanics), *The Craft* (source, judge, value, exit), and *The Ecosystem* (who funds the funders). Read front to back or jump to any chapter.
+- **Routing:** client-side hash routing on slug routes — `#fund-economics`, `#portfolio-construction`, `#returns-metrics`, `#funding-stages`, `#instruments`, `#cap-tables`, `#term-sheets`, `#sourcing`, `#diligence`, `#valuation`, `#exits`, `#lp-world` (plus `#start` for the overview) — with back/forward support and shareable deep links.
+- **References:** every chapter cites authoritative sources inline and closes with a "Further reading" list. UK/EU specifics (SEIS/EIS, ASAs, the British Business Bank, BVCA) are called out where they differ from the US default.
 - **Accessibility:** responsive to mobile, visible keyboard focus, `prefers-reduced-motion` respected.
+
+## Editing the content
+
+Chapter prose lives in `chapters/<slug>.html` — one raw HTML fragment per chapter. `index.html` embeds each fragment inside a `<template id="tpl-<slug>">` block; the router clones the matching template into the page on navigation.
+
+To rebuild `index.html` after editing a chapter fragment:
+
+```bash
+python3 build.py
+```
+
+The build validates each fragment and inlines all twelve into `index.html`. The deployed site remains a single self-contained file.
 
 ## Deploy (GitHub Pages)
 
@@ -24,7 +38,6 @@ In GoDaddy → your domain → **Manage DNS**, add:
 
 - **A** record, host `@` → GitHub Pages IPs (four records). Copy the current IPs from GitHub's official docs, "Managing a custom domain for your GitHub Pages site" — that page is the source of truth. As of writing they are `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`.
 - **CNAME** record, host `www` → `dragosmc.github.io`
-- *(Optional)* a domain-verification `TXT` record if GitHub offers one, to prevent takeover.
 
 DNS propagation takes minutes to a few hours. Once the custom domain verifies in the Pages settings, tick **Enforce HTTPS**.
 

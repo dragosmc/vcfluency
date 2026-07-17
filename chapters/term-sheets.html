@@ -1,0 +1,109 @@
+<p class="lede">A term sheet is the two-page document where a venture financing is actually decided. The long-form legal agreements that follow — the shareholders' agreement, the articles, the subscription agreement — mostly just render its bullet points into enforceable prose. Master the term sheet and you can read any deal; miss a clause here and you will feel it years later at exit, when the money is finally divided and it is far too late to renegotiate.</p>
+
+<h3>WHAT A TERM SHEET IS</h3>
+
+<p>A term sheet is a short summary of the proposed terms on which an investor will put money into a company. Its defining legal feature is that <strong>it is mostly non-binding</strong>. Signing it does not commit either side to complete the deal. It is a statement of intent that frames the negotiation and instructs the lawyers who draft the real documents.</p>
+
+<p>"Mostly" is the load-bearing word. A handful of clauses <em>are</em> binding even though the rest is not, and they are always spelled out as such: the <strong>no-shop / exclusivity</strong> clause, the <strong>confidentiality</strong> clause, and usually <strong>governing law and costs</strong>. Everything else — valuation, preferences, board seats — is a good-faith outline. This asymmetry matters: the binding parts overwhelmingly protect the investor, while the economics that protect the founder remain provisional until closing.</p>
+
+<p>Every term on the sheet resolves into one of two dimensions. <strong>Economics</strong> govern who gets how much money, and when — valuation, the option pool, liquidation preferences, anti-dilution, pro-rata rights. <strong>Control</strong> governs who gets to decide things — board composition, protective provisions (veto rights), drag-along, and founder vesting. A deal can be generous on economics and brutal on control, or vice versa. Reading a term sheet well means sorting each line into the right bucket and asking, for each, <em>who does this favour, and when does it bite?</em></p>
+
+<p>The market has largely standardised these documents. In the US the canonical reference is the <a href="https://nvca.org/model-legal-documents/">NVCA model legal documents</a>; in the UK it is the <a href="https://www.ukprivatecapital.co.uk/policy/industry-guidance-standardised-documents/model-documents-for-early-stage-investments.html">BVCA / UK Private Capital model documents</a>, whose "Summary of Terms" is the British term-sheet equivalent. At the earliest stage, many rounds skip the priced term sheet entirely and use a <a href="https://www.ycombinator.com/documents">Y Combinator SAFE</a> or a convertible note, which defer these questions to the next priced round.</p>
+
+<h3>LIQUIDATION PREFERENCE — THE MOST IMPORTANT ECONOMIC TERM</h3>
+
+<p>The <strong>liquidation preference</strong> determines the order and amount in which people are paid when the company has a "liquidity event" — a sale, merger, or wind-down. Note the VC-specific meaning: as Brad Feld emphasises in his <a href="https://www.feld.com/archives/2005/01/term-sheet-liquidation-preference/">term-sheet series</a>, "liquidation" here means <em>any</em> exit, not just bankruptcy. It is the single term that most reshapes who gets what, and it is where founders lose the most value without noticing.</p>
+
+<p>It has three moving parts:</p>
+
+<ul>
+<li><strong>The multiple</strong> — how many times their money the preferred shareholders get back before anyone else. <strong>1x</strong> (their money back) is standard and founder-reasonable. <strong>2x or 3x</strong> multiples appear in aggressive or distressed rounds and heavily favour the investor.</li>
+<li><strong>Participating vs non-participating</strong> — whether, after taking the preference off the top, the investor <em>also</em> shares in the remaining proceeds alongside common shareholders.</li>
+<li><strong>The cap</strong> — a ceiling on total return for participating preferred (e.g. participation stops once the investor has made 3x), which softens participation.</li>
+</ul>
+
+<p><strong>Non-participating</strong> preferred forces a choice: at exit the investor takes <em>either</em> the preference <em>or</em> converts to common and takes their ownership percentage — whichever is greater, but not both. <strong>Participating</strong> preferred ("double dip") takes the preference <em>and then also</em> the ownership percentage of what is left. 1x non-participating is the founder-friendly market standard in strong rounds; participating preferred tilts every outcome toward the investor and bites hardest at mediocre exits.</p>
+
+<h3>WORKED EXAMPLE — PARTICIPATING VS NON-PARTICIPATING</h3>
+
+<p>Take a clean cap table. An investor puts in <strong>£2m for 20%</strong> of the company, at a £10m post-money valuation. Founders and employees hold the other <strong>80%</strong>. Now the company sells — not for a fortune, but for <strong>£8m</strong>. This is the mediocre exit that reveals what the preference actually does. (Assume a simple 1x preference and ignore the option pool for clarity.)</p>
+
+<p><strong>1x non-participating.</strong> The investor compares two paths. Take the preference: £2m. Or convert to common and take 20% of £8m: £1.6m. £2m is greater, so they take the £2m preference and stop. <strong>Founders receive the remaining £6m.</strong> The investor would only convert to common once 20% of the exit exceeds £2m — i.e. above a £10m sale. Below that, the preference is worth more; above it, converting is.</p>
+
+<p><strong>1x participating.</strong> The investor takes their £2m preference off the top <em>first</em>. That leaves £6m, which is shared pro-rata. The investor's 20% of that £6m is a further £1.2m. Their total is <strong>£3.2m</strong>, and <strong>founders receive £4.8m</strong>. Same company, same price, same 20% stake — but participation has moved £1.2m from the founders' pockets to the investor's.</p>
+
+<div class="tblwrap"><table class="dt"><thead><tr><th>Term (£2m in, 20% stake)</th><th>Exit at £8m — investor / founders</th><th>Exit at £30m — investor / founders</th></tr></thead><tbody>
+<tr><td>1x non-participating</td><td>£2.0m / £6.0m</td><td>£6.0m / £24.0m</td></tr>
+<tr><td>1x participating (uncapped)</td><td>£3.2m / £4.8m</td><td>£7.6m / £22.4m</td></tr>
+<tr><td>1x participating, 2x cap</td><td>£3.2m / £4.8m</td><td>£6.0m / £24.0m</td></tr>
+</tbody></table></div>
+
+<p>Read the £30m column to see two further mechanics. First, non-participating preferred simply <strong>converts to common</strong> once the company does well — 20% of £30m is £6m, far more than the £2m preference, so the investor abandons the preference. Second, the <strong>cap</strong> forces a conversion: a 2x-capped investor is limited to £4m of participation, but converting to common yields £6m, so they convert and the cap effectively neutralises participation on the upside. This is exactly why founders who cannot avoid participation should fight hard for a low cap — it turns participating preferred back into ordinary preferred whenever the outcome is good.</p>
+
+<div class="callout"><div class="cl">▸ Watch out</div><p>Preferences <strong>stack</strong> across rounds. By Series C there may be three layers of preference sitting ahead of common. In a modest exit — the most common outcome in venture — the preference stack can consume the entire sale price, leaving founders and employees with nothing while investors are made whole. Always model your cap table against a <em>disappointing</em> exit, not just the dream one.</p></div>
+
+<h3>ANTI-DILUTION PROTECTION</h3>
+
+<p><strong>Anti-dilution</strong> protects an investor if the company later raises money at a <em>lower</em> price per share than they paid — a "down round". It adjusts the rate at which their preferred shares convert into common, effectively handing them extra shares for free to compensate for the drop. It only bites in a down round; in flat or up rounds it never triggers. Feld's <a href="https://feld.com/archives/2005/03/term-sheet-anti-dilution/">anti-dilution post</a> lays out the two flavours.</p>
+
+<ul>
+<li><strong>Full ratchet</strong> — the investor's conversion price is reset all the way down to the new, lower price, <em>regardless of how few shares were issued at that price</em>. Even a tiny down-round issuance re-prices their entire holding. This is punishing to founders and other common holders, who absorb the dilution. Investor-favourable and increasingly rare outside distressed deals.</li>
+<li><strong>Broad-based weighted average</strong> — the conversion price is adjusted only <em>partially</em>, weighted by how many shares were issued at the low price relative to the total shares outstanding. "Broad-based" means the denominator includes options and convertibles, which dilutes the adjustment and makes it gentler on founders. This is the market standard and the reasonable middle ground.</li>
+</ul>
+
+<p>The difference is large. If a company with millions of shares issues a small down-round tranche, full ratchet can re-price the entire earlier round as though it had all been sold at the low price; weighted average barely moves the needle. Founders should treat "broad-based weighted average" as the default and "full ratchet" as a red flag worth escalating.</p>
+
+<h3>PRO-RATA RIGHTS</h3>
+
+<p><strong>Pro-rata rights</strong> (called <strong>pre-emption rights</strong> in UK usage) give an existing investor the right — not the obligation — to invest in future rounds to maintain their ownership percentage. If they own 20% and you raise a new round, they may buy 20% of the new shares before outsiders are offered any. This favours the investor: it lets winners double down on their best companies and is one of the main ways venture funds generate returns. It matters to founders when a fund insists on a <em>super pro-rata</em> right (more than their percentage), which can crowd out new lead investors in the next round and complicate fundraising. In the UK, statutory pre-emption rights exist by default under the Companies Act and are usually modified by the articles and shareholders' agreement.</p>
+
+<h3>BOARD COMPOSITION AND CONTROL</h3>
+
+<p>The <strong>board of directors</strong> is where real operational control lives — it hires and fires the CEO, approves budgets, and signs off major decisions. Control of the company is not the same as owning most of the shares; a founder can own 70% and still lose control of the board. Term sheets specify board size and who appoints each seat. A common early-stage structure is a <strong>3-person board</strong>: one founder/common director, one investor director, and one mutually-agreed independent director who holds the swing vote. A <strong>2-2-1</strong> structure appears at Series A.</p>
+
+<p>The tell is who controls the majority of seats. As long as founders (plus a friendly independent) hold the majority, they retain board control. Once investors control the board — often before they own a majority of the equity — they can, in the extreme, replace the founder-CEO. Founders should track board composition across rounds as carefully as they track dilution.</p>
+
+<h3>PROTECTIVE PROVISIONS / VETO RIGHTS</h3>
+
+<p><strong>Protective provisions</strong> are a list of actions the company cannot take without the consent of the preferred shareholders (or their director), regardless of the board vote. They are veto rights, not affirmative powers — investors cannot force actions, but they can block them. Typical items: selling the company, raising a new round, issuing senior stock, changing the articles, taking on significant debt, or changing the size of the board. In UK term sheets these appear as <strong>investor consent matters</strong> and, per <a href="https://seedlegals.com/resources/uk-term-sheet-explained/">SeedLegals</a>, are among the most hotly negotiated terms.</p>
+
+<p>These favour the investor and are reasonable in moderation — a minority investor legitimately wants to block a founder from, say, selling the company cheaply to a friend. They become a problem when the list is long enough to paralyse ordinary operating decisions, or when a small investor gains a veto over a sale that the majority wants. Founders should push to keep the list short and to set consent thresholds by <em>class</em> (a majority of preferred) rather than granting any single investor a personal veto.</p>
+
+<h3>DRAG-ALONG AND TAG-ALONG</h3>
+
+<p>These two clauses govern what happens when the company is sold and not everyone agrees.</p>
+
+<ul>
+<li><strong>Drag-along</strong> lets a defined majority (often a majority of shareholders, sometimes requiring investor consent) <em>force</em> the minority to sell on the same terms. It stops a small holdout from blocking a sale the majority wants. It favours whoever controls the drag threshold — usually the majority, so it can favour either founders or investors depending on the cap table. It matters because a badly-drafted drag can let investors force a sale that wipes out common holders while the preference stack pays the investors.</li>
+<li><strong>Tag-along</strong> (co-sale) is the mirror-image protection for the minority: if a major shareholder sells their stake, minority holders can "tag along" and sell a proportionate amount on the same terms. It favours minority and common holders, stopping founders or large investors from cashing out privately while leaving everyone else stranded.</li>
+</ul>
+
+<h3>THE OPTION POOL AND THE PRE-MONEY SHUFFLE</h3>
+
+<p>The <strong>option pool</strong> (or ESOP) is equity reserved for future employees. Its <em>size</em> is an economic term, and its placement in the valuation is one of the most common ways founders are quietly diluted — the "pre-money shuffle".</p>
+
+<p>The trick is this: investors insist the new option pool be created <em>out of the pre-money valuation</em>, before their money goes in. Suppose you agree an £8m pre-money and a £2m investment (£10m post, investor gets 20%). Now the investor requires a fresh 10% option pool. If it comes out of the pre-money, the founders' shares are diluted to make room for it, and the <em>effective</em> pre-money valuation drops. In practice the £8m headline pre-money now silently contains an £0.8m pool carved entirely from the founders — the real pre-money value attributable to founder shares is closer to £7.2m. The investor's 20% is untouched; the pool dilutes founders alone.</p>
+
+<div class="callout"><div class="cl">▸ Watch out</div><p>Negotiate the option pool as a <em>post-money</em> percentage, or size it to an actual hiring plan for the next 12–18 months rather than accepting a round "20%". Every point of pool taken from the pre-money is dilution borne entirely by founders and existing common holders — not by the incoming investor.</p></div>
+
+<h3>NO-SHOP / EXCLUSIVITY</h3>
+
+<p>The <strong>no-shop</strong> clause is one of the few <em>binding</em> terms. It bars the founder from soliciting or negotiating with other investors for a defined period — typically 30 to 60 days — while the lead investor completes due diligence. It squarely favours the investor: it takes the company off the market at exactly the moment its negotiating leverage is highest, and it prevents a competitive process that might drive up the valuation. Founders should keep the exclusivity window short (30 days), ensure it starts on signing and has a hard end date, and confirm there is no automatic extension. Never sign a term sheet you are not genuinely ready to close — the no-shop is real even when the rest of the page is not.</p>
+
+<h3>FOUNDER VESTING AND REVERSE VESTING</h3>
+
+<p><strong>Founder vesting</strong> means founders earn their <em>already-owned</em> shares back over time by continuing to work at the company. Mechanically this is <strong>reverse vesting</strong>: the founder owns the shares outright at closing, but the company has the right to <em>buy them back</em> (usually at nominal cost) on any shares that have not yet "vested" if the founder leaves. A standard schedule is <strong>4 years with a 1-year cliff</strong> — nothing vests until you have stayed one year, then it accrues monthly.</p>
+
+<p>This favours the investor and, importantly, the <em>remaining co-founders</em>: it ensures that a founder who quits after six months cannot walk away with a large slug of dead equity that demotivates everyone still building. It matters most in multi-founder teams, where the alternative is a departed co-founder holding a huge, unearned stake. Two terms to negotiate: <strong>vesting credit</strong> for time already served before the round, and <strong>acceleration</strong> — "single-trigger" (vesting accelerates on a sale) or the more common "double-trigger" (accelerates only if the company is sold <em>and</em> the founder is let go), which protects founders against being fired right before an acquisition to strip their unvested shares.</p>
+
+<div class="callout"><div class="cl">▸ UK / EU note</div><p>US deals are drafted around convertible <strong>preferred stock</strong> and the NVCA suite. UK deals use <strong>preference shares</strong>, the <strong>articles of association</strong> plus a <strong>shareholders' agreement</strong>, and the BVCA model documents; they also interact with tax-advantaged schemes (SEIS/EIS) whose rules restrict certain preferential terms — for example, redeemable shares and some preferences can disqualify EIS relief, which pushes UK seed rounds toward cleaner ordinary/preference structures. Always check EIS/SEIS compatibility before agreeing a preference or anti-dilution clause in a UK round.</p></div>
+
+<h3>Further reading</h3>
+<ul class="reflist">
+<li><span class="name"><a href="https://nvca.org/model-legal-documents/">NVCA Model Legal Documents</a></span><span class="desc">The canonical US venture financing documents — the term sheet, stock purchase, voting, and investors' rights agreements every deal is measured against.</span></li>
+<li><span class="name"><a href="https://www.ukprivatecapital.co.uk/policy/industry-guidance-standardised-documents/model-documents-for-early-stage-investments.html">BVCA / UK Private Capital Model Documents</a></span><span class="desc">The UK equivalent, including the "Summary of Terms" used at term-sheet stage for Series A rounds; free to download after registration.</span></li>
+<li><span class="name"><a href="https://www.feld.com/archives/2005/01/term-sheet-liquidation-preference/">Brad Feld — Liquidation Preference</a></span><span class="desc">Part of the definitive term-sheet series behind the book <em>Venture Deals</em>; plain-English on the term that reshapes every exit.</span></li>
+<li><span class="name"><a href="https://feld.com/archives/2005/08/term-sheet-series-wrap-up/">Brad Feld — Term Sheet Series Wrap-Up</a></span><span class="desc">Index linking every post in the series: vesting, board, protective provisions, drag-along, anti-dilution, pay-to-play, and more.</span></li>
+<li><span class="name"><a href="https://seedlegals.com/resources/uk-term-sheet-explained/">SeedLegals — UK Term Sheet Explained</a></span><span class="desc">Founder-facing walkthrough of UK term terminology (pre-emption, consent matters, drag/tag) grounded in tens of thousands of real UK rounds.</span></li>
+<li><span class="name"><a href="https://www.ycombinator.com/documents">Y Combinator — SAFE Documents & User Guide</a></span><span class="desc">The standard early-stage instrument that defers priced-round terms; read to understand what a term sheet replaces and how caps convert.</span></li>
+</ul>

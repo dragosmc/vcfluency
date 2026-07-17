@@ -1,0 +1,131 @@
+<p class="lede">A cap table is the ledger of who owns your company — and dilution is the arithmetic of what happens to that ownership every time you sell a slice to raise money. Founders who don't read the maths sign away far more than they think, usually on a single innocuous-looking line: the option pool. This chapter builds the cap table from first principles and then runs a full three-round simulation so you can watch a founding team's stake fall from 100% to 36% — and see exactly where each point went.</p>
+
+<h3>WHAT A CAP TABLE ACTUALLY IS</h3>
+
+<p>A <strong>capitalisation table</strong> (cap table) is simply a list of every security a company has issued and who holds it. In its earliest form it is a spreadsheet with one row per shareholder and columns for share count and percentage. As the company raises money it grows rows (new investors, converted notes, granted options) and columns (one per financing round). Every equity negotiation, exit payout, and employee offer is ultimately settled by reading this document, so precision matters more here than almost anywhere else in a startup.</p>
+
+<p>The cap table answers three questions: <strong>who owns what</strong>, <strong>what they paid</strong>, and <strong>what they get in an exit</strong>. Get the first wrong and you mis-price a round; get the third wrong (liquidation preferences, covered in the term-sheet chapter) and founders can walk away with nothing from a headline-good sale.</p>
+
+<h3>SHARES VERSUS OWNERSHIP PERCENTAGE</h3>
+
+<p>The single most common beginner error is treating a share count as if it were a fixed ownership stake. It isn't. <strong>Ownership percentage is your shares divided by the total shares that exist</strong> — and the denominator keeps growing. Your share count almost never falls, yet your percentage falls at every round because new shares are created and handed to new owners.</p>
+
+<div class="tblwrap"><table class="dt"><thead><tr><th>Holder</th><th>Shares</th><th>Total shares</th><th>Ownership %</th></tr></thead><tbody>
+<tr><td>You (at founding)</td><td>4,000,000</td><td>7,000,000</td><td>57.1%</td></tr>
+<tr><td>You (after Seed)</td><td>4,000,000</td><td>10,000,000</td><td>40.0%</td></tr>
+<tr><td>You (after Series A)</td><td>4,000,000</td><td>14,550,000</td><td>27.5%</td></tr>
+</tbody></table></div>
+
+<p>Your 4,000,000 shares never moved. Your stake fell by nearly half. That gap between "shares" and "percentage" is the whole subject of this chapter.</p>
+
+<h3>AUTHORIZED, ISSUED, AND FULLY-DILUTED</h3>
+
+<p>Three denominators exist and they are not interchangeable. Quoting a percentage against the wrong one is how founders get quietly short-changed.</p>
+
+<ul>
+<li><strong>Authorized shares</strong> — the ceiling set in the company's constitution (UK/EU: the articles of association; US: the certificate of incorporation). This is the maximum the company <em>may</em> issue. It is a legal cap, not an economic one, and unissued authorized shares belong to nobody.</li>
+<li><strong>Issued and outstanding</strong> — shares actually allotted to real holders (founders, investors, employees who have exercised options). These are the only shares that vote and receive dividends today.</li>
+<li><strong>Fully-diluted (FD)</strong> — issued shares <em>plus</em> everything that could become a share: the entire option pool (granted <em>and</em> ungranted), plus outstanding SAFEs, ASAs, convertible notes, and warrants. This is the denominator investors price against, because it reflects the company after all commitments come home to roost.</li>
+</ul>
+
+<div class="tblwrap"><table class="dt"><thead><tr><th>Category (post-Series A snapshot)</th><th>Shares</th></tr></thead><tbody>
+<tr><td>Authorized (constitutional ceiling)</td><td>20,000,000</td></tr>
+<tr><td>Issued &amp; outstanding (founders + investors + ASA)</td><td>12,550,000</td></tr>
+<tr><td>Options granted (outstanding, unexercised)</td><td>1,000,000</td></tr>
+<tr><td>Option pool remaining (available to grant)</td><td>1,000,000</td></tr>
+<tr><td><strong>Fully-diluted total</strong></td><td><strong>14,550,000</strong></td></tr>
+<tr><td>Unissued / unallocated authorized</td><td>5,450,000</td></tr>
+</tbody></table></div>
+
+<p><strong>Always compute your ownership on a fully-diluted basis.</strong> A founder told they own "50%" of issued shares may own far less fully-diluted once a fat option pool and two SAFEs are counted — and it is the FD number that governs an exit.</p>
+
+<h3>PRE-MONEY, POST-MONEY, AND PRICE PER SHARE</h3>
+
+<p>A priced round has two valuations. <strong>Pre-money</strong> is what the company is agreed to be worth <em>before</em> the new cash arrives. <strong>Post-money</strong> is pre-money plus the new investment. They differ by exactly the cheque size, and the relationship that ties them to the cap table is the <strong>price per share</strong>:</p>
+
+<ul>
+<li>Price per share = pre-money valuation ÷ pre-money fully-diluted shares</li>
+<li>New shares issued = investment ÷ price per share</li>
+<li>Investor ownership = new shares ÷ post-money fully-diluted shares = investment ÷ post-money valuation</li>
+</ul>
+
+<p>That last identity is worth memorising: <strong>an investor's percentage is simply their cheque divided by the post-money valuation</strong>. Put £1m in at a £5m post-money and you own 20%, regardless of the share count. The Holloway <a href="https://www.holloway.com/g/venture-capital">Guide to Raising Venture Capital</a> frames the whole exercise plainly: raising money means selling part of the company. Pre-money is the price tag on the part you keep.</p>
+
+<div class="callout"><div class="cl">▸ Worked example</div><p>Seed round: £1,000,000 invested at a £4,000,000 pre-money. Post-money = £5,000,000. The founders hold 7,000,000 shares and the round also creates a 1,000,000-share option pool (see below), so pre-money FD = 8,000,000 shares. Price per share = £4,000,000 ÷ 8,000,000 = <strong>£0.50</strong>. The investor's shares = £1,000,000 ÷ £0.50 = 2,000,000. Post-money FD = 10,000,000 shares. Investor ownership = 2,000,000 ÷ 10,000,000 = 20% = £1m ÷ £5m. Every figure reconciles.</p></div>
+
+<h3>THE OPTION POOL AND THE PRE-MONEY SHUFFLE</h3>
+
+<p>Startups reserve shares to grant to future employees — the <strong>option pool</strong> (or Employee Share Option Pool, ESOP, in UK parlance). These are real fully-diluted shares even before anyone is hired, because they <em>will</em> be issued. Fred Wilson's rule of thumb is to size the pool to fund actual hiring plans to the next round, which lands around <a href="https://avc.com/2011/05/sizing-option-pools-in-connection-with-financings/">7.5–10% at seed</a> rather than a horse-traded number.</p>
+
+<p>Here is the sneakiest term in venture finance. Investors almost always insist the pool be created — or topped up — <strong>out of the pre-money</strong>, and they count it in the pre-money share base when pricing. The effect: the pool dilutes the founders alone, while leaving the investor's percentage untouched. Wilson calls it exactly what it is — <a href="https://avc.com/2009/11/valuation-and-option-pool/">"just another way to lower the price"</a>. In his example a £4m pre-money with a 15% pool carved out is economically identical to a £3.25m pre-money with none.</p>
+
+<div class="callout"><div class="cl">▸ Worked example</div><p>Same seed cheque (£1m at £4m pre), founders holding 7,000,000 shares. Compare no pool against a 10% pool carved from the pre-money.</p>
+<div class="tblwrap"><table class="dt"><thead><tr><th>Holder</th><th>No pool</th><th>10% pool, carved pre-money</th></tr></thead><tbody>
+<tr><td>Founders</td><td>80.0%</td><td>70.0%</td></tr>
+<tr><td>Seed investor</td><td>20.0%</td><td>20.0%</td></tr>
+<tr><td>Option pool</td><td>0.0%</td><td>10.0%</td></tr>
+</tbody></table></div>
+<p>The investor gets 20% either way — their cheque still divides by the same post-money. The entire 10-point pool comes out of the founders' 80%. Had the pool instead been created from the <em>post-money</em> (shared pro-rata by everyone), founders would sit at ~72% and the investor at ~18%. The negotiating lever is therefore not "how big is the pool" but "whose side of the pre/post line does it sit on." Push to size the pool honestly to your real hiring plan, and to state pre-money net of the pool so nothing is hidden.</p></div>
+
+<h3>HOW SAFES AND ASAS LAND ON THE CAP TABLE</h3>
+
+<p>Before a priced round, founders often raise on a <strong>SAFE</strong> (Simple Agreement for Future Equity — the <a href="https://www.ycombinator.com/documents">Y Combinator</a> standard, US) or, in the UK, an <strong>ASA</strong> (Advance Subscription Agreement — SeedLegals' <a href="https://seedlegals.com/resources/advanced-subscription-agreement/">SeedFAST</a>). Both take cash now for shares issued later, deferring the valuation fight to the next round. They are invisible on the cap table as shares until they <strong>convert</strong> — which is why they must always be tracked on a fully-diluted basis in the meantime.</p>
+
+<p>Two terms set the conversion price. A <strong>discount</strong> (typically 10–20%) lets the holder convert below the round price, rewarding early risk. A <strong>valuation cap</strong> sets a maximum valuation at which their money converts, so if the round prices above the cap they get a lower price and more shares. The holder converts at whichever gives the <em>better</em> (lower) price. UK note: for an ASA to preserve SEIS/EIS relief, HMRC requires conversion within six months and no discount/redemption features that break the rules — a real constraint on how founders structure the bridge.</p>
+
+<div class="callout"><div class="cl">▸ Worked example</div><p>A £500,000 ASA with a £10,000,000 cap and a 20% discount converts at Series A, where the round price is £2.00/share and the pre-money FD base is 11,000,000 shares. Cap price = £10,000,000 ÷ 11,000,000 = £0.909. Discount price = £2.00 × 0.80 = £1.60. The cap wins. ASA shares = £500,000 ÷ £0.909 = <strong>550,000</strong>. The ASA holder gets shares as if they'd bought at a £10m valuation, not the £22m headline — the reward for going in early and blind.</p></div>
+
+<h3>A FULL THREE-ROUND SIMULATION</h3>
+
+<p>Now we run it end to end. Two founders incorporate with 7,000,000 shares. They raise a Seed round, then a £500,000 ASA that converts at Series A, then Series A and Series B — each with an option-pool top-up carved from pre-money, and with the Seed investor exercising <strong>pro-rata rights</strong> at Series B to defend their stake. Share counts first:</p>
+
+<div class="tblwrap"><table class="dt"><thead><tr><th>Holder</th><th>Post-Seed</th><th>Post-Series A</th><th>Post-Series B</th></tr></thead><tbody>
+<tr><td>Founders</td><td>7,000,000</td><td>7,000,000</td><td>7,000,000</td></tr>
+<tr><td>Seed investor</td><td>2,000,000</td><td>2,000,000</td><td>2,500,000</td></tr>
+<tr><td>ASA / SAFE holder</td><td>—</td><td>550,000</td><td>550,000</td></tr>
+<tr><td>Series A investor</td><td>—</td><td>3,000,000</td><td>3,000,000</td></tr>
+<tr><td>Series B investor</td><td>—</td><td>—</td><td>3,000,000</td></tr>
+<tr><td>Option pool (granted + available)</td><td>1,000,000</td><td>2,000,000</td><td>3,500,000</td></tr>
+<tr><td><strong>Fully-diluted total</strong></td><td><strong>10,000,000</strong></td><td><strong>14,550,000</strong></td><td><strong>19,550,000</strong></td></tr>
+</tbody></table></div>
+
+<p>The round mechanics: <strong>Seed</strong> — £1m at £4m pre, price £0.50, 10% pool carved pre-money. <strong>Series A</strong> — new lead invests £6m at £2.00/share (3,000,000 shares), the pool is topped up by 1,000,000 pre-money, and the ASA converts into 550,000 shares. <strong>Series B</strong> — new lead invests £18m at £6.00/share (3,000,000 shares), the pool is topped up by 1,500,000 pre-money, and the Seed investor exercises pro-rata, buying 500,000 shares for £3m to defend their percentage. Now the same table as ownership percentages — the number that actually matters:</p>
+
+<div class="tblwrap"><table class="dt"><thead><tr><th>Holder</th><th>Incorp.</th><th>Post-Seed</th><th>Post-Series A</th><th>Post-Series B</th></tr></thead><tbody>
+<tr><td>Founders</td><td>100.0%</td><td>70.0%</td><td>48.1%</td><td>35.8%</td></tr>
+<tr><td>Seed investor</td><td>—</td><td>20.0%</td><td>13.7%</td><td>12.8%</td></tr>
+<tr><td>ASA / SAFE holder</td><td>—</td><td>—</td><td>3.8%</td><td>2.8%</td></tr>
+<tr><td>Series A investor</td><td>—</td><td>—</td><td>20.6%</td><td>15.4%</td></tr>
+<tr><td>Series B investor</td><td>—</td><td>—</td><td>—</td><td>15.4%</td></tr>
+<tr><td>Option pool</td><td>—</td><td>10.0%</td><td>13.7%</td><td>17.9%</td></tr>
+<tr><td>Price per share</td><td>—</td><td>£0.50</td><td>£2.00</td><td>£6.00</td></tr>
+<tr><td>Post-money valuation</td><td>—</td><td>£5.0m</td><td>£29.1m</td><td>£117.3m</td></tr>
+</tbody></table></div>
+
+<p>Read the founder row top to bottom: 100% → 70% → 48% → 36%. That arc is normal and, as Fred Wilson argues in <a href="https://avc.com/2010/10/employee-equity-dilution/">Employee Equity: Dilution</a>, healthy — because the <em>value</em> of that shrinking slice is exploding. The founders' 35.8% at Series B is worth roughly 0.358 × £117.3m ≈ £42m, versus their 70% of a £5m company (£3.5m) at Seed. A smaller share of a much larger pie. Dilution only hurts when valuation doesn't grow to compensate — a "down round," where you sell more shares at a <em>lower</em> price and the percentage loss buys you nothing.</p>
+
+<h3>PRO-RATA AND ANTI-DILUTION, ON THE CAP TABLE</h3>
+
+<p>Two term-sheet clauses (covered fully in the term-sheet chapter) show up directly as cap-table arithmetic. <strong>Pro-rata rights</strong> let an existing investor buy enough of a new round to hold their percentage steady. In the simulation, the Seed investor without pro-rata would have drifted to ~10.5% by Series B; by writing a £3m cheque they held 12.8%. Pro-rata is not free — it costs fresh capital — but it lets conviction investors defend their winners, and it comes out of the allocation new leads wanted, so it is often contested.</p>
+
+<p><strong>Anti-dilution protection</strong> defends the <em>price</em> an earlier investor paid if a later round prices lower. In a down round, a "full-ratchet" clause re-prices all of the earlier investor's shares to the new, lower price — issuing them extra shares for free and diluting founders hard. The gentler and far more common <strong>weighted-average</strong> variant adjusts only partially, in proportion to how many shares the down round issued. Either way the mechanism is the same: bonus shares appear on the cap table for the protected investor, and the founders' row absorbs them. It is the reason a down round is doubly painful for founders — lower price <em>and</em> a ratchet firing at once.</p>
+
+<h3>THE FLUENCY TAKEAWAYS</h3>
+
+<ul>
+<li>Track ownership fully-diluted, always. Issued-share percentages flatter you.</li>
+<li>An investor's stake is their cheque ÷ post-money. Negotiate the post-money you can live with, then back out the price.</li>
+<li>The option pool is a price term in disguise. Size it to a real hiring plan and insist pre-money is quoted net of it.</li>
+<li>Model SAFEs and ASAs as converted shares <em>before</em> you sign the next round — stacked caps can dilute founders more than the priced cheque itself.</li>
+<li>Dilution is the cost of fuel, not a loss — provided each round steps the valuation up.</li>
+</ul>
+
+<h3>Further reading</h3>
+<ul class="reflist">
+<li><span class="name"><a href="https://www.holloway.com/g/venture-capital">Holloway Guide to Raising Venture Capital</a></span><span class="desc">Book-length, first-principles treatment of rounds, instruments, and dilution — the best single free reference.</span></li>
+<li><span class="name"><a href="https://avc.com/2009/11/valuation-and-option-pool/">Fred Wilson — Valuation and Option Pool</a></span><span class="desc">The clearest explanation of why a pre-money pool is a hidden price cut, with worked numbers.</span></li>
+<li><span class="name"><a href="https://avc.com/2010/10/employee-equity-dilution/">Fred Wilson — Employee Equity: Dilution</a></span><span class="desc">Walks a founder from 100% down through multiple rounds and argues why that is the point.</span></li>
+<li><span class="name"><a href="https://avc.com/2011/05/sizing-option-pools-in-connection-with-financings/">Fred Wilson — Sizing Option Pools</a></span><span class="desc">A disciplined, hiring-plan-based method for sizing the pool instead of horse-trading a percentage.</span></li>
+<li><span class="name"><a href="https://www.ycombinator.com/documents">Y Combinator SAFE Documents</a></span><span class="desc">The canonical post-money SAFE templates and user guide, including international variants.</span></li>
+<li><span class="name"><a href="https://seedlegals.com/resources/advanced-subscription-agreement/">SeedLegals — Advance Subscription Agreements</a></span><span class="desc">UK-specific guide to ASAs, caps, discounts, conversion, and the SEIS/EIS six-month rule.</span></li>
+</ul>

@@ -1,0 +1,106 @@
+<p class="lede">At the earliest stages a startup's "valuation" is not the output of a spreadsheet — it is a number two parties agree on because it produces an ownership split both can live with. There is no cash flow to discount, no profit to multiply, often no revenue at all. This chapter builds valuation from first principles: the mechanics that are pure arithmetic (pre-money, post-money, ownership), the judgement that is pure negotiation (what the number should be), and the disciplined middle ground the venture-capital method provides. By the end you will be able to take a headline like "raised £2m at £10m post" and reconstruct exactly what the investor bought, what they must believe, and what has to happen at exit for the deal to work.</p>
+
+<h3>THE ARITHMETIC IS TRIVIAL; THE NUMBER IS NOT</h3>
+
+<p>Start by separating two things that beginners constantly conflate. The <strong>mechanics</strong> of a priced equity round are simple algebra that never varies. The <strong>valuation itself</strong> — the figure plugged into that algebra — is a negotiated price, set far more by supply, demand, and story than by any formula. Most of the confusion in startup finance comes from treating the second like the first: reaching for a calculation to justify a number that was really decided by how many investors wanted in.</p>
+
+<p>The mechanical layer rests on two definitions:</p>
+
+<ul>
+<li><strong>Pre-money valuation</strong> — what the business is agreed to be worth <em>immediately before</em> new money goes in.</li>
+<li><strong>Post-money valuation</strong> — the pre-money plus the new cash: <code>post = pre + investment</code>.</li>
+</ul>
+
+<p>Ownership follows directly. The investor's stake is the check divided by the post-money value:</p>
+
+<ul>
+<li><code>investor ownership % = investment ÷ post-money</code></li>
+<li><code>pre-money = post-money − investment</code></li>
+</ul>
+
+<p>That single fraction — <em>check over post</em> — is the most important equation in early-stage finance, because it means the post-money figure and the check <strong>jointly determine ownership</strong>. You cannot change one without changing the split unless you change the other. This is why sophisticated investors negotiate in terms of <strong>percentage owned</strong>, while founders often anchor on the <strong>headline pre-money</strong> — they are looking at opposite ends of the same equation.</p>
+
+<div class="callout"><div class="cl">▸ Worked example</div><p>Take the headline "raised £2m at £10m post." The post-money is £10m and the check is £2m, so the investor owns <code>£2m ÷ £10m = 20%</code>. The pre-money was <code>£10m − £2m = £8m</code>. The founders, who owned 100% of an £8m company the instant before signing, now own 80% of a £10m company — £8m of value on paper, unchanged, exactly as intended: the investor's cash sits on the balance sheet and belongs to everyone pro-rata. Notice how the two framings feel different but say the same thing. "I'll invest £2m at £8m pre" and "I need 20% for my £2m" are identical deals. If the founder pushes the pre to £9m, the same £2m now buys <code>£2m ÷ £11m = 18.2%</code> — the founder gains 1.8 points of ownership, and the investor's target erodes. Every pound of pre-money is a direct transfer of ownership from investor to founder.</p></div>
+
+<h3>OWNERSHIP-TARGET PRICING: HOW VCS ACTUALLY SET THE NUMBER</h3>
+
+<p>Here is the counter-intuitive part. A great many venture firms do not start from "what is this company worth?" at all. They start from "<strong>what percentage do I need to own?</strong>" and back into the valuation. This is <strong>ownership-target-driven pricing</strong>, and it exists because of how funds make money.</p>
+
+<p>A VC fund returns capital through a handful of enormous winners; the mathematics of the portfolio (covered in the fund-economics chapter) demand that each winning position be large enough to move the whole fund. If a fund needs a winner to return, say, £50m to matter, and it can only own a stake that gets diluted over time, it must secure a meaningful slice — commonly <strong>10–25%</strong> — at entry. Below some floor, the position simply cannot pay back the fund even if the company succeeds, so the firm passes regardless of price. As Mark Suster puts it, VCs "calculate valuation differently from founders" precisely because they reason backwards from ownership and fund returns rather than forwards from the company's merits.</p>
+
+<p>Once the target percentage is fixed, the valuation is a residual:</p>
+
+<ul>
+<li><code>post-money = investment ÷ target ownership %</code></li>
+<li><code>pre-money = post-money − investment</code></li>
+</ul>
+
+<p>An investor who must own 20% and is writing a £2m check is <em>defining</em> a £10m post-money and an £8m pre-money — not discovering it. Flip the causality and the whole negotiation makes sense: the check size and the ownership target set the valuation, not the other way round. This is also why round sizes and valuations move together. A founder who wants to raise more money without giving up more ownership must argue for a higher valuation; a founder who accepts a lower valuation must either sell more of the company or raise less.</p>
+
+<h3>THE VC METHOD: DISCIPLINE FROM THE EXIT BACKWARDS</h3>
+
+<p>Ownership targets tell an investor how much to buy but not what price is defensible. The bridge is the <strong>venture-capital method</strong>, formalised in teaching by <a href="https://pages.stern.nyu.edu/~adamodar/pdfiles/valn2ed/ch23b.pdf">Aswath Damodaran's chapter on VC valuation</a>. Instead of discounting cash flows the company doesn't yet have, it reasons from a single imagined future — the exit — back to today. The logic runs in four steps:</p>
+
+<ol>
+<li><strong>Estimate an exit value.</strong> Project what the company could be sold or floated for in year 5–7, usually by applying a revenue or earnings multiple to a forecast for that year (this is where later-stage methods finally get a foothold — see below).</li>
+<li><strong>Set a target return.</strong> The investor demands a multiple of money invested — often <strong>10x</strong> at seed, less at later stages — reflecting the high probability the company returns nothing. Damodaran notes VC target rates of return have historically run <a href="https://pages.stern.nyu.edu/~adamodar/pdfiles/valn2ed/ch23.pdf">well north of 30% a year</a>, which is the same demand expressed as an annual rate rather than a multiple.</li>
+<li><strong>Derive the required ownership at exit.</strong> <code>ownership at exit = (investment × target multiple) ÷ exit value</code>.</li>
+<li><strong>Gross up for future dilution.</strong> Later rounds will issue new shares and shrink today's stake, so the investor must buy <em>more than</em> the exit-ownership figure now: <code>ownership today = ownership at exit ÷ expected retention ratio</code>.</li>
+</ol>
+
+<p>The implied post-money then falls straight out: <code>post-money = investment ÷ ownership today</code>. The method's virtue is that it makes every assumption explicit and negotiable. Its vice is that it is only as good as the exit guess, which at seed is close to a fiction — hence the enormous target multiples that absorb the uncertainty.</p>
+
+<div class="callout"><div class="cl">▸ Worked example</div><p><strong>The full round, end to end.</strong> An investor puts £2m into our company at £10m post-money, taking 20% today. What must they believe?</p>
+<p><em>Return target.</em> A 10x on £2m means the position must be worth <code>£20m</code> at exit. Over a 6-year hold that 10x is an annual return of <code>10^(1/6) − 1 ≈ 47% IRR</code> — a useful sanity check on how demanding "10x" really is.</p>
+<p><em>Dilution to exit.</em> Suppose two more priced rounds each sell roughly 20% of the company. The seed investor's stake is multiplied by <code>0.8 × 0.8 ≈ 0.64</code>, and option-pool top-ups drag it a little lower — call the <strong>retention ratio 0.60</strong>. Their 20% today becomes about <code>20% × 0.60 = 12%</code> at exit.</p>
+<p><em>Required exit value.</em> For a 12% stake to be worth £20m, the company must exit at <code>£20m ÷ 0.12 ≈ £167m</code>. So the entire deal rests on a single implicit claim: <em>this £10m-post company can plausibly be worth ~£167m in six years.</em></p>
+<p><em>Now run it the other way, VC-method style.</em> Say the honest exit view is a sale at <code>£150m</code> (e.g. £30m of year-6 revenue at a 5x revenue multiple). Required ownership at exit = <code>£20m ÷ £150m = 13.3%</code>. Grossed up for 0.60 retention, ownership today = <code>13.3% ÷ 0.60 = 22.2%</code>. The implied post-money = <code>£2m ÷ 0.222 = £9.0m</code>, i.e. a £7m pre-money — <strong>a full million below the £8m pre the founder wanted.</strong> That £1m gap is the negotiation. The founder argues the exit is bigger than £150m or dilution is gentler than 40%; the investor argues the opposite. Nobody is wrong — they are pricing different futures, and the deal closes when the two stories overlap.</p></div>
+
+<h3>WHY REVENUE MULTIPLES AND DCF DON'T WORK YET</h3>
+
+<p>The instinct of a finance-trained reader is to reach for a <strong>discounted cash flow (DCF)</strong> or a <strong>revenue multiple</strong>. At the earliest stages both largely break, and it is worth understanding precisely why rather than taking it on faith.</p>
+
+<p>A DCF values a company as the present value of its future cash flows. For a pre-revenue seed company, essentially <em>all</em> of that value sits in a terminal value many years out, resting on growth and margin assumptions no one can defend. Discounting a number you invented by a rate you also invented produces false precision, not insight — Damodaran's paper on <a href="https://pages.stern.nyu.edu/~adamodar/pdfiles/papers/younggrowth.pdf">valuing young companies</a> works through exactly how fragile these inputs are and how the value swings wildly on tiny assumption changes. Revenue multiples fail for a blunter reason: a multiple needs a denominator. Zero or trivial revenue makes "5x revenue" meaningless, and near-zero revenue makes it absurdly sensitive — a company doubling from £100k to £200k of ARR would "double in value" on a naive multiple, which no investor believes.</p>
+
+<p>These methods <strong>start to apply as the denominator stabilises</strong>. By Series A–B, with a few million in recurring revenue and a visible growth rate, a forward revenue multiple becomes a genuine market signal; by later growth rounds and certainly at exit, DCFs and earnings multiples do real work. The transition is gradual: the more predictable the cash flows, the more the calculation earns its place and the less the price is pure negotiation. Early-stage valuation is negotiation <em>because</em> the calculation cannot yet bear weight — not because founders and investors are being unrigorous.</p>
+
+<h3>COMPARABLES AND BENCHMARKS — USEFUL, BOUNDED</h3>
+
+<p>In the vacuum left by DCF, the working tool is <strong>comparables</strong>: what did similar companies, at a similar stage, in a similar sector and geography, raise at recently? Benchmarks anchor a negotiation to market reality and stop both sides drifting into fantasy. But they are a starting point, not an answer, for three reasons. First, "similar" is doing heavy lifting — team, traction, and market size vary enough that two seed rounds can justifiably price 3x apart. Second, benchmarks are <strong>lagging and cyclical</strong>: they reflect the market that closed six months ago, and valuations compress or inflate fast. Third, they are reflexive — everyone quoting the same comps inflates the comps. Treat published medians as a sanity band, not a target. Indicative UK/EU ranges (label: these move with the cycle and should be checked against current data):</p>
+
+<div class="tblwrap"><table class="dt"><thead><tr><th>Stage (UK/EU)</th><th>Typical round</th><th>Typical post-money</th><th>Typical stake sold</th></tr></thead><tbody>
+<tr><td>Pre-seed</td><td>£250k–£1m</td><td>£2m–£6m</td><td>10–20%</td></tr>
+<tr><td>Seed</td><td>£1m–£3m</td><td>£6m–£15m</td><td>15–25%</td></tr>
+<tr><td>Series A</td><td>£4m–£12m</td><td>£20m–£60m</td><td>15–25%</td></tr>
+<tr><td>Series B</td><td>£12m–£30m</td><td>£60m–£150m</td><td>15–20%</td></tr>
+</tbody></table></div>
+
+<p>Note how the <em>percentage sold</em> stays remarkably stable across stages even as absolute numbers explode. That stability is the ownership-target logic operating market-wide: investors keep buying similar slices; valuations rise to accommodate larger checks.</p>
+
+<h3>THE OPTION POOL: THE HIDDEN PRICE CUT</h3>
+
+<p>The headline valuation hides a lever that quietly changes the real price: the <strong>employee option pool</strong>. Investors almost always require a pool of unissued shares (commonly 10–15%) to hire and retain talent — and they typically insist it be created <em>before</em> their investment, carved out of the <strong>pre-money</strong>. That placement matters enormously. A pool created pre-money dilutes only the founders; a pool created post-money would dilute everyone. Fred Wilson is blunt that this is <a href="https://avc.com/2009/11/valuation-and-option-pool/">"just another way to lower the price"</a> — a £8m pre-money with a fresh 15% pool inside it is really worth about £6.8m to the founders, because £1.2m of that "value" is shares they are giving away to future employees.</p>
+
+<div class="callout"><div class="cl">▸ Worked example</div><p>Return to the £2m at £8m pre / £10m post deal, and now require a 15% post-financing option pool carved from the pre-money. On a fully-diluted basis the pool takes 15% of the company off the top; the investor still takes 20%; the founders keep the remaining 65% — not the 80% the headline implied. The investor's stake is unchanged, so the entire 15% comes out of the founders' hide. To hold the founders at 80%−(a pool from post-money would be gentler), they must negotiate either a smaller pool or a higher pre-money. The lesson: <strong>the pool's size and its placement are part of the price, and belong in the same conversation as the valuation, not a footnote after it.</strong></p></div>
+
+<h3>DILUTION TO EXIT: THE ONLY OWNERSHIP THAT PAYS</h3>
+
+<p>The percentage you own today is not the percentage you own when the money is made. Every subsequent round issues new shares and shrinks existing holders — this is <strong>dilution</strong>, and it is inevitable for any company that keeps raising. Fred Wilson's <a href="https://avc.com/2010/10/employee-equity-dilution/">walk-through of dilution</a> shows founders falling from 100% to roughly 42% across a seed and two venture rounds, with the earliest shareholders diluted hardest. The consolation, correctly stated, is that <em>a smaller slice of a much larger pie can be worth far more</em> — which is exactly why the VC method grosses up for the retention ratio. An investor who ignores dilution and prices to their day-one stake will systematically overpay, because the stake that actually cashes out at exit is materially smaller than the one they bought.</p>
+
+<h3>SUPPLY, DEMAND, AND THE ROUND DYNAMICS THAT SET THE REAL PRICE</h3>
+
+<p>All the arithmetic above establishes a defensible <em>range</em>. What picks the actual number inside that range is <strong>competition for the deal</strong>. Early-stage valuation is a market: a founder with three term sheets prices at the top of the band; a founder with one, running low on cash, prices at the bottom or worse. The scarce, expensive resource is investor conviction, and it is allocated by demand. This is why the same company can be worth £6m pre with one interested party and £12m pre when a hot round is oversubscribed — nothing about the business changed, only the auction. It is also why "hot" sectors carry inflated valuations that later revert: money floods in, demand spikes, prices overshoot the fundamentals the VC method would support, and the correction arrives a round or two later. Damodaran's ongoing commentary at <a href="https://aswathdamodaran.blogspot.com/">Musings on Markets</a> is a good antidote to the narrative excess that drives these swings. The practical upshot for a founder is to engineer competitive tension and time the raise into strength; for an investor, it is to know your walk-away price from the return math and not let auction momentum push you past it.</p>
+
+<h3>PUTTING IT TOGETHER</h3>
+
+<p>Valuation at the earliest stages is a negotiation disciplined by arithmetic, not an arithmetic dressed up as a negotiation. The mechanics — check over post equals ownership — are fixed and unforgiving. The number fed into them is chosen: anchored by ownership targets and the return math of the VC method, bounded by comparables, quietly adjusted by the option pool and future dilution, and finally set by supply and demand on the day. Master the mechanics so you are never confused about what a deal actually does; treat the number itself with humility, because until the cash flows arrive, it is a shared bet on the future — and both sides know it.</p>
+
+<h3>Further reading</h3>
+<ul class="reflist">
+<li><span class="name"><a href="https://pages.stern.nyu.edu/~adamodar/pdfiles/valn2ed/ch23b.pdf">Damodaran — Venture Capital Valuation</a></span><span class="desc">The canonical academic treatment of the VC method: exit value, target return, and grossing up for dilution.</span></li>
+<li><span class="name"><a href="https://pages.stern.nyu.edu/~adamodar/pdfiles/papers/younggrowth.pdf">Damodaran — Valuing Young, Start-up and Growth Companies</a></span><span class="desc">Why DCF and multiples are so fragile for early companies, and how to reason under that uncertainty.</span></li>
+<li><span class="name"><a href="https://avc.com/2009/11/valuation-and-option-pool/">Fred Wilson — Valuation and Option Pool</a></span><span class="desc">The clearest short explanation that a pre-money option pool is simply a disguised price cut.</span></li>
+<li><span class="name"><a href="https://avc.com/2010/10/employee-equity-dilution/">Fred Wilson — Employee Equity: Dilution</a></span><span class="desc">Concrete walk-through of how founders and early holders dilute across successive rounds.</span></li>
+<li><span class="name"><a href="https://www.ycombinator.com/documents/">Y Combinator — SAFE Financing Documents</a></span><span class="desc">The post-money SAFE and its user guide, showing how ownership is made precise before a priced round.</span></li>
+<li><span class="name"><a href="https://aswathdamodaran.blogspot.com/">Aswath Damodaran — Musings on Markets</a></span><span class="desc">Ongoing valuation commentary; a grounded counterweight to hype-driven private-market pricing.</span></li>
+</ul>

@@ -1,0 +1,100 @@
+<p class="lede">When someone puts money into a startup, the deal has to answer one deceptively hard question: <strong>what fraction of the company does that money buy, and when is that fraction fixed?</strong> Every instrument in this chapter is a different answer to that question. Some fix the price today (priced equity). Some deliberately defer the price to a later, better-informed moment (SAFEs, convertible notes, and the UK's Advance Subscription Agreement). Understanding the trade-offs — speed versus certainty, and, in the UK, tax relief versus flexibility — is the core of financing fluency.</p>
+
+<h3>THE PRICED EQUITY ROUND</h3>
+
+<p>A <strong>priced round</strong> is the classical way to raise: the company and investors agree on a valuation, and shares are issued at a fixed price per share on the spot. The price comes from a <strong>pre-money valuation</strong> — what the business is agreed to be worth before the new cash arrives. Add the investment and you get the <strong>post-money valuation</strong>. The investor's ownership is simply their cheque divided by the post-money.</p>
+
+<p>Example: a company raises £2m at a £8m pre-money valuation. Post-money is £10m, so the new investors own £2m ÷ £10m = 20%. If there were 5,000,000 shares before the round, the price per share is £8m ÷ 5,000,000 = £1.60, and the company issues 1,250,000 new shares (£2m ÷ £1.60) to the investors.</p>
+
+<p>Crucially, priced rounds almost never issue plain <strong>ordinary shares</strong> to venture investors. They issue <strong>preferred shares</strong> (in the UK often called "preference shares" or, colloquially after US practice, "preferred"). Preferred shares carry a bundle of contractual rights that ordinary shares don't:</p>
+
+<ul>
+<li><strong>Liquidation preference</strong> — on a sale or wind-up, preferred holders get their money back (typically 1×, i.e. their original investment) <em>before</em> ordinary holders see anything. This protects the downside.</li>
+<li><strong>Anti-dilution protection</strong> — if a later round is priced lower (a "down round"), the conversion terms adjust in the investor's favour, usually on a "broad-based weighted average" basis.</li>
+<li><strong>Governance rights</strong> — a board seat, plus "protective provisions": vetoes over selling the company, raising more money, or changing share rights.</li>
+<li><strong>Pro-rata rights</strong> — the right to invest again in future rounds to maintain their percentage.</li>
+</ul>
+
+<p>Priced rounds are thorough and expensive. Lawyers negotiate a shareholders' agreement and articles of association; legal fees of £15k–£50k+ per side are normal. That is worthwhile at Series A and beyond, where cheques are large. It is disproportionate for a founder trying to close £50k from an angel next week. That mismatch is exactly what <strong>deferred-price instruments</strong> were invented to solve.</p>
+
+<h3>THE CONVERTIBLE NOTE / CLN</h3>
+
+<p>The <strong>convertible note</strong> — in the UK a <strong>Convertible Loan Note (CLN)</strong> — is the oldest deferral instrument. Legally it is <strong>debt</strong>: the investor lends the company money, and the loan is designed to <em>convert</em> into shares at the next priced round rather than be repaid in cash. Because it is a loan, it has debt-like features:</p>
+
+<ul>
+<li><strong>Interest</strong> — it accrues interest (often 5–10% per year), but the interest is usually rolled up and converted into additional shares rather than paid out.</li>
+<li><strong>Maturity date</strong> — a date by which the loan must convert or be repaid. If no qualifying round happens by maturity, the parties must renegotiate, convert at a default valuation, or (in theory) the company must repay — which a cash-strapped startup usually cannot.</li>
+<li><strong>Seniority</strong> — as debt, it ranks ahead of equity if the company fails, giving a thin layer of downside protection.</li>
+</ul>
+
+<p>The maturity date and the repayment obligation are the CLN's weaknesses: they hang a potential liability over the company. They are the reason the SAFE was created.</p>
+
+<h3>THE SAFE</h3>
+
+<p>The <strong>SAFE</strong> — Simple Agreement for Future Equity — was introduced by <a href="https://www.ycombinator.com/documents">Y Combinator in 2013</a> to strip the debt baggage out of the convertible note. A SAFE is <em>not</em> a loan: there is no interest, no maturity date, and no repayment obligation. It is a contract giving the investor the right to shares in the future, when a priced round happens. The investor pays now; the company owes shares later. If the round never comes, the SAFE simply sits there (it converts on other trigger events like an acquisition). This makes it faster, cheaper, and founder-friendlier than a note.</p>
+
+<p>SAFEs and CLNs use two economic levers to reward early investors for taking on early risk and to set their eventual price. Both are described well in YC's own <a href="https://www.ycombinator.com/library/6m-understanding-safes-and-priced-equity-rounds">explainer on SAFEs and priced rounds</a>:</p>
+
+<ul>
+<li><strong>Valuation cap</strong> — a ceiling on the valuation at which the investor's money converts. If the priced round is agreed at a valuation above the cap, the early investor still converts as if the valuation were the (lower) cap — buying shares more cheaply and getting a larger slice. The cap rewards investors who backed the company before it was obviously valuable.</li>
+<li><strong>Discount</strong> — a percentage reduction (commonly 10–20%) off the price the new round investors pay. A 20% discount means the SAFE holder converts at 80% of the round price.</li>
+</ul>
+
+<p>Most SAFEs have <strong>both</strong> a cap and a discount, and on conversion the investor gets to use <strong>whichever produces the lower price per share</strong> (and therefore more shares) — never both stacked together. A third lever, <strong>MFN ("most favoured nation")</strong>, has no cap or discount of its own; instead it promises the holder that if the company later issues a SAFE on better terms, this earlier investor can upgrade to those terms. MFN-only SAFEs are used when neither side wants to argue about a valuation yet.</p>
+
+<p>A <strong>pro-rata side letter</strong> is a separate document, not part of the SAFE itself, granting the investor the right to invest again in the priced round to maintain their ownership percentage — the deferred-instrument equivalent of the pro-rata right that priced-round preferred shares carry.</p>
+
+<h3>WHY YC MOVED TO THE POST-MONEY SAFE</h3>
+
+<p>The original 2013 SAFE was a <strong>pre-money SAFE</strong>: its cap referred to the company's value <em>before</em> the new priced-round money. The problem was dilution accounting. If a founder sold several pre-money SAFEs, each holder's eventual percentage depended on how many <em>other</em> SAFEs were sold and how they interacted — nobody could state their ownership until the whole stack converted at once. Founders routinely sold far more of the company than they realised.</p>
+
+<p>In 2018 YC replaced it with the <strong>post-money SAFE</strong>, where the cap is measured <em>after</em> all SAFE money is counted (but still before the new priced-round investment dilutes everyone). The payoff is arithmetic clarity: a £500k post-money SAFE at a £10m post-money cap is exactly 5% of the company, full stop, knowable the day it is signed. The trade-off is that this certainty for the investor comes at the founder's expense — post-money SAFEs push more of the future dilution onto the founder, because SAFE holders no longer dilute each other. The lesson for founders: track the running total of SAFEs sold, because each one is a fixed, non-diluting claim on the cap table.</p>
+
+<h3>THE UK ADVANCE SUBSCRIPTION AGREEMENT (ASA)</h3>
+
+<p>Here the UK diverges sharply from the US, and the reason is tax. Britain runs two of the world's most generous startup investment incentives: the <a href="https://www.gov.uk/guidance/venture-capital-schemes-apply-to-use-the-seed-enterprise-investment-scheme">Seed Enterprise Investment Scheme (SEIS)</a> and the <a href="https://www.gov.uk/guidance/venture-capital-schemes-apply-for-the-enterprise-investment-scheme">Enterprise Investment Scheme (EIS)</a>. SEIS gives an individual investor <strong>50% income tax relief</strong> on up to £200,000 invested per year; EIS gives <strong>30% relief</strong> on up to £1m (or £2m into knowledge-intensive companies). Both add capital gains exemptions and loss relief. For a UK angel, these reliefs can be worth more than the upside on the shares themselves — so any instrument that <em>breaks</em> SEIS/EIS eligibility is close to unusable.</p>
+
+<p>This is the fatal problem with SAFEs and convertible notes in the UK. SEIS/EIS relief requires the investor to subscribe for <strong>new ordinary shares</strong>, with money fully at risk, and — critically — the shares must be issued in a way HMRC recognises. A convertible note is <em>debt</em>, which disqualifies it outright: money lent is not money subscribed for shares. A standard SAFE is a contract for future shares whose terms (potential refund, indefinite deferral) generally fail HMRC's conditions too. So the American toolkit largely does not qualify for UK tax relief.</p>
+
+<p>The <strong>Advance Subscription Agreement (ASA)</strong> is the UK's purpose-built answer: a deferred-price instrument engineered to <em>preserve</em> SEIS/EIS eligibility. SeedLegals, which productised it as "SeedFAST", explains the mechanics in its <a href="https://seedlegals.com/resources/advanced-subscription-agreement/">ASA guide</a>. To qualify, an ASA must obey rules that flow directly from HMRC's requirements:</p>
+
+<ul>
+<li><strong>No refund.</strong> The money must be a genuine, irreversible subscription for shares — the investor can never get it back as cash. This is what makes it "money at risk" rather than a loan.</li>
+<li><strong>A longstop of no more than six months.</strong> The agreement must convert into shares within six months, whether or not a funding round happens. HMRC will not accept open-ended deferral.</li>
+<li><strong>A longstop valuation.</strong> Because conversion is guaranteed within six months, the parties must agree today the valuation at which the ASA converts if no round arrives by the longstop date.</li>
+<li><strong>Converts into shares only — never repayable, not assignable, no interest.</strong> These conditions keep it firmly on the equity side of the line HMRC draws.</li>
+</ul>
+
+<p>Within those constraints, an ASA can still carry a <strong>valuation cap</strong> and/or a <strong>discount</strong>, working exactly as they do in a SAFE. Discounts are typically 10–20%; SeedLegals' data across thousands of ASAs shows most use either no discount or a 20% discount, and about half include a cap. Caps and discounts are often reserved for foreign investors who cannot use SEIS/EIS anyway, and so want a different form of reward — see SeedLegals' note on <a href="https://seedlegals.com/resources/how-to-pick-the-right-deal-terms-for-your-seedfast/">choosing deal terms</a>.</p>
+
+<h3>HOW CONVERSION WORKS — CAP VS DISCOUNT</h3>
+
+<p>The moment of truth for any deferred instrument is the next priced round. The instrument converts into shares, and the arithmetic decides how many. The investor's price per share is set by two candidate prices — one from the cap, one from the discount — and the investor uses whichever is <strong>lower</strong> (giving them more shares). Let's work it fully.</p>
+
+<div class="callout"><div class="cl">▸ Worked example</div><p>An angel invests <strong>£500,000</strong> via an ASA (a UK convertible works identically here) with a <strong>£5m valuation cap</strong> and a <strong>20% discount</strong>. Eighteen weeks later the company closes a Series A. The round is priced at a <strong>£10m pre-money valuation</strong>, and the company has <strong>5,000,000 shares</strong> outstanding immediately before the round. So the Series A price per share that new investors pay is £10,000,000 ÷ 5,000,000 = <strong>£2.00 per share</strong>.</p>
+<p><strong>Path 1 — the discount.</strong> The ASA holder pays 20% less than the round price: £2.00 × (1 − 0.20) = <strong>£1.60 per share</strong>. Their £500,000 buys 500,000 ÷ 1.60 = <strong>312,500 shares</strong>.</p>
+<p><strong>Path 2 — the cap.</strong> The cap says: convert as if the company were worth no more than £5m. The cap price per share is the cap divided by the pre-round share count: £5,000,000 ÷ 5,000,000 = <strong>£1.00 per share</strong>. Their £500,000 buys 500,000 ÷ 1.00 = <strong>500,000 shares</strong>.</p>
+<p><strong>Which wins?</strong> The investor takes the lower price: the cap's £1.00 beats the discount's £1.60. They convert at £1.00 and receive <strong>500,000 shares</strong> — 60% more shares than the discount would have given. The cap wins because the round (£10m pre-money) was priced at double the cap (£5m); whenever the round valuation runs well above the cap, the cap dominates. Had the Series A instead priced at, say, a £5.5m pre-money (£1.10/share), the discount price (£0.88) would beat the cap price (£1.00), and the discount would win.</p></div>
+
+<p>The intuition is worth internalising: <strong>the discount rewards you for being early by a fixed margin; the cap rewards you disproportionately when the company's value jumps.</strong> The cap is your friend in a breakout success; the discount is your floor of reward in a modest one. Because the investor always gets the better of the two, having both is strictly better for them — and correspondingly more dilutive for the founder.</p>
+
+<h3>WHO USES WHAT, AND WHEN</h3>
+
+<div class="tblwrap"><table class="dt"><thead><tr><th>Instrument</th><th>Legal nature</th><th>Typical stage / user</th><th>UK SEIS/EIS?</th></tr></thead><tbody>
+<tr><td>Priced equity (preferred)</td><td>Shares issued now</td><td>Series A onward; lead VCs writing large cheques</td><td>Preferred shares usually break SEIS/EIS (special rights); founders use ordinary shares for SEIS/EIS rounds</td></tr>
+<tr><td>Convertible note / CLN</td><td>Debt, converts to equity</td><td>Bridges between rounds; US-style seed</td><td>No — it is debt</td></tr>
+<tr><td>SAFE (post-money)</td><td>Contract for future equity</td><td>US pre-seed/seed; YC companies; global accelerators</td><td>Generally no</td></tr>
+<tr><td>ASA (SeedFAST)</td><td>Irreversible subscription, converts ≤6 months</td><td>UK pre-seed/seed; angels wanting tax relief</td><td>Yes, if the ≤6-month longstop and no-refund rules are met</td></tr>
+</tbody></table></div>
+
+<p>The practical decision tree for a UK founder is short. Raising quickly from UK angels who care about tax relief? Use an <strong>ASA</strong>. Raising from foreign or institutional investors who don't need SEIS/EIS, or bridging to a round more than six months away? A <strong>convertible note</strong> or <strong>SAFE</strong> may fit better, at the cost of tax relief. Raising a large, structured round with a lead investor? Do a full <strong>priced round</strong>. And whatever you sign, keep a running tally of every cap and discount you have promised — deferred instruments are invisible on the cap table until they convert, and that is precisely when founders discover they gave away more than they thought.</p>
+
+<h3>Further reading</h3>
+<ul class="reflist">
+<li><span class="name"><a href="https://www.ycombinator.com/documents">YC SAFE documents</a></span><span class="desc">The canonical post-money SAFE templates and primer, straight from the instrument's authors.</span></li>
+<li><span class="name"><a href="https://www.ycombinator.com/library/6m-understanding-safes-and-priced-equity-rounds">YC: SAFEs vs priced rounds</a></span><span class="desc">Plain-English walkthrough of caps, discounts, and how conversion dilutes founders.</span></li>
+<li><span class="name"><a href="https://seedlegals.com/resources/advanced-subscription-agreement/">SeedLegals: the ASA explained</a></span><span class="desc">The definitive UK guide to ASAs, the six-month longstop, and SEIS/EIS compatibility.</span></li>
+<li><span class="name"><a href="https://seedlegals.com/resources/how-to-pick-the-right-deal-terms-for-your-seedfast/">SeedLegals: choosing ASA deal terms</a></span><span class="desc">Data-driven view of what caps and discounts real UK founders actually agree.</span></li>
+<li><span class="name"><a href="https://www.gov.uk/guidance/venture-capital-schemes-apply-to-use-the-seed-enterprise-investment-scheme">GOV.UK: SEIS</a></span><span class="desc">The primary source on SEIS eligibility, limits, and advance assurance.</span></li>
+<li><span class="name"><a href="https://www.gov.uk/guidance/venture-capital-schemes-apply-for-the-enterprise-investment-scheme">GOV.UK: EIS</a></span><span class="desc">HMRC's official rules for EIS relief, the counterpart scheme for larger raises.</span></li>
+</ul>

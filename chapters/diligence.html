@@ -1,0 +1,131 @@
+<p class="lede">Every cheque a venture investor writes is a bet on incomplete information about a future that mostly won't happen. Diligence is the discipline of buying down that uncertainty — not to zero, which is impossible, but to a level where a rational person can act. This chapter shows you what gets checked, how judgement is structured, where human cognition sabotages the process, and which parts of it a data pipeline can genuinely help with.</p>
+
+<h3>WHAT DILIGENCE IS FOR</h3>
+
+<p>Due diligence is the investigation an investor runs between "interested" and "committed." Its purpose is not to prove the company will succeed — no amount of checking can do that at the seed stage — but to <strong>find the reasons not to invest</strong>, price the risks that remain, and confirm that the story the founder tells matches the evidence. A good process is deliberately adversarial toward its own enthusiasm. You already like the deal; diligence exists to give the deal a fair chance to fail your scrutiny before it fails your fund.</p>
+
+<p>Two forces shape how much diligence actually happens. First, <strong>stage</strong>: at pre-seed there may be nothing to inspect but a founder and a prototype, so "diligence" is mostly judgement; by Series B there are years of financials, contracts, and customer data, and the process becomes forensic. Second, <strong>competition</strong>: in a hot round the investor who demands three weeks of data-room access loses to the one who wires in three days. Diligence is therefore always a negotiation between rigour and speed, and the best investors are explicit about which corners they are choosing to cut.</p>
+
+<h3>THE FOUR DOMAINS</h3>
+
+<p>Formal diligence is conventionally split into four domains. Each answers a different question and, importantly, is usually run by different people — a mismatch between them is itself a signal.</p>
+
+<div class="tblwrap"><table class="dt"><thead><tr><th>Domain</th><th>Core question</th><th>Representative checks</th></tr></thead><tbody>
+<tr><td><strong>Commercial</strong></td><td>Is there a real, growing market and a defensible position in it?</td><td>Market sizing (TAM/SAM/SOM), customer interviews, competitive landscape, pipeline quality, pricing power, churn and retention</td></tr>
+<tr><td><strong>Technical</strong></td><td>Does the product work, and can it scale without collapsing?</td><td>Architecture review, code quality and security, IP ownership, technical debt, key-person dependency, roadmap feasibility</td></tr>
+<tr><td><strong>Financial</strong></td><td>Do the numbers reconcile and do the unit economics hold?</td><td>Revenue recognition, MRR/ARR bridge, burn and runway, gross margin, CAC/LTV, cap table, prior financings</td></tr>
+<tr><td><strong>Legal</strong></td><td>Does the company actually own what it claims, and is it clean?</td><td>Incorporation and share structure, founder vesting, IP assignment, employment and contractor agreements, key contracts, litigation, regulatory exposure, data protection (UK GDPR)</td></tr>
+</tbody></table></div>
+
+<p>Commercial and financial diligence overlap heavily and are often led by the investment team itself. Technical and legal diligence are frequently outsourced — a friendly CTO does the code review, a law firm does the legal — because they require expertise the deal team lacks and independence the deal team cannot supply. In the UK and EU, legal diligence carries extra weight around <strong>data protection</strong> (UK GDPR / the EU GDPR), <strong>IP chain-of-title</strong> (has every contractor and founder actually assigned their work to the company?), and <strong>EIS/SEIS eligibility</strong>, a UK tax-relief regime that many angels depend on and that certain deal structures can quietly disqualify.</p>
+
+<div class="callout"><div class="cl">▸ Watch out</div><p>The single most common fatal legal finding at early stage is broken <strong>IP assignment</strong> — a founder who built the prototype while employed elsewhere, or a freelance designer who never signed over the code. The company may not legally own its own product. This is cheap to check and catastrophic to miss.</p></div>
+
+<h3>THE FOUR LENSES — AND HOW WEIGHT SHIFTS BY STAGE</h3>
+
+<p>Diligence gathers facts; the four classic <strong>evaluation lenses</strong> turn facts into a decision. They are <strong>team</strong>, <strong>market</strong>, <strong>product</strong>, and <strong>traction</strong>. The art is not in the lenses themselves but in how you weight them, and the weighting is a function of stage — because different stages have different things worth knowing.</p>
+
+<ul>
+<li><strong>Team</strong> — Can these specific people build this specific thing? Founder-market fit, prior execution, resilience, ability to recruit, honesty under pressure. In the large survey by Gompers, Gornall, Kaplan and Strebulaev, VCs rated the <strong>management team as the most important factor</strong> in selecting investments, ahead of product, market, or business model (<a href="https://www.nber.org/papers/w22587">Gompers et al., 2016</a>).</li>
+<li><strong>Market</strong> — Is the prize big enough, and is now the right time? A great team in a tiny or dying market produces a good business, not a venture return. "Why now?" — a regulatory shift, a cost curve crossing a threshold, a behaviour change — often matters more than raw market size.</li>
+<li><strong>Product</strong> — Does it solve a real, painful, frequent problem, and is the solution differentiated enough to be hard to copy?</li>
+<li><strong>Traction</strong> — Is the market voting with its money or attention? Revenue, growth rate, retention, engagement, pipeline.</li>
+</ul>
+
+<p>The stage-dependence is the key insight for anyone building evaluation tools. <strong>At pre-seed and seed, there is almost no traction and no financials to analyse</strong>, so the decision leans overwhelmingly on team and market — you are underwriting people and a thesis. <strong>By Series A and beyond, traction and financials dominate</strong>, because now there is a real operating history and the question shifts from "could this work?" to "is this working, and will it keep compounding?" A scoring model that applies the same weights across stages will systematically mis-rank companies.</p>
+
+<div class="tblwrap"><table class="dt"><thead><tr><th>Lens</th><th>Pre-seed / Seed</th><th>Series A</th><th>Series B+</th></tr></thead><tbody>
+<tr><td>Team</td><td>Very high</td><td>High</td><td>Medium</td></tr>
+<tr><td>Market</td><td>Very high</td><td>High</td><td>Medium</td></tr>
+<tr><td>Product</td><td>Medium</td><td>High</td><td>Medium</td></tr>
+<tr><td>Traction / Financials</td><td>Low (little exists)</td><td>High</td><td>Very high</td></tr>
+</tbody></table></div>
+
+<h3>REFERENCE CALLS AND BACK-CHANNELLING</h3>
+
+<p>Because team is the heaviest lens and the hardest to read from documents, experienced investors treat <strong>reference calls</strong> as core diligence, not a formality. There are two kinds. <strong>On-list references</strong> are the people the founder gives you — useful, but curated to be positive. <strong>Back-channel references</strong> are the ones you find yourself: a former colleague, an ex-investor, a customer who churned. These are where the truth lives, precisely because the founder didn't choose them.</p>
+
+<p>The technique that separates good reference work from theatre is asking questions that make it socially easy to say something negative. "Was she good?" invites a reflexive yes. Better prompts, drawn from how top operators run executive references: "Where did this person spike, and where did they need support?"; "Would you jump at the chance to work with them again — and if there was any hesitation in that answer, what was it?"; and the pattern-probe, "I've heard from a couple of people that X — what's your read on that?" (<a href="https://review.firstround.com/our-6-must-reads-for-hiring-tactics-that-break-the-mold/">First Round Review</a>). The same methods VCs use to reference founders are the ones founders use to reference VCs — the relationship is genuinely two-way, and the best founders back-channel their investors just as hard.</p>
+
+<div class="callout"><div class="cl">▸ Watch out</div><p>Back-channelling has an ethics and a discretion cost. Calling a founder's current employer or largest customer without permission can leak the fundraise, damage the founder, and poison the relationship before you've invested. Agree the boundaries of off-list contact with the founder up front, and treat everything you hear as one data point, not a verdict — disgruntled ex-colleagues distort as reliably as loyal ones flatter.</p></div>
+
+<h3>DATA ROOMS: WHAT TO ASK FOR</h3>
+
+<p>The <strong>data room</strong> is the shared repository (today usually a permissioned Google Drive or a purpose-built tool) where the company assembles the evidence. A well-organised data room is itself a signal: founders who can produce clean, complete, well-labelled documents quickly tend to run tight companies. A chaotic or slow-to-materialise data room predicts chaotic operations.</p>
+
+<p>A standard early-stage request list:</p>
+
+<ol>
+<li><strong>Corporate</strong> — certificate of incorporation, articles, shareholders' agreement, board minutes, current and fully-diluted cap table.</li>
+<li><strong>Financial</strong> — historical P&L and balance sheet, monthly management accounts, the financial model, bank statements, current burn and runway, prior financing terms.</li>
+<li><strong>Commercial</strong> — MRR/ARR by month, cohort retention data, top-customer concentration, pipeline, sample contracts, pricing.</li>
+<li><strong>Product / technical</strong> — architecture overview, roadmap, security and data-handling summary, key metrics on usage.</li>
+<li><strong>Legal / IP</strong> — IP assignments from all founders and contributors, employment and consultancy agreements, key customer and supplier contracts, any litigation or disputes, data-protection posture.</li>
+<li><strong>People</strong> — org chart, founder CVs, option-pool details, key-hire plans.</li>
+</ol>
+
+<p>What you ask for should mirror what a well-prepared founder already has. The canonical Sequoia framing of a business plan — purpose, problem, solution, why now, market, competition, business model, team, financials, vision — doubles as a diligence outline, because it lists exactly the claims you then go and verify (<a href="https://www.sequoiacap.com/article/writing-a-business-plan/">Sequoia</a>). For the founder's side of this dance and how the process feels from their seat, YC's <a href="https://www.ycombinator.com/library/4A-a-guide-to-seed-fundraising">guide to seed fundraising</a> is the standard reference.</p>
+
+<h3>COHORTS, RETENTION AND UNIT ECONOMICS AS EVIDENCE</h3>
+
+<p>When traction exists, the most decision-relevant analysis is not the headline growth number — which is easy to juice with marketing spend — but the <strong>quality</strong> of that growth. Two tools carry most of the weight.</p>
+
+<p><strong>Cohort analysis</strong> groups customers by when they joined and tracks each group over time. It answers the question a topline chart hides: are customers <em>staying</em>? A company can post rising revenue while every cohort quietly bleeds out, kept afloat only by ever-larger acquisition. Flat or upward-sloping retention curves — especially <strong>net revenue retention above 100%</strong>, where existing customers spend more over time than churned ones take away — are among the strongest positive signals in all of diligence, because they mean the business compounds rather than leaks (<a href="https://www.forentrepreneurs.com/saas-metrics-2/">David Skok, SaaS Metrics 2.0</a>).</p>
+
+<p><strong>Unit economics</strong> ask whether one customer is profitable over their lifetime. The two workhorse figures are <strong>CAC</strong> (fully-loaded cost to acquire a customer) and <strong>LTV</strong> (gross-margin profit that customer generates before churning). The rough conventions: <strong>LTV:CAC of roughly 3:1 or better</strong>, and <strong>CAC payback under about 12 months</strong>. Below those thresholds, growth destroys cash; above them, every pound of spend is an investment rather than a subsidy. Beware the common manipulations: CAC that excludes salaries, LTV that assumes optimistic lifetimes, and blended CAC that hides expensive paid channels behind cheap organic ones.</p>
+
+<h3>COMMON RED FLAGS</h3>
+
+<ul>
+<li><strong>Founder-level:</strong> inconsistent answers between meetings; evasiveness on metrics; disparaging former colleagues or co-founders; a co-founder who never appears; sole founder with no plan to hire senior people.</li>
+<li><strong>Commercial:</strong> revenue concentrated in one or two customers; "logos" that are unpaid pilots dressed up as customers; growth entirely paid-driven; churn that rises with scale.</li>
+<li><strong>Financial:</strong> data room that can't produce clean monthly accounts; runway shorter than the round implies; a cap table already crowded with dead equity or punitive prior terms; aggressive, undefined revenue recognition.</li>
+<li><strong>Legal:</strong> missing IP assignments; unvested or fully-vested founders; undisclosed side letters; regulatory exposure the founder waves away.</li>
+<li><strong>Process:</strong> extreme time pressure ("the round closes Friday") used to compress diligence — sometimes real, often a tell.</li>
+</ul>
+
+<h3>THE BIASES THAT DISTORT JUDGEMENT</h3>
+
+<p>The uncomfortable truth is that most venture decisions are made by human beings on thin data under time pressure — exactly the conditions where cognitive bias flourishes. Knowing the named failure modes is the first line of defence.</p>
+
+<div class="tblwrap"><table class="dt"><thead><tr><th>Bias</th><th>How it shows up in VC</th></tr></thead><tbody>
+<tr><td><strong>Pattern-matching</strong></td><td>"This founder reminds me of [famous successful one]." Efficient heuristic, but it overfits to superficial traits (school, demeanour, prior employer) and entrenches whoever succeeded before.</td></tr>
+<tr><td><strong>Halo effect</strong></td><td>One impressive attribute — a Stanford PhD, a hot logo customer — bleeds a positive glow over everything else, so unrelated weaknesses go unexamined.</td></tr>
+<tr><td><strong>Confirmation bias</strong></td><td>Once you like a deal, diligence becomes a search for supporting evidence rather than disconfirming evidence. You call the on-list references and skip the awkward back-channel.</td></tr>
+<tr><td><strong>Herding</strong></td><td>The presence of a respected co-investor substitutes for independent analysis. "If Sequoia's in, it must be good" — which is how whole rounds get mispriced at once.</td></tr>
+<tr><td><strong>Affinity bias</strong></td><td>Preference for founders who resemble the investor — same background, gender, network. This is both an accuracy problem and a structural driver of who gets funded.</td></tr>
+</tbody></table></div>
+
+<p>Structured and data-driven processes exist to counteract these. Standardised scorecards force every lens to be considered rather than letting a halo carry the decision. Pre-committed thesis memos, written <em>before</em> diligence, make confirmation bias visible when reality diverges. Blind or structured first-screens reduce affinity bias. Deliberately seeking disconfirming evidence — the "pre-mortem," where the team writes the story of how this investment failed — is a direct antidote to motivated reasoning.</p>
+
+<div class="callout"><div class="cl">▸ Watch out</div><p>Structure is not a cure, and can become camouflage. A scorecard whose weights were chosen to justify a decision already made launders bias into apparent objectivity. Herding survives quantification — everyone's model uses the same inputs. And a data pipeline trained on who got funded and succeeded historically will faithfully reproduce the field's affinity and pattern-matching biases, now with a veneer of algorithmic neutrality. Automating a biased judgement scales the bias; it does not remove it.</p></div>
+
+<h3>WORKED EXAMPLE: A ONE-PAGE DILIGENCE CHECKLIST</h3>
+
+<p>A usable seed-stage checklist, with an honest column on what a data pipeline can and cannot do — the distinction that matters most if you are building evaluation tools.</p>
+
+<div class="tblwrap"><table class="dt"><thead><tr><th>Item</th><th>What you're checking</th><th>Automatability</th></tr></thead><tbody>
+<tr><td>Cap table clean & founders vested</td><td>Ownership sensible, no dead equity</td><td><strong>Well</strong> — structured data, rule-checkable</td></tr>
+<tr><td>IP fully assigned to company</td><td>Company owns its product</td><td><strong>Poorly</strong> — needs document reading + judgement</td></tr>
+<tr><td>Market size & "why now"</td><td>Prize is big; timing is real</td><td><strong>Partly</strong> — can gather comps; the "why now" is a thesis, not a number</td></tr>
+<tr><td>Growth rate (MoM/YoY)</td><td>Momentum</td><td><strong>Well</strong> — pure calculation</td></tr>
+<tr><td>Cohort retention / NRR</td><td>Growth compounds, doesn't leak</td><td><strong>Well</strong> — given clean data</td></tr>
+<tr><td>Unit economics (LTV:CAC, payback)</td><td>Growth creates value</td><td><strong>Well to compute, poorly to trust</strong> — inputs are easily gamed</td></tr>
+<tr><td>Customer concentration & pipeline</td><td>Durability of revenue</td><td><strong>Partly</strong> — countable; quality needs calls</td></tr>
+<tr><td>On-list + back-channel references</td><td>Founder integrity & capability</td><td><strong>Can't touch</strong> — human, contextual, deniable</td></tr>
+<tr><td>Founder-market fit & resilience</td><td>Will they endure and adapt?</td><td><strong>Can't touch</strong> — the core judgement call</td></tr>
+<tr><td>Legal/regulatory exposure</td><td>Hidden liabilities</td><td><strong>Partly</strong> — flags searchable, materiality needs a lawyer</td></tr>
+</tbody></table></div>
+
+<p>The pattern is consistent and worth internalising. <strong>Data pipelines automate the countable and the structured extremely well</strong> — growth, retention, cap-table hygiene, screening thousands of companies to surface candidates. They handle <strong>document-heavy checks poorly</strong>, because materiality is contextual — a pipeline can flag a missing IP assignment but can't tell you whether it's fatal or trivial. And they <strong>cannot touch the highest-weighted, stage-critical judgements at all</strong>: founder integrity, resilience, market timing, the truth that only a reluctant back-channel reference will tell you. The most valuable role for automation is therefore not to make the decision but to <em>clear the mechanical work so the human can spend their scarce judgement where it actually decides the outcome</em> — and, crucially, to enforce the discipline (every box considered, disconfirming evidence sought) that bias erodes. As Mark Suster's much-cited framing has it, investors ultimately back <a href="https://bothsidesofthetable.com/invest-in-lines-not-dots-611f36491d73">lines, not dots</a> — the trajectory of a person over time, which no snapshot, however data-rich, can fully capture.</p>
+
+<h3>Further reading</h3>
+<ul class="reflist">
+<li><span class="name"><a href="https://www.nber.org/papers/w22587">Gompers, Gornall, Kaplan & Strebulaev — How Do VCs Make Decisions?</a></span><span class="desc">The largest survey of what VCs actually weigh; the empirical backbone for "team first."</span></li>
+<li><span class="name"><a href="https://www.sequoiacap.com/article/writing-a-business-plan/">Sequoia — Writing a Business Plan</a></span><span class="desc">The canonical list of claims founders make — and therefore what diligence sets out to verify.</span></li>
+<li><span class="name"><a href="https://www.forentrepreneurs.com/saas-metrics-2/">David Skok — SaaS Metrics 2.0</a></span><span class="desc">Definitive treatment of cohorts, retention, CAC/LTV and unit economics as diligence evidence.</span></li>
+<li><span class="name"><a href="https://review.firstround.com/our-6-must-reads-for-hiring-tactics-that-break-the-mold/">First Round Review — Hiring Tactics</a></span><span class="desc">How top operators run reference and back-channel calls; the questions that surface hard truths.</span></li>
+<li><span class="name"><a href="https://www.ycombinator.com/library/4A-a-guide-to-seed-fundraising">Y Combinator — A Guide to Seed Fundraising</a></span><span class="desc">The founder's-eye view of diligence and the data room; essential for reading the other side.</span></li>
+<li><span class="name"><a href="https://bothsidesofthetable.com/invest-in-lines-not-dots-611f36491d73">Mark Suster — Invest in Lines, Not Dots</a></span><span class="desc">Why trajectory beats snapshots, and why relationships and back-channelling run both ways.</span></li>
+<li><span class="name"><a href="https://www.bvca.co.uk/">BVCA (UK Private Capital)</a></span><span class="desc">UK market-standard model documents and guidance underpinning legal diligence and deal terms.</span></li>
+</ul>

@@ -1,0 +1,106 @@
+<p class="lede">Most of what your intuition knows about averages is wrong for venture capital. In a normal world — heights, exam scores, daily temperatures — outcomes cluster around a mean and extremes are vanishingly rare. Venture returns do the opposite: they are dominated by a handful of extreme winners, and the "typical" investment loses money. Getting this one fact into your bones changes everything downstream — how many companies you back, how much you own, how you size cheques, and how you keep powder dry. This chapter builds the power law from first principles and then turns it into the concrete arithmetic of portfolio construction.</p>
+
+<h3>WHY RETURNS ARE NOT NORMAL</h3>
+
+<p>A <strong>normal distribution</strong> (the bell curve) arises when an outcome is the <em>sum</em> of many small, independent effects — each nudging the result a little up or down. Additive processes cancel out at the extremes, so you get a tidy hump around the average. But a startup's value is not a sum of small nudges. It is a <em>product</em> of compounding factors: market size × growth rate × retention × margin × time, each multiplying the others over years. Multiplicative processes with any variance produce <strong>fat-tailed</strong> distributions — most outcomes are small, but the rare large ones are astronomically large. This is the mathematical signature of a <strong>power law</strong>.</p>
+
+<p>A power law says the probability of an outcome of size <em>x</em> falls off as <em>x</em> raised to a negative exponent (the "alpha"). The lower the alpha, the fatter the tail. Jerry Neumann's analysis in <a href="https://reactionwheel.net/2015/06/power-laws-in-venture.html">Power Laws in Venture</a> estimates the alpha for VC-backed startups at roughly 1.7–1.97. The practical consequence of an alpha near 2 is startling and worth memorising: <strong>within the set of companies that succeed, a single one is likely to return as much as all the others combined.</strong> The winner doesn't just beat the pack; it dwarfs the pack.</p>
+
+<p>Why does this happen structurally? Startups attack winner-take-most markets with network effects, economies of scale, and increasing returns to adoption. The company that pulls ahead attracts more capital, talent, and customers, which lets it pull further ahead. There is no force pulling outcomes back toward a mean — the opposite. That reflexive compounding is what manufactures the tail.</p>
+
+<h3>WHAT THE DATA ACTUALLY SHOWS</h3>
+
+<p>The canonical dataset comes from Correlation Ventures, analysed by Seth Levine in <a href="https://sethlevine.com/archives/2014/08/venture-outcomes-are-even-more-skewed-than-you-think.html">Venture Outcomes Are Even More Skewed Than You Think</a>. Across more than 21,000 financings from 2004–2013:</p>
+
+<ul>
+<li><strong>65% of financings failed to return 1x</strong> — the majority of investments lose money.</li>
+<li>Only <strong>10%</strong> returned 5x or more.</li>
+<li>Only <strong>4%</strong> returned 10x or more.</li>
+<li>A tiny sliver — well under 1% — returned 50x or more, and those deals drove a disproportionate share of all industry profit.</li>
+</ul>
+
+<p>This demolishes the folk heuristic that "a third fail, a third return capital, a third do well." Reality is far more skewed toward zero — and far more dependent on the extreme right tail. Benedict Evans, drawing on Horsley Bridge fund data in <a href="https://www.ben-evans.com/benedictevans/2016/4/28/winning-and-losing">Winning and Losing</a>, found the same shape from the fund's-eye view: about half of all investments returned less than the money put in, yet <strong>6% of deals produced at least 10x and those 6% made up roughly 60% of total returns</strong>. His most counter-intuitive finding: the best-performing funds did <em>not</em> have fewer failures. They had <em>more</em> — because reaching for the tail means accepting more zeros. Superior returns come from bigger wins, not fewer losses.</p>
+
+<div class="callout"><div class="cl">▸ Worked example</div><p>Consider a £30m fund that writes a £1m cheque into each of 30 companies (we ignore reserves for now to isolate the effect). Outcomes land like this: <strong>20 companies return 0x</strong> (£0), <strong>6 return 1x</strong> (£6m total — investors just get their money back), <strong>3 return 3x</strong> (£9m total), and <strong>1 returns 50x</strong> (£50m). Total proceeds: £0 + £6m + £9m + £50m = <strong>£65m</strong>, a gross fund multiple of 65 ÷ 30 = <strong>2.17x</strong>. Now look at where that came from: the single 50x company produced £50m — <strong>77% of everything the fund returned, and 1.67x the entire fund on its own</strong>. Strip out just that one deal and the fund returns £15m on £30m — a <strong>0.5x disaster</strong> that loses half its capital, despite 9 of the remaining 29 companies "working". The outlier is not the icing. It is the cake.</p></div>
+
+<h3>THE FUND RETURNER</h3>
+
+<p>That worked example gives us the single most important concept in portfolio design: the <strong>fund returner</strong> — one investment whose proceeds equal or exceed the entire fund. Because the power law guarantees your result will be dominated by one or two names, every investment must be underwritten to a brutal test: <em>if this works, can it plausibly return the whole fund by itself?</em> If the honest answer is no, the deal cannot move the needle even in its best case, and it is a poor use of a portfolio slot — however "safe" or "reasonable" it looks.</p>
+
+<p>This is why VCs sound obsessed with huge outcomes and seemingly indifferent to solid, modest ones. A company that could become a comfortable £40m business is a fine outcome for its founders and a bad one for a £30m fund's economics if the fund owns only a slice of it. The maths of the tail forces the discipline: <strong>you are not trying to be right often; you are trying to be enormously right occasionally.</strong></p>
+
+<h3>FROM POWER LAW TO PORTFOLIO ARITHMETIC</h3>
+
+<p>The fund-returner test connects three levers through one clean identity. The proceeds from a deal are approximately your <strong>ownership at exit × the company's exit value</strong>. For a deal to return the fund:</p>
+
+<p><strong>ownership at exit × exit value ≥ fund size</strong></p>
+
+<p>Rearranged, this tells you the exit you must believe in for a given ownership stake — and therefore how much ownership you must fight for. The table below applies it to a £30m fund. Note how ownership isn't a vanity metric; it directly sets the difficulty of the bet.</p>
+
+<div class="tblwrap"><table class="dt"><thead><tr><th>Ownership at exit</th><th>Exit value needed to return the £30m fund</th><th>How rare is that?</th></tr></thead><tbody>
+<tr><td>5%</td><td>£600m</td><td>Very rare — a top-tier outcome</td></tr>
+<tr><td>10%</td><td>£300m</td><td>Rare but achievable</td></tr>
+<tr><td>15%</td><td>£200m</td><td>Plausible target</td></tr>
+<tr><td>20%</td><td>£150m</td><td>Meaningfully more attainable</td></tr>
+</tbody></table></div>
+
+<p>At 5% ownership you need to back a £600m company just to get your fund back once; at 20% a £150m outcome does it. Because £150m exits are dramatically more common than £600m exits, <strong>higher ownership widens the set of futures in which you win</strong>. This is the entire case for concentration.</p>
+
+<p>Ownership, in turn, sets your cheque. Ownership is roughly <strong>cheque size ÷ post-money valuation</strong>. To own 15% of a company raising at a £10m post-money, you invest £1.5m. So the chain runs: <em>fund size and target return → required exit → target ownership → cheque size → number of cheques the fund can hold</em>. These are not independent choices. Pick any three and the fourth is determined. A £30m fund that wants ~15% ownership with ~£1.5m initial cheques can hold about 20 initial positions before reserves — not 100, and not 5.</p>
+
+<div class="callout"><div class="cl">▸ Worked example</div><p>Return to our £30m fund but now design it properly. We reserve <strong>half the fund (£15m) for follow-ons</strong> — a ratio Fred Wilson describes in <a href="https://avc.com/2017/01/reserves/">Reserves</a>, where USV holds back roughly 50% of a fund for future rounds. The remaining £15m of <strong>initial capital</strong>, at £1.5m per cheque, buys ~15% in <strong>10 companies</strong>. Now the follow-on strategy: of those 10, suppose 4 raise a strong Series A. To hold 15% through a dilutive round you exercise your <strong>pro-rata</strong> right — investing enough to keep your percentage. If you double down hardest on the two that are clearly breaking out, deploying the £15m reserve mostly into them, you protect ownership precisely in the companies most likely to become the fund returner. The reserve isn't a rainy-day buffer; it is how you buy <em>more</em> of your eventual winner before the price explodes.</p></div>
+
+<h3>RESERVES AND FOLLOW-ON STRATEGY</h3>
+
+<p>Reserves are where the power law meets discipline. Wilson's own fund economics post, <a href="https://avc.com/2008/08/venture-fund-3/">Allocating Follow-On Capital</a>, makes the point with hard numbers: a portfolio split into thirds (losers, break-evens, 5–10x winners) with <strong>equal cheques into every company returns only about 2.2x</strong> — not enough after fees and carry. But allocating <em>unequally</em> — small into the losers (say £500k), large into the winners (£3m) — lifts the same portfolio to about <strong>3.7x gross</strong>, roughly the level needed to deliver a good net return to investors. Same picks. Different capital allocation. Nearly double the result.</p>
+
+<p>Two subtleties follow. First, follow-on decisions are made with <em>far</em> more information than the initial cheque — you have watched the team execute for one or two years. Yet the temptation is to prop up strugglers ("we've come this far") and under-fund winners (the new price feels expensive). The power law says do the reverse: <strong>starve the losers, feed the winners.</strong> Second, running out of reserves is a classic unforced error. Wilson notes that early-stage VCs often make too little on their best companies precisely because they lacked the capital to keep buying. A common rule of thumb is to reserve <strong>1x to 2x your initial cheque</strong> per surviving company; USV models this with Monte Carlo simulation to keep a ~95% probability of being able to follow on across the whole portfolio.</p>
+
+<h3>GRADUATION AND SURVIVAL RATES</h3>
+
+<p>Reserve planning is impossible without a realistic view of how companies attrit stage by stage. CB Insights tracked 1,100 US seed-funded companies (2008–2010 cohorts) in its <a href="https://www.cbinsights.com/research/venture-capital-funnel-2/">Venture Capital Funnel</a> study. The funnel is steep:</p>
+
+<div class="tblwrap"><table class="dt"><thead><tr><th>Stage reached</th><th>Share of original seed cohort</th></tr></thead><tbody>
+<tr><td>Raised seed (start)</td><td>100%</td></tr>
+<tr><td>Raised a second round (≈ Series A)</td><td>48%</td></tr>
+<tr><td>Reached a fourth round (≈ Series C+)</td><td>15%</td></tr>
+<tr><td>Exited via IPO or M&A</td><td>~30%</td></tr>
+<tr><td>Became a $1B+ "unicorn"</td><td>1.07%</td></tr>
+</tbody></table></div>
+
+<p>Roughly <strong>two-thirds of startups stall</strong> — they neither exit nor raise the next round. The biggest single cliff is the <strong>Series A hurdle</strong>, where about half of seed companies fail to graduate. For a seed fund this drives everything: if only ~48% of your bets even reach a priced A, your reserves must be concentrated on that surviving minority, and your initial portfolio must be large enough that the tiny fraction reaching the top of the funnel still contains a fund returner. These are US figures; the shape holds in the <strong>UK/EU</strong>, though absolute graduation rates are typically lower given a thinner later-stage capital market — the Series A crunch tends to bite harder in Europe.</p>
+
+<h3>CONCENTRATION VS DIVERSIFICATION</h3>
+
+<p>This is the central design tension, and there is no free lunch. Two coherent philosophies sit at the poles. The <strong>spray-and-pray</strong> camp (associated with Dave McClure) argues that because you cannot reliably pick the outlier ex ante, you must buy enough lottery tickets — 50, 100, even 500 companies — to be statistically likely to hold one. The <strong>high-conviction</strong> camp (associated with Peter Thiel) argues the opposite: there simply aren't that many companies you can have deep conviction about, so you should own large stakes in very few, because thin ownership dilutes even a monster exit into irrelevance.</p>
+
+<p>The power law adjudicates via a simple probabilistic frame. If, say, ~2% of startups become fund-returner-scale outcomes, then the chance of holding <em>at least one</em> is 1 − (0.98)^n, where n is the number of independent bets. That rises steeply with portfolio size:</p>
+
+<div class="tblwrap"><table class="dt"><thead><tr><th>Number of investments (n)</th><th>Chance of holding ≥1 breakout (at 2% hit rate)</th></tr></thead><tbody>
+<tr><td>10</td><td>18%</td></tr>
+<tr><td>20</td><td>33%</td></tr>
+<tr><td>30</td><td>45%</td></tr>
+<tr><td>50</td><td>64%</td></tr>
+<tr><td>100</td><td>87%</td></tr>
+</tbody></table></div>
+
+<p>More shots means more chances at the tail — that is the diversification argument, and the arithmetic backs it. But each extra name shrinks average ownership (for a fixed fund) and dilutes the payoff <em>when</em> you win, and it dilutes your <em>attention</em>, which for a hands-on lead investor is a real constraint. The resolution most funds reach is not a pure pole but a shape: <strong>enough initial bets to catch the tail, then aggressive, unequal reserves to concentrate ownership in the survivors.</strong> You diversify to find the winner and concentrate to profit from it. Note the hidden assumption in the table above — <strong>independence and a fixed hit rate</strong>. A great picker raises the per-deal hit rate (which favours concentration), while a weaker picker relies more on breadth; and in a downturn outcomes correlate, so bets are less independent than the formula assumes.</p>
+
+<h3>UK/EU CALIBRATION</h3>
+
+<p>The mechanics are universal but the constants differ in Europe. Funds are generally smaller than their US peers, so the same ownership targets imply smaller cheques and often smaller "fund-returning" exits — a £150m exit can genuinely return a £20–30m UK seed fund, which is why European funds can rationally back companies that would be immaterial to a large US fund. Two structural features shape angel and micro-fund construction specifically: the UK's <strong>SEIS and EIS</strong> schemes give income-tax relief (50% and 30% respectively) plus loss relief on qualifying startup investments, which cushions the many zeros and mathematically encourages <em>wider</em> diversification at the earliest stage; and the thinner European growth-stage market means graduation rates past Series A are lower, so reserves and access to later capital matter even more. The <a href="https://www.bvca.co.uk/">BVCA</a> publishes UK-specific performance and activity data worth calibrating against rather than importing US figures wholesale.</p>
+
+<h3>PUTTING IT TOGETHER</h3>
+
+<p>Portfolio construction is the power law made operational. Because a handful of extreme winners will dominate your result, you (1) size a portfolio large enough that the tail is likely to appear at all, (2) underwrite every deal to the fund-returner test so each bet <em>could</em> be that winner, (3) fight for enough ownership that being right pays off in exits that actually occur, (4) hold substantial reserves and deploy them unequally to buy more of the winners as they emerge, and (5) plan all of this against honest, stage-by-stage graduation rates. Do this and a portfolio in which most companies fail can still return several times its capital — not despite the losses, but because the structure was built to survive them and harvest the one outcome that matters.</p>
+
+<h3>Further reading</h3>
+<ul class="reflist">
+<li><span class="name"><a href="https://sethlevine.com/archives/2014/08/venture-outcomes-are-even-more-skewed-than-you-think.html">Seth Levine — Venture Outcomes Are Even More Skewed</a></span><span class="desc">The Correlation Ventures dataset (21,000+ financings) behind the 65% loss rate and the shape of the tail.</span></li>
+<li><span class="name"><a href="https://reactionwheel.net/2015/06/power-laws-in-venture.html">Jerry Neumann — Power Laws in Venture</a></span><span class="desc">Rigorous treatment of the VC alpha and why one company returns as much as all other winners combined.</span></li>
+<li><span class="name"><a href="https://www.ben-evans.com/benedictevans/2016/4/28/winning-and-losing">Benedict Evans — Winning and Losing</a></span><span class="desc">Horsley Bridge fund data showing top funds have more failures, not fewer — the counter-intuitive core of the power law.</span></li>
+<li><span class="name"><a href="https://avc.com/2017/01/reserves/">Fred Wilson — Reserves</a></span><span class="desc">A practitioner's account of reserving ~half a fund and following on pro-rata to protect ownership in winners.</span></li>
+<li><span class="name"><a href="https://avc.com/2008/08/venture-fund-3/">Fred Wilson — Allocating Follow-On Capital</a></span><span class="desc">The 2.2x-vs-3.7x arithmetic proving that unequal capital allocation, not picking alone, drives fund returns.</span></li>
+<li><span class="name"><a href="https://www.cbinsights.com/research/venture-capital-funnel-2/">CB Insights — The Venture Capital Funnel</a></span><span class="desc">Stage-by-stage graduation and survival rates that anchor realistic reserve and portfolio-size planning.</span></li>
+<li><span class="name"><a href="https://www.bvca.co.uk/">BVCA — British Private Equity & Venture Capital Association</a></span><span class="desc">UK-specific performance and activity data for calibrating fund construction to the European context.</span></li>
+</ul>
