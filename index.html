@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VC Fluency — learn venture capital end to end in 12 weeks</title>
+<meta name="description" content="A free, self-guided 12-week plan to build end-to-end fluency in venture capital — fund economics, cap tables, term sheets, diligence and exits, learned by building.">
+<link rel="canonical" href="https://vcfluency.com/">
+<meta name="theme-color" content="#191B1F">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="VC Fluency">
+<meta property="og:title" content="VC Fluency — learn venture capital end to end in 12 weeks">
+<meta property="og:description" content="A free, self-guided 12-week plan to build fluency in venture capital — learned by building.">
+<meta property="og:url" content="https://vcfluency.com/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="VC Fluency — learn venture capital end to end in 12 weeks">
+<meta name="twitter:description" content="A free, self-guided 12-week plan to build fluency in venture capital — learned by building.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%227%22%20fill%3D%22%23191B1F%22/%3E%3Crect%20x%3D%227%22%20y%3D%2218%22%20width%3D%224%22%20height%3D%227%22%20rx%3D%221%22%20fill%3D%22%23E3A93C%22/%3E%3Crect%20x%3D%2214%22%20y%3D%2213%22%20width%3D%224%22%20height%3D%2212%22%20rx%3D%221%22%20fill%3D%22%23E3A93C%22/%3E%3Crect%20x%3D%2221%22%20y%3D%228%22%20width%3D%224%22%20height%3D%2217%22%20rx%3D%221%22%20fill%3D%22%23E3A93C%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#191B1F;
+    --surface:#22252C;
+    --surface-2:#2A2E36;
+    --ink:#ECE7DB;
+    --ink-soft:#9BA1A9;
+    --ink-faint:#6A7078;
+    --line:#33373F;
+    --amber:#E3A93C;
+    --p1:#E3A93C;
+    --p2:#4FB3A4;
+    --p3:#9B8CE0;
+    --p4:#D98A7A;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Inter",system-ui,sans-serif;font-size:16px;line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--amber);text-decoration:none;}
+
+  .shell{display:flex;max-width:1240px;margin:0 auto;min-height:100vh;}
+
+  /* ---------- Sidebar / track ---------- */
+  .rail{
+    width:320px;flex:0 0 320px;position:sticky;top:0;height:100vh;overflow-y:auto;
+    border-right:1px solid var(--line);padding:32px 26px 40px;
+  }
+  .rail::-webkit-scrollbar{width:8px;}
+  .rail::-webkit-scrollbar-thumb{background:var(--line);border-radius:4px;}
+  .masthead{margin-bottom:26px;}
+  .masthead .tag{
+    font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:0.24em;
+    text-transform:uppercase;color:var(--ink-faint);margin:0 0 10px;
+  }
+  .masthead h1{
+    font-family:"Fraunces",serif;font-weight:600;font-size:24px;line-height:1.1;
+    margin:0 0 8px;letter-spacing:-0.01em;
+  }
+  .masthead .meta{
+    font-family:"JetBrains Mono",monospace;font-size:11px;color:var(--ink-soft);
+    line-height:1.7;
+  }
+
+  .toplink{
+    display:block;font-family:"Inter",sans-serif;font-weight:500;font-size:14px;
+    padding:9px 12px;border-radius:6px;color:var(--ink);margin:2px 0;
+    border:1px solid transparent;transition:background .14s ease;
+  }
+  .toplink:hover{background:var(--surface);}
+  .toplink.active{background:var(--surface-2);border-color:var(--line);}
+
+  .phasegroup{margin-top:22px;}
+  .phasehead{
+    display:flex;align-items:center;gap:9px;margin:0 0 4px;padding:0 4px;
+  }
+  .phasehead .dot{width:9px;height:9px;border-radius:2px;flex:none;}
+  .phasehead .pn{
+    font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:0.16em;
+    text-transform:uppercase;color:var(--ink-faint);
+  }
+  .phasehead .pt{
+    font-family:"Fraunces",serif;font-size:14px;font-weight:600;color:var(--ink);
+  }
+  .track{list-style:none;margin:0 0 4px;padding:0 0 0 4px;position:relative;}
+  .weeklink{
+    display:flex;align-items:center;gap:12px;padding:8px 10px 8px 4px;border-radius:6px;
+    cursor:pointer;transition:background .14s ease;position:relative;
+  }
+  .weeklink:hover{background:var(--surface);}
+  .weeklink .stop{
+    width:13px;height:13px;border-radius:50%;flex:none;
+    border:1.5px solid var(--ink-faint);background:var(--bg);position:relative;z-index:2;
+    transition:all .16s ease;
+  }
+  .weeklink .rung{
+    position:absolute;left:10.5px;top:-8px;bottom:-8px;width:1.5px;background:var(--line);z-index:1;
+  }
+  .weeklink:first-child .rung{top:14px;}
+  .weeklink.visited .stop{background:var(--wc,var(--amber));border-color:var(--wc,var(--amber));}
+  .weeklink.active .stop{border-color:var(--wc,var(--amber));box-shadow:0 0 0 4px color-mix(in srgb,var(--wc,var(--amber)) 22%,transparent);background:var(--bg);}
+  .weeklink .wn{
+    font-family:"JetBrains Mono",monospace;font-size:11px;color:var(--ink-faint);min-width:26px;
+  }
+  .weeklink .wt{font-size:13.5px;color:var(--ink);line-height:1.3;}
+  .weeklink.active .wt{color:#fff;font-weight:500;}
+
+  .rail .note{
+    margin-top:26px;padding-top:16px;border-top:1px solid var(--line);
+    font-family:"JetBrains Mono",monospace;font-size:10px;line-height:1.7;color:var(--ink-faint);
+  }
+
+  /* ---------- Main ---------- */
+  main{flex:1;min-width:0;padding:48px 56px 100px;}
+  .pane{max-width:680px;}
+  @media (prefers-reduced-motion:no-preference){
+    .pane{animation:rise .4s cubic-bezier(.2,.7,.3,1) both;}
+  }
+  @keyframes rise{from{opacity:0;transform:translateY(12px);}to{opacity:1;transform:none;}}
+
+  .eyebrow{
+    font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:0.2em;
+    text-transform:uppercase;margin:0 0 14px;color:var(--amber);
+  }
+  h2.title{
+    font-family:"Fraunces",serif;font-weight:600;
+    font-size:clamp(30px,5vw,46px);line-height:1.03;letter-spacing:-0.015em;margin:0 0 16px;
+  }
+  .lede{font-size:19px;line-height:1.55;color:var(--ink);margin:0 0 24px;}
+  p{margin:0 0 16px;color:var(--ink);}
+  .pane strong{font-weight:600;color:#fff;}
+  h3{
+    font-family:"JetBrains Mono",monospace;font-size:11px;font-weight:500;
+    letter-spacing:0.18em;text-transform:uppercase;color:var(--ink-soft);margin:30px 0 10px;
+  }
+
+  /* build card */
+  .build{
+    border:1px solid var(--wc,var(--amber));border-radius:8px;
+    background:color-mix(in srgb,var(--wc,var(--amber)) 8%,var(--surface));
+    padding:18px 20px;margin:24px 0;
+  }
+  .build .bl{
+    display:flex;align-items:center;gap:8px;
+    font-family:"JetBrains Mono",monospace;font-size:10.5px;letter-spacing:0.16em;
+    text-transform:uppercase;color:var(--wc,var(--amber));margin-bottom:8px;
+  }
+  .build .bl svg{width:12px;height:12px;}
+  .build p{margin:0;font-size:15.5px;}
+  .build .aside{
+    display:inline-block;margin-top:10px;font-family:"JetBrains Mono",monospace;
+    font-size:10.5px;color:var(--ink-soft);letter-spacing:0.04em;
+  }
+
+  .passline{
+    display:flex;align-items:center;gap:10px;
+    font-family:"JetBrains Mono",monospace;font-size:11px;color:var(--ink-faint);
+    margin:22px 0 24px;
+  }
+  .passline .k{color:var(--ink-soft);}
+
+  /* reference lists */
+  .reflist{list-style:none;margin:6px 0 22px;padding:0;}
+  .reflist li{
+    padding:14px 0;border-bottom:1px solid var(--line);display:flex;gap:16px;align-items:baseline;
+  }
+  .reflist li:last-child{border-bottom:none;}
+  .reflist .name{
+    font-family:"Fraunces",serif;font-weight:600;font-size:16px;color:#fff;flex:0 0 190px;line-height:1.25;
+  }
+  .reflist .desc{font-size:14.5px;color:var(--ink-soft);}
+  .reflist .desc .uk{color:var(--p2);font-family:"JetBrains Mono",monospace;font-size:10px;
+    letter-spacing:0.1em;text-transform:uppercase;margin-left:6px;}
+
+  /* rhythm */
+  .rhythm{list-style:none;margin:8px 0 22px;padding:0;}
+  .rhythm li{display:flex;gap:16px;padding:12px 0;border-bottom:1px solid var(--line);}
+  .rhythm li:last-child{border-bottom:none;}
+  .rhythm .freq{
+    font-family:"JetBrains Mono",monospace;font-size:11px;color:var(--amber);
+    flex:0 0 92px;padding-top:2px;letter-spacing:0.04em;
+  }
+  .rhythm .what{font-size:15px;color:var(--ink);}
+
+  /* overview phases */
+  .phasegrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:26px 0 8px;}
+  .pcard{
+    border:1px solid var(--line);border-radius:8px;padding:16px 18px;background:var(--surface);
+    border-top:3px solid var(--pc);cursor:pointer;transition:transform .14s ease,border-color .14s ease;
+  }
+  .pcard:hover{transform:translateY(-2px);}
+  .pcard .pw{font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:0.14em;
+    text-transform:uppercase;color:var(--ink-faint);margin-bottom:6px;}
+  .pcard .ph{font-family:"Fraunces",serif;font-size:19px;font-weight:600;color:#fff;margin-bottom:4px;line-height:1.1;}
+  .pcard .pd{font-size:13.5px;color:var(--ink-soft);line-height:1.45;}
+
+  .cta{
+    display:inline-flex;align-items:center;gap:9px;margin-top:8px;
+    background:var(--amber);color:#191B1F;font-weight:600;font-size:15px;
+    padding:12px 20px;border-radius:8px;border:none;cursor:pointer;
+    font-family:"Inter",sans-serif;transition:transform .12s ease;
+  }
+  .cta:hover{transform:translateY(-1px);}
+
+  /* pager */
+  .pager{display:flex;justify-content:space-between;gap:14px;margin-top:46px;
+    padding-top:22px;border-top:1px solid var(--line);}
+  .pager button{
+    background:none;border:none;cursor:pointer;text-align:left;color:var(--ink);
+    font-family:"Inter",sans-serif;font-weight:500;font-size:14px;
+    display:inline-flex;flex-direction:column;gap:3px;max-width:48%;
+  }
+  .pager button span{font-family:"JetBrains Mono",monospace;font-size:9px;letter-spacing:0.16em;
+    text-transform:uppercase;color:var(--ink-faint);}
+  .pager button:hover{color:var(--amber);}
+  .pager button.next{text-align:right;margin-left:auto;align-items:flex-end;}
+  .pager button:disabled{opacity:.3;cursor:default;}
+
+  a:focus-visible,button:focus-visible,.weeklink:focus-visible,.pcard:focus-visible{
+    outline:2px solid var(--amber);outline-offset:3px;border-radius:4px;}
+
+  /* mobile */
+  .topbar{display:none;}
+  @media (max-width:900px){
+    .shell{flex-direction:column;}
+    .topbar{
+      display:flex;align-items:center;justify-content:space-between;
+      padding:14px 18px;border-bottom:1px solid var(--line);
+      position:sticky;top:0;background:var(--bg);z-index:30;
+    }
+    .topbar .t{font-family:"Fraunces",serif;font-weight:600;font-size:16px;}
+    .topbar button{
+      font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:0.1em;text-transform:uppercase;
+      background:var(--amber);color:#191B1F;border:none;padding:8px 12px;border-radius:5px;cursor:pointer;font-weight:700;
+    }
+    .rail{position:static;height:auto;width:100%;flex:none;border-right:none;
+      border-bottom:1px solid var(--line);display:none;padding:18px 20px 26px;}
+    .rail.open{display:block;}
+    .rail .masthead{display:none;}
+    main{padding:28px 20px 80px;}
+    .phasegrid{grid-template-columns:1fr;}
+    .reflist li{flex-direction:column;gap:4px;}
+    .reflist .name{flex:none;}
+  }
+</style>
+</head>
+<body>
+<div class="shell">
+
+  <div class="topbar">
+    <span class="t">VC Fluency · 12 weeks</span>
+    <button id="menuBtn" aria-controls="rail" aria-expanded="false">Plan</button>
+  </div>
+
+  <aside class="rail" id="rail">
+    <div class="masthead">
+      <p class="tag">Self-guided program</p>
+      <h1>End-to-End VC Fluency</h1>
+      <p class="meta">12 weeks · ~1–2 hrs/wk<br>build-led · podcasts &amp; newsletters</p>
+    </div>
+    <a class="toplink" data-key="start" href="#start">Overview</a>
+    <div id="trackMount"></div>
+    <div class="phasegroup">
+      <div class="phasehead"><span class="pn">Reference</span></div>
+      <a class="toplink" data-key="passive" href="#passive">The passive layer</a>
+      <a class="toplink" data-key="rhythm" href="#rhythm">Ongoing rhythm</a>
+      <a class="toplink" data-key="capstone" href="#capstone">Capstone</a>
+    </div>
+    <p class="note">Builds accumulate. The Week&nbsp;1 fund model grows through cap tables and exits into one lifecycle workbook by the capstone.</p>
+  </aside>
+
+  <main id="main"><div id="panel"></div></main>
+</div>
+
+<script>
+  var phases = [
+    {n:"Phase 01", name:"The Machine", color:"var(--p1)", raw:"#E3A93C", blurb:"How a fund makes money", weeks:[1,2,3]},
+    {n:"Phase 02", name:"The Deal", color:"var(--p2)", raw:"#4FB3A4", blurb:"Instruments & mechanics", weeks:[4,5,6,7]},
+    {n:"Phase 03", name:"The Craft", color:"var(--p3)", raw:"#9B8CE0", blurb:"Source, judge, support, exit", weeks:[8,9,10,11]},
+    {n:"Phase 04", name:"The Ecosystem", color:"var(--p4)", raw:"#D98A7A", blurb:"LPs & staying current", weeks:[12]}
+  ];
+
+  function pOf(w){ return phases.filter(function(p){return p.weeks.indexOf(w)!==-1;})[0]; }
+
+  var weeks = {
+    1:{t:"Fund structure & economics",
+       lede:"A VC firm is itself a startup — with its own investors, its own P&amp;L, and a ~10-year clock. This is the layer most technical people never see.",
+       body:"<p>Learn <strong>LP vs GP</strong>, committed capital, the <strong>\u201c2 and 20\u201d</strong> (management fee + carried interest), the fund lifecycle, and the <strong>J-curve</strong> \u2014 why funds look bad for years before they look good.</p>",
+       build:"A one-tab fund model. Inputs: fund size, mgmt fee %, carry %, deployment over years 1\u20134. Outputs: annual fees, capital deployed, and a rough J-curve line. This skeleton grows all month.", aside:""},
+    2:{t:"Power law & portfolio construction",
+       lede:"Why VC math is unlike any other investing: returns follow a power law, so one company must be able to return the whole fund.",
+       body:"<p>This single fact dictates ownership targets, check sizes, and how many bets a fund makes. Understand <strong>\u201cfund returner\u201d</strong>, ownership %, and reserves for follow-on.</p>",
+       build:"Add a portfolio tab. Model 30 investments where most go to zero, a few return 1\u20133x, and one returns 50x+. Watch the single outlier dominate. Tweak check size and ownership to see the effect on fund return.", aside:""},
+    3:{t:"Returns metrics",
+       lede:"The vocabulary LPs actually judge you on.",
+       body:"<p><strong>IRR vs MOIC/TVPI vs DPI vs RVPI</strong> \u2014 what each means, why IRR flatters early, and why DPI is the honest one. Paper markups aren\u2019t cash.</p>",
+       build:"Add return metrics to your model. Compute TVPI and DPI over the fund\u2019s life. Now you can read any fund\u2019s performance line and know what\u2019s real vs unrealized.", aside:""},
+    4:{t:"Funding stages & the startup journey",
+       lede:"Map pre-seed \u2192 seed \u2192 Series A/B \u2192 growth \u2192 exit: who invests, typical checks, ownership sold, milestones.",
+       body:"<p>Frame it against a real pipeline you know \u2014 where do the companies sit, and what unlocks the next round for each?</p>",
+       build:"A one-page stage map (table): stage, typical raise, typical valuation, lead investor type, key milestone. Keep it as a reference card.", aside:"Apply to a real pipeline"},
+    5:{t:"Instruments",
+       lede:"You\u2019re ahead here \u2014 consolidate it.",
+       body:"<p>Priced equity rounds vs convertibles (<strong>SAFE, ASA, CLN</strong>), when each is used, how conversion works. Slot in the SAFE-vs-SEIS/ASA logic you already know as the UK-specific case.</p>",
+       build:"A conversion cheat-sheet: for a \u00a3500k ASA at a \u00a35m cap / 20% discount, work out shares issued at the next priced round under both cap and discount \u2014 and which wins.", aside:""},
+    6:{t:"Cap tables & dilution",
+       lede:"The single most useful literacy in venture.",
+       body:"<p>Founder vs investor vs option-pool splits, how each round dilutes everyone, and the <strong>pre-money option pool shuffle</strong> \u2014 the sneakiest term in the game.</p>",
+       build:"A cap-table simulator across three rounds (seed \u2192 A \u2192 B). Include an option-pool top-up and a SAFE/ASA conversion. Track founder % and each investor\u2019s % at every step.", aside:"Reusable in practice"},
+    7:{t:"Term sheets",
+       lede:"Where power and economics get written down.",
+       body:"<p><strong>Liquidation preferences</strong> (1x non-participating vs participating), <strong>anti-dilution</strong> (full ratchet vs weighted average), pro-rata rights, board composition, protective provisions, drag/tag.</p>",
+       build:"Pull a real template \u2014 the Y Combinator SAFE and the NVCA model term sheet are both free \u2014 and annotate every clause in your own words: what it does, who it favours, when it bites.", aside:""},
+    8:{t:"Sourcing & deal flow",
+       lede:"The best funds win on access, not just judgment.",
+       body:"<p>Where deals come from (networks, referrals, outbound, accelerators, data-driven sourcing) and what <strong>\u201cproprietary deal flow\u201d</strong> really means \u2014 the core challenge for any data-driven fund.</p>",
+       build:"Sketch a real sourcing funnel as a diagram: sources in \u2192 filtering stages \u2192 decision. Mark where a data-driven pipeline sits and where the leaks are.", aside:""},
+    9:{t:"Diligence & founder evaluation",
+       lede:"Your home turf \u2014 now put it in industry context.",
+       body:"<p>Commercial, technical, financial and legal diligence; the classic <strong>team / market / product / traction</strong> lenses; reference calls; and the biases (pattern-matching, halo effects) that data-driven approaches like yours try to correct.</p>",
+       build:"Write a one-page diligence checklist, then honestly note which items a data-driven pipeline automates well, which it does poorly, and which it doesn\u2019t touch.", aside:""},
+    10:{t:"Valuation",
+       lede:"Early-stage valuation is more negotiation than calculation.",
+       body:"<p>Comparables, ownership-target-driven pricing (working backwards from the check and the % wanted), and why later-stage methods (revenue multiples, DCF) <strong>don\u2019t</strong> apply early.</p>",
+       build:"Reverse a real headline round: given \u201craised \u00a3Xm at \u00a3Ym post,\u201d compute % sold, implied ownership, and what the investor needs at exit to hit a 10x.", aside:""},
+    11:{t:"Exits",
+       lede:"How the money actually comes back.",
+       body:"<p><strong>M&amp;A</strong> (the common case), <strong>IPO</strong> (rare, headline-grabbing), and <strong>secondaries</strong> (increasingly how early investors get liquidity early). Plus the waterfall \u2014 who gets paid first when preferences kick in.</p>",
+       build:"Reconstruct a public exit. Take a known acquisition or IPO, layer a plausible cap table with a 1x pref, and compute what each round returned. Watch preferences reshape a mediocre outcome.", aside:""},
+    12:{t:"The LP world & staying current",
+       lede:"Close the loop, then set fluency to compound on its own.",
+       body:"<p>Who funds the funders (pensions, endowments, funds-of-funds, family offices), what LPs want, and the UK/EU specifics (BVCA, British Business Bank, SEIS/EIS as a structural feature of the UK angel market).</p>",
+       build:"Subscribe to the keep-current stack, then add three recurring calendar blocks from the Ongoing Rhythm page. That\u2019s your engine after the plan ends.", aside:"See Passive Layer \u2192"}
+  };
+
+  // ---- render helpers ----
+  function svgTri(){return '<svg viewBox="0 0 12 12" fill="none"><path d="M6 1L11 11H1L6 1Z" fill="currentColor"/></svg>';}
+
+  function weekPane(w){
+    var p = pOf(w), d = weeks[w];
+    var aside = d.aside ? '<span class="aside">\u25B8 '+d.aside+'</span>' : '';
+    return '<div class="pane" style="--wc:'+p.color+'">'
+      + '<p class="eyebrow" style="color:'+p.color+'">'+p.n+' \u00b7 '+p.name+' \u00b7 Week '+w+'</p>'
+      + '<h2 class="title">'+d.t+'</h2>'
+      + '<p class="lede">'+d.lede+'</p>'
+      + d.body
+      + '<div class="build"><div class="bl">'+svgTri()+' This week you build</div><p>'+d.build+'</p>'+aside+'</div>'
+      + pager(w);
+  }
+
+  // linear order for pager
+  var order = ["start",1,2,3,4,5,6,7,8,9,10,11,12,"passive","rhythm","capstone"];
+  function labelOf(k){
+    if(k==="start")return{s:"Overview",t:"Overview"};
+    if(k==="passive")return{s:"Reference",t:"The passive layer"};
+    if(k==="rhythm")return{s:"Reference",t:"Ongoing rhythm"};
+    if(k==="capstone")return{s:"Reference",t:"Capstone"};
+    return{s:"Week "+k,t:weeks[k].t};
+  }
+  function pager(k){
+    var i = order.indexOf(k);
+    var prev = i>0 ? order[i-1] : null;
+    var next = i<order.length-1 ? order[i+1] : null;
+    var pl = prev!==null?labelOf(prev):null, nl = next!==null?labelOf(next):null;
+    var left = prev!==null
+      ? '<button data-key="'+prev+'"><span>\u2190 '+pl.s+'</span>'+pl.t+'</button>'
+      : '<button disabled><span>Start</span>\u00a0</button>';
+    var right = next!==null
+      ? '<button class="next" data-key="'+next+'"><span>'+nl.s+' \u2192</span>'+nl.t+'</button>'
+      : '<button class="next" disabled><span>End</span>\u00a0</button>';
+    return '<div class="pager">'+left+right+'</div>';
+  }
+
+  function startPane(){
+    var cards = phases.map(function(p){
+      var wr = p.weeks.length>1 ? "Weeks "+p.weeks[0]+"\u2013"+p.weeks[p.weeks.length-1] : "Week "+p.weeks[0];
+      return '<div class="pcard" data-key="'+p.weeks[0]+'" style="--pc:'+p.color+'" tabindex="0" role="button">'
+        + '<div class="pw">'+p.n+' \u00b7 '+wr+'</div>'
+        + '<div class="ph">'+p.name+'</div>'
+        + '<div class="pd">'+p.blurb+'</div></div>';
+    }).join("");
+    return '<div class="pane">'
+      + '<p class="eyebrow">The plan</p>'
+      + '<h2 class="title">Twelve weeks. One workbook. The whole VC lifecycle.</h2>'
+      + '<p class="lede">Each week pairs a concept with a small hands-on build \u2014 mostly spreadsheet models, because that\u2019s how the mechanics actually click. The builds <strong>accumulate</strong>: the fund model you start in Week 1 grows through cap tables and exits into a single lifecycle workbook by the capstone.</p>'
+      + '<p>If you already work near the deal \u2014 sourcing, diligence, or building tools for investors \u2014 you\u2019ll have a head start on some of this. The plan fills in the parts around that \u2014 fund economics, portfolio math, term-sheet mechanics, and exits \u2014 so the whole picture connects. Consume the podcasts and newsletters passively; do the builds when you\u2019ve got a focused hour.</p>'
+      + '<div class="phasegrid">'+cards+'</div>'
+      + '<button class="cta" data-key="1">Begin Week 1 \u2192</button>'
+      + '</div>';
+  }
+
+  function passivePane(){
+    var news = [
+      ["Paul Graham\u2019s essays","Foundational startup & investor mindset. Evergreen, free."],
+      ["Both Sides of the Table","Mark Suster \u2014 the best free writing on fund economics & term sheets."],
+      ["AVC / MBA Mondays","Fred Wilson\u2019s archive \u2014 short, plain-English pieces on exactly these mechanics."],
+      ["The Generalist","Mario Gabriele \u2014 deep dives on funds and companies."],
+      ["Carta blog","Cap-table and equity data \u2014 also a good source of startup benchmarks."],
+      ["Sifted","UK/European startup & VC news \u2014 your most relevant regional source. <span class=\"uk\">UK/EU</span>"],
+      ["SeedLegals blog","UK-specific SEIS/EIS/ASA mechanics, straight into your world. <span class=\"uk\">UK</span>"]
+    ];
+    var pods = [
+      ["Acquired","Long, superb company/industry teardowns \u2014 how value is built and exited."],
+      ["20VC","Harry Stebbings \u2014 UK-based; strong on fund mechanics and the current market. <span class=\"uk\">UK</span>"],
+      ["Invest Like the Best","Patrick O\u2019Shaughnessy \u2014 sharpens how you think about edge and compounding."],
+      ["Equity (TechCrunch)","Quick weekly pulse on deals and rounds."]
+    ];
+    function li(a){return '<li><span class="name">'+a[0]+'</span><span class="desc">'+a[1]+'</span></li>';}
+    return '<div class="pane">'
+      + '<p class="eyebrow">Reference</p><h2 class="title">The passive layer</h2>'
+      + '<p class="lede">Subscribe once, absorb continuously. This is what keeps fluency compounding after Week 12.</p>'
+      + '<h3>Newsletters & blogs</h3><ul class="reflist">'+news.map(li).join("")+'</ul>'
+      + '<h3>Podcasts</h3><ul class="reflist">'+pods.map(li).join("")+'</ul>'
+      + '<h3>Reference to dip into \u2014 not read cover-to-cover</h3><ul class="reflist">'
+      + li(["Venture Deals","Feld & Mendelson \u2014 the canonical term-sheet reference. Use it as a lookup when Weeks 6\u20137 raise questions, not a linear read."])
+      + '</ul>'
+      + pager("passive")+'</div>';
+  }
+
+  function rhythmPane(){
+    var rows = [
+      ["1\u00d7 / week","One podcast episode, passively."],
+      ["1\u00d7 / week","Skim Sifted + one newsletter (~15 min)."],
+      ["1\u00d7 / month","One hands-on build, or a real deal reconstructed end-to-end."]
+    ];
+    var r = rows.map(function(x){return '<li><span class="freq">'+x[0]+'</span><span class="what">'+x[1]+'</span></li>';}).join("");
+    return '<div class="pane">'
+      + '<p class="eyebrow">Reference</p><h2 class="title">Ongoing rhythm</h2>'
+      + '<p class="lede">After Week 12, drop the plan and keep the cadence. Three recurring blocks are enough to stay sharp.</p>'
+      + '<ul class="rhythm">'+r+'</ul>'
+      + '<p>Set these as recurring calendar events and you never have to think about it again \u2014 fluency maintains itself.</p>'
+      + pager("rhythm")+'</div>';
+  }
+
+  function capstonePane(){
+    return '<div class="pane">'
+      + '<p class="eyebrow">Reference</p><h2 class="title">Capstone</h2>'
+      + '<p class="lede">Take one real company you can find funding data on and build its full arc in a single workbook.</p>'
+      + '<p>Entry cap table \u2192 term sheet \u2192 dilution across two future rounds \u2192 a modeled exit \u2192 what an early investor\u2019s stake returns, and what that contributes to fund TVPI.</p>'
+      + '<div class="build" style="--wc:var(--p4)"><div class="bl" style="color:var(--p4)">'+svgTri()+' The test of fluency</div><p>If you can build that arc from memory \u2014 fund economics through exit, in one connected model \u2014 you\u2019re fluent end to end.</p></div>'
+      + pager("capstone")+'</div>';
+  }
+
+  // ---- state / routing ----
+  var visited = {};
+  var railEl = document.getElementById("rail");
+  var menuBtn = document.getElementById("menuBtn");
+  var panel = document.getElementById("panel");
+
+  function buildTrack(){
+    var html = "";
+    phases.forEach(function(p){
+      html += '<div class="phasegroup"><div class="phasehead"><span class="dot" style="background:'+p.color+'"></span>'
+        + '<span class="pn">'+p.n+'</span><span class="pt">'+p.name+'</span></div><ul class="track">';
+      p.weeks.forEach(function(w){
+        html += '<li class="weeklink" data-key="'+w+'" tabindex="0" role="button" style="--wc:'+p.color+'">'
+          + '<span class="rung"></span><span class="stop"></span>'
+          + '<span class="wn">W'+w+'</span><span class="wt">'+weeks[w].t+'</span></li>';
+      });
+      html += '</ul></div>';
+    });
+    document.getElementById("trackMount").innerHTML = html;
+  }
+
+  function render(key){
+    if(key==="start") panel.innerHTML = startPane();
+    else if(key==="passive") panel.innerHTML = passivePane();
+    else if(key==="rhythm") panel.innerHTML = rhythmPane();
+    else if(key==="capstone") panel.innerHTML = capstonePane();
+    else panel.innerHTML = weekPane(parseInt(key,10));
+
+    if(!isNaN(parseInt(key,10))) visited[key]=true;
+
+    // active states
+    document.querySelectorAll(".weeklink").forEach(function(el){
+      var k = el.getAttribute("data-key");
+      el.classList.toggle("active", k===String(key));
+      el.classList.toggle("visited", !!visited[k] && k!==String(key));
+    });
+    document.querySelectorAll(".toplink").forEach(function(el){
+      el.classList.toggle("active", el.getAttribute("data-key")===String(key));
+    });
+
+    window.scrollTo({top:0,behavior:"auto"});
+    railEl.classList.remove("open");
+    menuBtn.setAttribute("aria-expanded","false");
+  }
+
+  var valid = order.map(String);
+  function hashOf(key){ return /^\d+$/.test(String(key)) ? "w"+key : String(key); }
+  function keyOf(hash){
+    var h=(hash||"").replace(/^#/,"");
+    var m=/^w(\d+)$/.exec(h);
+    if(m) h=m[1];
+    return valid.indexOf(h)!==-1 ? h : null;
+  }
+  function initialKey(){
+    try{ var k=keyOf(location.hash); if(k!==null) return k; }catch(e){}
+    return "start";
+  }
+  function go(key){
+    var h="#"+hashOf(key);
+    try{ if(location.hash!==h) history.pushState(null,"",h); }catch(e){}
+    render(key);
+  }
+
+  // delegated clicks
+  document.addEventListener("click", function(e){
+    var t = e.target.closest("[data-key]");
+    if(t){ e.preventDefault(); go(t.getAttribute("data-key")); }
+  });
+  document.addEventListener("keydown", function(e){
+    if((e.key==="Enter"||e.key===" ") && document.activeElement){
+      var t = document.activeElement.closest && document.activeElement.closest("[data-key]");
+      if(t){ e.preventDefault(); go(t.getAttribute("data-key")); }
+    }
+  });
+  window.addEventListener("hashchange", function(){ render(initialKey()); });
+  menuBtn.addEventListener("click", function(){
+    var open = railEl.classList.toggle("open");
+    menuBtn.setAttribute("aria-expanded", open?"true":"false");
+  });
+
+  buildTrack();
+  render(initialKey());
+</script>
+</body>
+</html>
