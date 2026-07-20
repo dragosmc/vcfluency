@@ -173,6 +173,24 @@
   table.dt td{color:var(--ink-soft);}
   table.dt td:first-child{color:var(--ink);}
 
+  /* charts */
+  .fig{margin:26px 0;}
+  .fig svg{display:block;width:100%;height:auto;max-width:600px;}
+  .fig figcaption{font-family:"JetBrains Mono",monospace;font-size:11px;line-height:1.6;color:var(--ink-faint);margin-top:10px;max-width:600px;}
+  .chart{font-family:"JetBrains Mono",monospace;}
+  .chart .grid{stroke:var(--line);stroke-width:1;}
+  .chart .axis{stroke:var(--ink-faint);stroke-width:1;}
+  .chart .zero{stroke:var(--ink-faint);stroke-width:1;stroke-dasharray:3 3;}
+  .chart .tk{fill:var(--ink-faint);font-size:11px;}
+  .chart .axlbl{fill:var(--ink-soft);font-size:11px;}
+  .chart .lgd{fill:var(--ink-soft);font-size:11px;}
+  .chart .val{fill:var(--bg);font-weight:500;font-size:10.5px;}
+  .chart .s1{fill:var(--amber);} .chart .s2{fill:var(--p2);}
+  .chart .s3{fill:var(--p3);} .chart .s4{fill:var(--p4);}
+  .chart .l1{fill:none;stroke:var(--amber);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;}
+  .chart .l2{fill:none;stroke:var(--p2);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round;}
+  .chart .l3{fill:none;stroke:var(--p3);stroke-width:2.5;stroke-dasharray:6 4;stroke-linejoin:round;}
+
   /* reference lists */
   .reflist{list-style:none;margin:6px 0 22px;padding:0;}
   .reflist li{
@@ -264,6 +282,10 @@
     </div>
     <a class="toplink" data-key="start" href="#start">Overview</a>
     <div id="trackMount"></div>
+    <div class="phasegroup">
+      <div class="phasehead"><span class="pn">Reference</span></div>
+      <a class="toplink" data-key="glossary" href="#glossary">Glossary &amp; acronyms</a>
+    </div>
     <p class="note">Read straight through or dip into any chapter. Each one stands alone, explains the mechanics from first principles, and links its sources.</p>
   </aside>
 
@@ -336,6 +358,7 @@
 
 <p>The early dip has three causes acting together. First, <strong>fees come out immediately</strong> — the fund is paying 2% a year from day one, so paid-in capital exceeds portfolio value before anything appreciates on paper. Second, <strong>losers surface before winners</strong>: weak companies fail and get written down within two or three years, while the breakout companies take seven-plus years to mature and are held at cost until a priced round or exit revalues them. Third, illiquid holdings are marked conservatively, so unrealised gains lag reality. The result: measured IRR is typically negative for the first three to five years, then inflects as exits arrive. A savvy LP treats early negative marks as expected physics — and treats a GP who blames the J-curve for genuinely poor performance with suspicion.</p>
 
+<figure class="fig"><svg class="chart" viewBox="0 0 640 360" role="img" preserveAspectRatio="xMidYMid meet"><title>The J-curve</title><desc>Cumulative net cash to LPs for a 100 million pound fund: negative for years, then rising above the line.</desc><line class="grid" x1="60" y1="308.0" x2="620" y2="308.0"/><text class="tk" x="52.0" y="312.0" text-anchor="end">£-100m</text><line class="grid" x1="60" y1="191.3" x2="620" y2="191.3"/><text class="tk" x="52.0" y="195.3" text-anchor="end">£0m</text><line class="grid" x1="60" y1="74.7" x2="620" y2="74.7"/><text class="tk" x="52.0" y="78.7" text-anchor="end">£100m</text><line class="zero" x1="60" y1="191.3" x2="620" y2="191.3"/><text class="tk" x="60.0" y="326.0" text-anchor="middle">yr0</text><text class="tk" x="153.3" y="326.0" text-anchor="middle">yr1</text><text class="tk" x="246.7" y="326.0" text-anchor="middle">yr2</text><text class="tk" x="340.0" y="326.0" text-anchor="middle">yr3</text><text class="tk" x="433.3" y="326.0" text-anchor="middle">yr6</text><text class="tk" x="526.7" y="326.0" text-anchor="middle">yr8</text><text class="tk" x="620.0" y="326.0" text-anchor="middle">yr10</text><polyline class="l1" points="60.0,220.5 153.3,249.7 246.7,278.8 340.0,308.0 433.3,284.7 526.7,144.7 620.0,28.0"/><circle class="s1" cx="60.0" cy="220.5" r="3.2"/><circle class="s1" cx="153.3" cy="249.7" r="3.2"/><circle class="s1" cx="246.7" cy="278.8" r="3.2"/><circle class="s1" cx="340.0" cy="308.0" r="3.2"/><circle class="s1" cx="433.3" cy="284.7" r="3.2"/><circle class="s1" cx="526.7" cy="144.7" r="3.2"/><circle class="s1" cx="620.0" cy="28.0" r="3.2"/><line class="axis" x1="60" y1="28" x2="60" y2="308"/><line class="axis" x1="60" y1="308" x2="620" y2="308"/><text class="axlbl" x="14" y="16" text-anchor="start">£m</text></svg><figcaption>The J-curve — cumulative net cash to LPs for the £100m fund. Fees and calls push it deep negative for years before exits pull it up to a +£140m (2.4× DPI) finish.</figcaption></figure>
 <h3>WORKED EXAMPLE: FEE DRAG AND WHAT ACTUALLY GETS INVESTED</h3>
 
 <div class="callout"><div class="cl">▸ Worked example</div><p>Take a <strong>£100m fund</strong> with a ten-year life and a stepped fee: 2.0% of committed capital during the five-year investment period, then tapering by 0.25% a year through harvest. We compute total fees, how much capital is left to invest, and what that does to returns.</p></div>
@@ -422,6 +445,7 @@
 
 <div class="callout"><div class="cl">▸ Worked example</div><p>Consider a £30m fund that writes a £1m cheque into each of 30 companies (we ignore reserves for now to isolate the effect). Outcomes land like this: <strong>20 companies return 0x</strong> (£0), <strong>6 return 1x</strong> (£6m total — investors just get their money back), <strong>3 return 3x</strong> (£9m total), and <strong>1 returns 50x</strong> (£50m). Total proceeds: £0 + £6m + £9m + £50m = <strong>£65m</strong>, a gross fund multiple of 65 ÷ 30 = <strong>2.17x</strong>. Now look at where that came from: the single 50x company produced £50m — <strong>77% of everything the fund returned, and 1.67x the entire fund on its own</strong>. Strip out just that one deal and the fund returns £15m on £30m — a <strong>0.5x disaster</strong> that loses half its capital, despite 9 of the remaining 29 companies "working". The outlier is not the icing. It is the cake.</p></div>
 
+<figure class="fig"><svg class="chart" viewBox="0 0 640 360" role="img" preserveAspectRatio="xMidYMid meet"><title>Power-law proceeds</title><desc>Proceeds in millions by outcome group in a 30-company portfolio; the single 50x company returns 50 million, far more than all others combined.</desc><line class="grid" x1="60" y1="308.0" x2="620" y2="308.0"/><text class="tk" x="52.0" y="312.0" text-anchor="end">£0m</text><line class="grid" x1="60" y1="196.0" x2="620" y2="196.0"/><text class="tk" x="52.0" y="200.0" text-anchor="end">£20m</text><line class="grid" x1="60" y1="84.0" x2="620" y2="84.0"/><text class="tk" x="52.0" y="88.0" text-anchor="end">£40m</text><rect class="s1" x="79.6" y="308.0" width="90.7" height="0.0"/><text class="tk" x="130.0" y="326.0" text-anchor="middle">20 × 0x</text><rect class="s1" x="219.6" y="274.4" width="90.7" height="33.6"/><text class="tk" x="270.0" y="326.0" text-anchor="middle">6 × 1x</text><rect class="s1" x="359.6" y="257.6" width="90.7" height="50.4"/><text class="tk" x="410.0" y="326.0" text-anchor="middle">3 × 3x</text><rect class="s1" x="499.6" y="28.0" width="90.7" height="280.0"/><text class="tk" x="550.0" y="326.0" text-anchor="middle">1 × 50x</text><line class="axis" x1="60" y1="28" x2="60" y2="308"/><line class="axis" x1="60" y1="308" x2="620" y2="308"/><text class="axlbl" x="14" y="16">£m</text></svg><figcaption>Where the £65m came from. The single 50× company (£50m) dwarfs the other 29 companies combined (£15m) — strip it out and the fund loses half its capital.</figcaption></figure>
 <h3>THE FUND RETURNER</h3>
 
 <p>That worked example gives us the single most important concept in portfolio design: the <strong>fund returner</strong> — one investment whose proceeds equal or exceed the entire fund. Because the power law guarantees your result will be dominated by one or two names, every investment must be underwritten to a brutal test: <em>if this works, can it plausibly return the whole fund by itself?</em> If the honest answer is no, the deal cannot move the needle even in its best case, and it is a poor use of a portfolio slot — however "safe" or "reasonable" it looks.</p>
@@ -595,6 +619,7 @@
 
 <p><strong>What is "real" here.</strong> Of the 3.00x total value, 2.40x is banked cash (DPI) and only 0.60x is still an estimate (RVPI) — a healthy, mostly-realised fund. The ~16% IRR is respectable but far below what the same 3.0x would have shown had the exits come sooner: pull the £120m year-8 distribution forward to year 5 and the IRR jumps past 20%, with TVPI, DPI and MOIC totally unchanged. That single counterfactual is the whole lesson — <em>the multiples measure how much, the IRR measures how fast, and only cash (DPI) is beyond dispute.</em></p>
 
+<figure class="fig"><svg class="chart" viewBox="0 0 640 360" role="img" preserveAspectRatio="xMidYMid meet"><title>TVPI vs DPI over a fund's life</title><desc>Total value (TVPI) rises early on paper while distributed cash (DPI) lags for years, the two converging only as the fund realises.</desc><line class="grid" x1="60" y1="308.0" x2="620" y2="308.0"/><text class="tk" x="52.0" y="312.0" text-anchor="end">0x</text><line class="grid" x1="60" y1="214.7" x2="620" y2="214.7"/><text class="tk" x="52.0" y="218.7" text-anchor="end">1x</text><line class="grid" x1="60" y1="121.3" x2="620" y2="121.3"/><text class="tk" x="52.0" y="125.3" text-anchor="end">2x</text><line class="grid" x1="60" y1="28.0" x2="620" y2="28.0"/><text class="tk" x="52.0" y="32.0" text-anchor="end">3x</text><text class="tk" x="60.0" y="326.0" text-anchor="middle">yr0</text><text class="tk" x="200.0" y="326.0" text-anchor="middle">yr3</text><text class="tk" x="340.0" y="326.0" text-anchor="middle">yr6</text><text class="tk" x="480.0" y="326.0" text-anchor="middle">yr8</text><text class="tk" x="620.0" y="326.0" text-anchor="middle">yr10</text><polyline class="l1" points="60.0,214.7 200.0,233.3 340.0,158.7 480.0,112.0 620.0,28.0"/><circle class="s1" cx="60.0" cy="214.7" r="3.2"/><circle class="s1" cx="200.0" cy="233.3" r="3.2"/><circle class="s1" cx="340.0" cy="158.7" r="3.2"/><circle class="s1" cx="480.0" cy="112.0" r="3.2"/><circle class="s1" cx="620.0" cy="28.0" r="3.2"/><polyline class="l2" points="60.0,308.0 200.0,308.0 340.0,289.3 480.0,196.0 620.0,84.0"/><circle class="s2" cx="60.0" cy="308.0" r="3.2"/><circle class="s2" cx="200.0" cy="308.0" r="3.2"/><circle class="s2" cx="340.0" cy="289.3" r="3.2"/><circle class="s2" cx="480.0" cy="196.0" r="3.2"/><circle class="s2" cx="620.0" cy="84.0" r="3.2"/><line class="axis" x1="60" y1="28" x2="60" y2="308"/><line class="axis" x1="60" y1="308" x2="620" y2="308"/><rect class="s1" x="60" y="344" width="11" height="11" rx="2"/><text class="lgd" x="76" y="354">TVPI</text><rect class="s2" x="134" y="344" width="11" height="11" rx="2"/><text class="lgd" x="150" y="354">DPI</text></svg><figcaption>The £100m fund's TVPI vs DPI. Total value (paper + cash) leads; realised cash (DPI) lags for years, then converges as exits land — which is why DPI, not TVPI, is the honest metric.</figcaption></figure>
 <h3>BENCHMARKING: VINTAGE-YEAR QUARTILES</h3>
 
 <p>An absolute multiple is meaningless without context: a 2.0x from a 2012 vintage (a decade to work, into a huge bull market) is unremarkable; a 2.0x from a 2020 vintage might be exceptional. So performance is benchmarked against the <strong>vintage year</strong> — the year the fund began investing — and ranked into <strong>quartiles</strong> against peers of the same vintage. "Top-quartile" is the industry's shorthand for genuine outperformance.</p>
@@ -697,6 +722,7 @@
 
 <div class="callout"><div class="cl">▸ Key idea</div><p>Owning a smaller share of a much larger, more valuable company is the desired outcome. Founders who cling to percentage and refuse to dilute usually end up with 100% of something small. The arithmetic to watch is not "how much am I giving up" but "does the new money raise the whole valuation by more than the ownership it costs me."</p></div>
 
+<figure class="fig"><svg class="chart" viewBox="0 0 640 360" role="img" preserveAspectRatio="xMidYMid meet"><title>Ownership across rounds</title><desc>Ownership percentages by holder across three rounds; the founders' share falls from 80 to 48 percent as new investors are added.</desc><line class="grid" x1="60" y1="308.0" x2="620" y2="308.0"/><text class="tk" x="52.0" y="312.0" text-anchor="end">0%</text><line class="grid" x1="60" y1="238.0" x2="620" y2="238.0"/><text class="tk" x="52.0" y="242.0" text-anchor="end">25%</text><line class="grid" x1="60" y1="168.0" x2="620" y2="168.0"/><text class="tk" x="52.0" y="172.0" text-anchor="end">50%</text><line class="grid" x1="60" y1="98.0" x2="620" y2="98.0"/><text class="tk" x="52.0" y="102.0" text-anchor="end">75%</text><line class="grid" x1="60" y1="28.0" x2="620" y2="28.0"/><text class="tk" x="52.0" y="32.0" text-anchor="end">100%</text><rect class="s1" x="101.1" y="84.0" width="104.5" height="224.0"/><text class="val" x="153.3" y="200.0" text-anchor="middle">80%</text><rect class="s2" x="101.1" y="28.0" width="104.5" height="56.0"/><text class="val" x="153.3" y="60.0" text-anchor="middle">20%</text><text class="tk" x="153.3" y="326.0" text-anchor="middle">Seed</text><rect class="s1" x="287.7" y="140.0" width="104.5" height="168.0"/><text class="val" x="340.0" y="228.0" text-anchor="middle">60%</text><rect class="s2" x="287.7" y="98.0" width="104.5" height="42.0"/><text class="val" x="340.0" y="123.0" text-anchor="middle">15%</text><rect class="s3" x="287.7" y="28.0" width="104.5" height="70.0"/><text class="val" x="340.0" y="67.0" text-anchor="middle">25%</text><text class="tk" x="340.0" y="326.0" text-anchor="middle">Series A</text><rect class="s1" x="474.4" y="173.6" width="104.5" height="134.4"/><text class="val" x="526.7" y="244.8" text-anchor="middle">48%</text><rect class="s2" x="474.4" y="140.0" width="104.5" height="33.6"/><text class="val" x="526.7" y="160.8" text-anchor="middle">12%</text><rect class="s3" x="474.4" y="84.0" width="104.5" height="56.0"/><text class="val" x="526.7" y="116.0" text-anchor="middle">20%</text><rect class="s4" x="474.4" y="28.0" width="104.5" height="56.0"/><text class="val" x="526.7" y="60.0" text-anchor="middle">20%</text><text class="tk" x="526.7" y="326.0" text-anchor="middle">Series B</text><line class="axis" x1="60" y1="28" x2="60" y2="308"/><line class="axis" x1="60" y1="308" x2="620" y2="308"/><rect class="s1" x="60" y="344" width="11" height="11" rx="2"/><text class="lgd" x="76" y="354">Founders</text><rect class="s2" x="170" y="344" width="11" height="11" rx="2"/><text class="lgd" x="186" y="354">Seed</text><rect class="s3" x="244" y="344" width="11" height="11" rx="2"/><text class="lgd" x="260" y="354">Series A</text><rect class="s4" x="354" y="344" width="11" height="11" rx="2"/><text class="lgd" x="370" y="354">Series B</text></svg><figcaption>Ownership across Meridian's rounds. Founders fall 80% → 60% → 48% — yet the value of that shrinking slice climbs into the tens of millions as the pie grows.</figcaption></figure>
 <h3>GRADUATION: THE ODDS OF CLIMBING</h3>
 
 <p>Most companies do not make it up the whole ladder — and the statistics matter because they define how VCs price risk. The hardest single step is <strong>seed to Series A</strong>. Carta's cohort data shows the two-year conversion rate collapsing from around 30% for the 2018 seed cohort to roughly 15% for the 2022 cohort — the so-called "Series A crunch." Even over four years, only around half of a strong seed cohort reaches an A. Once past that bottleneck, progression improves markedly: historically around 60% of Series A companies reach Series B, and similar rates apply from B to C and C to D. The implication for founders is stark — raise enough at seed to genuinely clear the Series A bar, because the market will not extend infinite patience.</p>
@@ -773,6 +799,16 @@
 <p>The original 2013 SAFE was a <strong>pre-money SAFE</strong>: its cap referred to the company's value <em>before</em> the new priced-round money. The problem was dilution accounting. If a founder sold several pre-money SAFEs, each holder's eventual percentage depended on how many <em>other</em> SAFEs were sold and how they interacted — nobody could state their ownership until the whole stack converted at once. Founders routinely sold far more of the company than they realised.</p>
 
 <p>In 2018 YC replaced it with the <strong>post-money SAFE</strong>, where the cap is measured <em>after</em> all SAFE money is counted (but still before the new priced-round investment dilutes everyone). The payoff is arithmetic clarity: a £500k post-money SAFE at a £10m post-money cap is exactly 5% of the company, full stop, knowable the day it is signed. The trade-off is that this certainty for the investor comes at the founder's expense — post-money SAFEs push more of the future dilution onto the founder, because SAFE holders no longer dilute each other. The lesson for founders: track the running total of SAFEs sold, because each one is a fixed, non-diluting claim on the cap table.</p>
+
+<div class="callout"><div class="cl">▸ Worked example</div><p>A solo founder owns <strong>100%</strong> of her company (fully diluted, before any option pool) and raises seed money over six months through <strong>three separate post-money SAFEs</strong>, each signed at a different moment as the company's prospects improve. For a post-money SAFE the holder's fixed ownership is just <strong>amount ÷ post-money cap</strong> — a number knowable the day the paper is signed:</p>
+<div class="tblwrap"><table class="dt"><thead><tr><th>SAFE</th><th>Amount invested</th><th>Post-money cap</th><th>Fixed ownership (amount ÷ cap)</th></tr></thead><tbody>
+<tr><td>SAFE A (earliest)</td><td>£1,000,000</td><td>£10,000,000</td><td>10.0%</td></tr>
+<tr><td>SAFE B</td><td>£500,000</td><td>£10,000,000</td><td>5.0%</td></tr>
+<tr><td>SAFE C (latest)</td><td>£300,000</td><td>£6,000,000</td><td>5.0%</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>£1,800,000</strong></td><td>—</td><td><strong>20.0%</strong></td></tr>
+</tbody></table></div>
+<p><strong>They stack additively.</strong> Because each post-money SAFE is a fixed claim that does <em>not</em> dilute the others, their percentages simply add up: 10% + 5% + 5% = <strong>20%</strong>. When all three convert at the priced round, the SAFE holders together hold 20% of the company <em>before</em> the new round money arrives, so the founder's stake drops from 100% to <strong>80%</strong> — a combined <strong>20 percentage-point dilution</strong> — with none of it landing on the SAFE investors.</p>
+<p><strong>Why this stings.</strong> Under the old <em>pre-money</em> SAFE the three holders would have diluted <em>each other</em> on conversion, softening the hit to the founder. Post-money, that cushion is gone: every point the founder later gives to the Series A comes on top of this 20%. Note too that SAFE C bought the same 5% as SAFE B for £200k less, because its lower £6m cap reflects the company being nearly done raising — later money at a tighter cap is not always cheaper per point.</p></div>
 
 <h3>THE UK ADVANCE SUBSCRIPTION AGREEMENT (ASA)</h3>
 
@@ -930,6 +966,7 @@
 
 <p>Read the founder row top to bottom: 100% → 70% → 48% → 36%. That arc is normal and, as Fred Wilson argues in <a href="https://avc.com/2010/10/employee-equity-dilution/">Employee Equity: Dilution</a>, healthy — because the <em>value</em> of that shrinking slice is exploding. The founders' 35.8% at Series B is worth roughly 0.358 × £117.3m ≈ £42m, versus their 70% of a £5m company (£3.5m) at Seed. A smaller share of a much larger pie. Dilution only hurts when valuation doesn't grow to compensate — a "down round," where you sell more shares at a <em>lower</em> price and the percentage loss buys you nothing.</p>
 
+<figure class="fig"><svg class="chart" viewBox="0 0 640 360" role="img" preserveAspectRatio="xMidYMid meet"><title>Cap-table ownership across three rounds</title><desc>Ownership percentages across four snapshots; founders fall from 100 to 36 percent while investors and the option pool grow.</desc><line class="grid" x1="60" y1="308.0" x2="620" y2="308.0"/><text class="tk" x="52.0" y="312.0" text-anchor="end">0%</text><line class="grid" x1="60" y1="238.0" x2="620" y2="238.0"/><text class="tk" x="52.0" y="242.0" text-anchor="end">25%</text><line class="grid" x1="60" y1="168.0" x2="620" y2="168.0"/><text class="tk" x="52.0" y="172.0" text-anchor="end">50%</text><line class="grid" x1="60" y1="98.0" x2="620" y2="98.0"/><text class="tk" x="52.0" y="102.0" text-anchor="end">75%</text><line class="grid" x1="60" y1="28.0" x2="620" y2="28.0"/><text class="tk" x="52.0" y="32.0" text-anchor="end">100%</text><rect class="s1" x="90.8" y="28.0" width="78.4" height="280.0"/><text class="val" x="130.0" y="172.0" text-anchor="middle">100%</text><text class="tk" x="130.0" y="326.0" text-anchor="middle">Incorp.</text><rect class="s1" x="230.8" y="112.0" width="78.4" height="196.0"/><text class="val" x="270.0" y="214.0" text-anchor="middle">70%</text><rect class="s2" x="230.8" y="56.0" width="78.4" height="56.0"/><text class="val" x="270.0" y="88.0" text-anchor="middle">20%</text><rect class="s3" x="230.8" y="28.0" width="78.4" height="28.0"/><text class="val" x="270.0" y="46.0" text-anchor="middle">10%</text><text class="tk" x="270.0" y="326.0" text-anchor="middle">Post-Seed</text><rect class="s1" x="370.8" y="173.3" width="78.4" height="134.7"/><text class="val" x="410.0" y="244.7" text-anchor="middle">48%</text><rect class="s2" x="370.8" y="66.6" width="78.4" height="106.7"/><text class="val" x="410.0" y="124.0" text-anchor="middle">38%</text><rect class="s3" x="370.8" y="28.3" width="78.4" height="38.4"/><text class="val" x="410.0" y="51.5" text-anchor="middle">13%</text><text class="tk" x="410.0" y="326.0" text-anchor="middle">Post-A</text><rect class="s1" x="510.8" y="207.8" width="78.4" height="100.2"/><text class="val" x="550.0" y="261.9" text-anchor="middle">35%</text><rect class="s2" x="510.8" y="77.8" width="78.4" height="129.9"/><text class="val" x="550.0" y="146.8" text-anchor="middle">46%</text><rect class="s3" x="510.8" y="27.7" width="78.4" height="50.1"/><text class="val" x="550.0" y="56.8" text-anchor="middle">17%</text><text class="tk" x="550.0" y="326.0" text-anchor="middle">Post-B</text><line class="axis" x1="60" y1="28" x2="60" y2="308"/><line class="axis" x1="60" y1="308" x2="620" y2="308"/><rect class="s1" x="60" y="344" width="11" height="11" rx="2"/><text class="lgd" x="76" y="354">Founders</text><rect class="s2" x="170" y="344" width="11" height="11" rx="2"/><text class="lgd" x="186" y="354">Investors</text><rect class="s3" x="289" y="344" width="11" height="11" rx="2"/><text class="lgd" x="305" y="354">Option pool</text></svg><figcaption>The three-round simulation. Founders go 100% → 70% → 48% → 36% as investors and the option pool expand — normal, and healthy while each round steps the valuation up.</figcaption></figure>
 <h3>PRO-RATA AND ANTI-DILUTION, ON THE CAP TABLE</h3>
 
 <p>Two term-sheet clauses (covered fully in the term-sheet chapter) show up directly as cap-table arithmetic. <strong>Pro-rata rights</strong> let an existing investor buy enough of a new round to hold their percentage steady. In the simulation, the Seed investor without pro-rata would have drifted to ~10.5% by Series B; by writing a £3m cheque they held 12.8%. Pro-rata is not free — it costs fresh capital — but it lets conviction investors defend their winners, and it comes out of the allocation new leads wanted, so it is often contested.</p>
@@ -1001,6 +1038,7 @@
 
 <div class="callout"><div class="cl">▸ Watch out</div><p>Preferences <strong>stack</strong> across rounds. By Series C there may be three layers of preference sitting ahead of common. In a modest exit — the most common outcome in venture — the preference stack can consume the entire sale price, leaving founders and employees with nothing while investors are made whole. Always model your cap table against a <em>disappointing</em> exit, not just the dream one.</p></div>
 
+<figure class="fig"><svg class="chart" viewBox="0 0 640 360" role="img" preserveAspectRatio="xMidYMid meet"><title>Founder proceeds vs exit size</title><desc>Founder proceeds under a 1x non-participating versus 1x participating preference across exit sizes; participating always pays founders less.</desc><line class="grid" x1="60" y1="308.0" x2="620" y2="308.0"/><text class="tk" x="52.0" y="312.0" text-anchor="end">£0m</text><line class="grid" x1="60" y1="191.3" x2="620" y2="191.3"/><text class="tk" x="52.0" y="195.3" text-anchor="end">£10m</text><line class="grid" x1="60" y1="74.7" x2="620" y2="74.7"/><text class="tk" x="52.0" y="78.7" text-anchor="end">£20m</text><text class="tk" x="60.0" y="326.0" text-anchor="middle">£0m</text><text class="tk" x="140.0" y="326.0" text-anchor="middle">£2m</text><text class="tk" x="220.0" y="326.0" text-anchor="middle">£5m</text><text class="tk" x="300.0" y="326.0" text-anchor="middle">£8m</text><text class="tk" x="380.0" y="326.0" text-anchor="middle">£10m</text><text class="tk" x="460.0" y="326.0" text-anchor="middle">£15m</text><text class="tk" x="540.0" y="326.0" text-anchor="middle">£20m</text><text class="tk" x="620.0" y="326.0" text-anchor="middle">£30m</text><polyline class="l1" points="60.0,308.0 140.0,308.0 220.0,273.0 300.0,238.0 380.0,214.7 460.0,168.0 540.0,121.3 620.0,28.0"/><circle class="s1" cx="60.0" cy="308.0" r="3.2"/><circle class="s1" cx="140.0" cy="308.0" r="3.2"/><circle class="s1" cx="220.0" cy="273.0" r="3.2"/><circle class="s1" cx="300.0" cy="238.0" r="3.2"/><circle class="s1" cx="380.0" cy="214.7" r="3.2"/><circle class="s1" cx="460.0" cy="168.0" r="3.2"/><circle class="s1" cx="540.0" cy="121.3" r="3.2"/><circle class="s1" cx="620.0" cy="28.0" r="3.2"/><polyline class="l2" points="60.0,308.0 140.0,308.0 220.0,280.0 300.0,252.0 380.0,233.3 460.0,186.7 540.0,140.0 620.0,46.7"/><circle class="s2" cx="60.0" cy="308.0" r="3.2"/><circle class="s2" cx="140.0" cy="308.0" r="3.2"/><circle class="s2" cx="220.0" cy="280.0" r="3.2"/><circle class="s2" cx="300.0" cy="252.0" r="3.2"/><circle class="s2" cx="380.0" cy="233.3" r="3.2"/><circle class="s2" cx="460.0" cy="186.7" r="3.2"/><circle class="s2" cx="540.0" cy="140.0" r="3.2"/><circle class="s2" cx="620.0" cy="46.7" r="3.2"/><line class="axis" x1="60" y1="28" x2="60" y2="308"/><line class="axis" x1="60" y1="308" x2="620" y2="308"/><rect class="s1" x="60" y="344" width="11" height="11" rx="2"/><text class="lgd" x="76" y="354">Non-participating</text><rect class="s2" x="251" y="344" width="11" height="11" rx="2"/><text class="lgd" x="267" y="354">Participating</text></svg><figcaption>What the founders keep (£2m for 20%, 1× pref) across exit sizes. Participating preferred ("double-dip") pays founders less at every outcome — the gap is what participation transfers to the investor.</figcaption></figure>
 <h3>ANTI-DILUTION PROTECTION</h3>
 
 <p><strong>Anti-dilution</strong> protects an investor if the company later raises money at a <em>lower</em> price per share than they paid — a "down round". It adjusts the rate at which their preferred shares convert into common, effectively handing them extra shares for free to compensate for the drop. It only bites in a down round; in flat or up rounds it never triggers. Feld's <a href="https://feld.com/archives/2005/03/term-sheet-anti-dilution/">anti-dilution post</a> lays out the two flavours.</p>
@@ -1140,6 +1178,7 @@
 
 <div class="callout"><div class="cl">▸ Key idea</div><p>To make 10 seed investments you realistically need to <strong>see on the order of 1,000–2,000 companies a year</strong>. The exact number is governed less by how many you invite in and more by your conversion and win rates — which is why the cheapest way to grow is often to improve conversion, not volume.</p></div>
 
+<figure class="fig"><svg class="chart" viewBox="0 0 640 360" role="img" preserveAspectRatio="xMidYMid meet"><title>The sourcing funnel</title><desc>A sourcing funnel narrowing from 1,200 leads seen to 10 investments closed, roughly 120 to 1.</desc><polygon class="s1" points="146.4,28.0 493.6,28.0 363.4,66.3 276.6,66.3" opacity="0.9"/><text class="val" x="320.0" y="51.1" text-anchor="middle">1,200</text><text class="axlbl" x="56.0" y="51.1" text-anchor="start">Leads seen</text><polygon class="s2" points="276.6,74.7 363.4,74.7 337.4,112.9 302.6,112.9" opacity="0.9"/><text class="val" x="320.0" y="97.8" text-anchor="middle">300</text><text class="axlbl" x="56.0" y="97.8" text-anchor="start">Screened</text><polygon class="s3" points="302.6,121.3 337.4,121.3 325.8,159.6 314.2,159.6" opacity="0.9"/><text class="val" x="320.0" y="144.5" text-anchor="middle">120</text><text class="axlbl" x="56.0" y="144.5" text-anchor="start">Met</text><polygon class="s4" points="314.2,168.0 325.8,168.0 321.7,206.3 318.3,206.3" opacity="0.9"/><text class="val" x="320.0" y="191.1" text-anchor="middle">40</text><text class="axlbl" x="56.0" y="191.1" text-anchor="start">Diligenced</text><polygon class="s1" points="318.3,214.7 321.7,214.7 321.4,252.9 318.6,252.9" opacity="0.9"/><text class="val" x="320.0" y="237.8" text-anchor="middle">12</text><text class="axlbl" x="56.0" y="237.8" text-anchor="start">Term sheets</text><polygon class="s2" points="318.6,261.3 321.4,261.3 321.0,299.6 319.0,299.6" opacity="0.9"/><text class="val" x="320.0" y="284.5" text-anchor="middle">10</text><text class="axlbl" x="56.0" y="284.5" text-anchor="start">Closed</text></svg><figcaption>The seed-fund funnel: ~1,200 companies seen to make 10 investments — about 120:1. Each stage's conversion multiplies down.</figcaption></figure>
 <h3>VOLUME VERSUS CONVERSION</h3>
 
 <p>There are two ways to make the funnel produce more good investments, and they trade off against each other. You can widen the <strong>top</strong> — see more companies — or you can improve <strong>conversion and selectivity</strong> at each gate. Naively, more volume looks strictly good. In practice it is not free: every additional lead consumes screening and meeting time, and beyond a point extra volume is dominated by lower-quality inbound that dilutes attention and pushes your team toward superficial screening. A funnel that doubles its leads but halves the care taken at each stage can easily close <em>fewer</em> good deals.</p>
@@ -1261,6 +1300,25 @@
 <p><strong>Cohort analysis</strong> groups customers by when they joined and tracks each group over time. It answers the question a topline chart hides: are customers <em>staying</em>? A company can post rising revenue while every cohort quietly bleeds out, kept afloat only by ever-larger acquisition. Flat or upward-sloping retention curves — especially <strong>net revenue retention above 100%</strong>, where existing customers spend more over time than churned ones take away — are among the strongest positive signals in all of diligence, because they mean the business compounds rather than leaks (<a href="https://www.forentrepreneurs.com/saas-metrics-2/">David Skok, SaaS Metrics 2.0</a>).</p>
 
 <p><strong>Unit economics</strong> ask whether one customer is profitable over their lifetime. The two workhorse figures are <strong>CAC</strong> (fully-loaded cost to acquire a customer) and <strong>LTV</strong> (gross-margin profit that customer generates before churning). The rough conventions: <strong>LTV:CAC of roughly 3:1 or better</strong>, and <strong>CAC payback under about 12 months</strong>. Below those thresholds, growth destroys cash; above them, every pound of spend is an investment rather than a subsidy. Beware the common manipulations: CAC that excludes salaries, LTV that assumes optimistic lifetimes, and blended CAC that hides expensive paid channels behind cheap organic ones.</p>
+
+<div class="callout"><div class="cl">▸ Worked example</div><p>A seed company hands you its acquisition figures for the month. Work them from the raw inputs rather than trusting its summary slide.</p>
+<div class="tblwrap"><table class="dt"><thead><tr><th>Input</th><th>Value</th></tr></thead><tbody>
+<tr><td>Marketing &amp; ad spend</td><td>£40,000 / month</td></tr>
+<tr><td>New customers acquired</td><td>100 / month</td></tr>
+<tr><td>ARPU (revenue per customer)</td><td>£120 / month</td></tr>
+<tr><td>Gross margin</td><td>80%</td></tr>
+<tr><td>Monthly churn</td><td>4%</td></tr>
+</tbody></table></div>
+<p>The derivation is four short steps:</p>
+<ul>
+<li><strong>CAC</strong> = spend ÷ new customers = £40,000 ÷ 100 = <strong>£400</strong>.</li>
+<li><strong>Gross-margin profit per customer per month</strong> = £120 × 80% = <strong>£96</strong>.</li>
+<li><strong>Average customer lifetime</strong> = 1 ÷ monthly churn = 1 ÷ 0.04 = <strong>25 months</strong>.</li>
+<li><strong>LTV</strong> = £96 × 25 = <strong>£2,400</strong>.</li>
+</ul>
+<p>That gives <strong>LTV:CAC = £2,400 ÷ £400 = 6:1</strong> and <strong>CAC payback = £400 ÷ £96 ≈ 4.2 months</strong>. Both clear the conventions comfortably — well above 3:1 and far under 12 months — so on these numbers the growth is healthy: each new customer repays their acquisition cost in about a quarter and then generates roughly five more times that in gross profit.</p>
+<p>Now the way it gets gamed. The £400 CAC counted only ad spend and quietly omitted the two-person sales team who actually close the deals — say £20,000/month fully loaded. Fold that in and CAC becomes £60,000 ÷ 100 = <strong>£600</strong>, which drops the ratio to <strong>4:1</strong> and stretches payback to <strong>≈ 6.3 months</strong>. Still respectable, but a third weaker than the headline — and if the tidy 4% churn came from a young cohort that hasn't yet had time to leave, the true lifetime is shorter, LTV falls further, and the picture can slide toward the 3:1 line. Always rebuild these ratios from the raw inputs, and insist that CAC be genuinely fully loaded.</p>
+</div>
 
 <h3>COMMON RED FLAGS</h3>
 
@@ -1404,6 +1462,20 @@
 
 <div class="callout"><div class="cl">▸ Worked example</div><p>Return to the £2m at £8m pre / £10m post deal, and now require a 15% post-financing option pool carved from the pre-money. On a fully-diluted basis the pool takes 15% of the company off the top; the investor still takes 20%; the founders keep the remaining 65% — not the 80% the headline implied. The investor's stake is unchanged, so the entire 15% comes out of the founders' hide. To hold the founders at 80%−(a pool from post-money would be gentler), they must negotiate either a smaller pool or a higher pre-money. The lesson: <strong>the pool's size and its placement are part of the price, and belong in the same conversation as the valuation, not a footnote after it.</strong></p></div>
 
+<div class="callout"><div class="cl">▸ Worked example</div><p><strong>From the investor's side: ownership target, then a pool carve.</strong> A fund's model says every seed position must secure <strong>15%</strong> to have a shot at returning the fund, and the partner is prepared to write a <strong>£3m</strong> cheque. Notice the causality: the percentage and the cheque are the inputs; the valuation is the output. Rearranging <code>ownership % = investment ÷ post-money</code> gives the price the investor is implicitly proposing:</p>
+<ul>
+<li>Implied post-money = <code>£3m ÷ 0.15 = £20m</code>.</li>
+<li>Implied pre-money = <code>£20m − £3m = £17m</code>.</li>
+</ul>
+<p>So "I need 15% for my £3m" <em>is</em> a £17m-pre term sheet, even though no one ever quoted a valuation. Now the fund adds its standard condition: a <strong>10% post-financing option pool</strong>, created before the money goes in and carved from the pre-money. On a fully-diluted basis the pool is 10% of the £20m company — <code>£2m</code> of shares — and because it sits inside the pre-money, every share of it comes out of the founders, not the investor. The cap table lands here:</p>
+<div class="tblwrap"><table class="dt"><thead><tr><th>Holder</th><th>Fully-diluted stake</th><th>Value at £20m post</th></tr></thead><tbody>
+<tr><td>Investor</td><td>15%</td><td>£3.0m</td></tr>
+<tr><td>Option pool (new)</td><td>10%</td><td>£2.0m</td></tr>
+<tr><td>Founders</td><td>75%</td><td>£15.0m</td></tr>
+<tr><td>Total (post-money)</td><td>100%</td><td>£20.0m</td></tr>
+</tbody></table></div>
+<p>The founders were sold a £17m pre-money, but they walk away owning 75% of a £20m company — <code>£15m</code> of value. That is the <strong>effective (founder) pre-money</strong>: <code>£17m − £2m pool = £15m</code>. The headline overstates what the founders actually keep by the full £2m the pool absorbs. Had the same 10% pool been carved from the <em>post</em>-money instead, it would have diluted the investor too, and the founders' effective valuation would have fallen by less. The takeaway mirrors the deal above from the other chair: <strong>the investor's ownership target sets the price, and the pool's placement quietly cuts it again — a £17m headline that is really £15m to the people signing.</strong></p></div>
+
 <h3>DILUTION TO EXIT: THE ONLY OWNERSHIP THAT PAYS</h3>
 
 <p>The percentage you own today is not the percentage you own when the money is made. Every subsequent round issues new shares and shrinks existing holders — this is <strong>dilution</strong>, and it is inevitable for any company that keeps raising. Fred Wilson's <a href="https://avc.com/2010/10/employee-equity-dilution/">walk-through of dilution</a> shows founders falling from 100% to roughly 42% across a seed and two venture rounds, with the earliest shareholders diluted hardest. The consolation, correctly stated, is that <em>a smaller slice of a much larger pie can be worth far more</em> — which is exactly why the VC method grosses up for the retention ratio. An investor who ignores dilution and prices to their day-one stake will systematically overpay, because the stake that actually cashes out at exit is materially smaller than the one they bought.</p>
@@ -1492,6 +1564,7 @@
 <p>Same company, same £60m, same 1x — but flipping one word ("participating") moves <strong>£11.9m</strong> from the founders and team to the investors. Now push the price down to £30m (a 1x on capital): the £30m in prefs consumes the <em>entire</em> proceeds, Series B and A take their full prefs, and the common column — founders and every employee's options — reads <strong>£0</strong>. A "£30m sale" can be a total wipeout for the people who built the company. This is the mechanism behind headlines where a company "sells for millions" yet the founders get nothing.</p>
 </div>
 
+<figure class="fig"><svg class="chart" viewBox="0 0 640 360" role="img" preserveAspectRatio="xMidYMid meet"><title>£60m exit split</title><desc>How a 60 million pound exit divides between founders and three investor classes under non-participating versus participating preferences.</desc><line class="grid" x1="60" y1="308.0" x2="620" y2="308.0"/><text class="tk" x="52.0" y="312.0" text-anchor="end">£0m</text><line class="grid" x1="60" y1="214.7" x2="620" y2="214.7"/><text class="tk" x="52.0" y="218.7" text-anchor="end">£20m</text><line class="grid" x1="60" y1="121.3" x2="620" y2="121.3"/><text class="tk" x="52.0" y="125.3" text-anchor="end">£40m</text><line class="grid" x1="60" y1="28.0" x2="620" y2="28.0"/><text class="tk" x="52.0" y="32.0" text-anchor="end">£60m</text><rect class="s1" x="121.6" y="181.1" width="156.8" height="126.9"/><text class="val" x="200.0" y="248.5" text-anchor="middle">£27.2m</text><rect class="s2" x="121.6" y="87.7" width="156.8" height="93.3"/><text class="val" x="200.0" y="138.4" text-anchor="middle">£20m</text><rect class="s3" x="121.6" y="48.1" width="156.8" height="39.7"/><text class="val" x="200.0" y="71.9" text-anchor="middle">£8.5m</text><rect class="s4" x="121.6" y="28.0" width="156.8" height="20.1"/><text class="val" x="200.0" y="42.0" text-anchor="middle">£4.3m</text><text class="tk" x="200.0" y="326.0" text-anchor="middle">Non-participating</text><rect class="s1" x="401.6" y="236.6" width="156.8" height="71.4"/><text class="val" x="480.0" y="276.3" text-anchor="middle">£15.3m</text><rect class="s2" x="401.6" y="108.3" width="156.8" height="128.3"/><text class="val" x="480.0" y="176.4" text-anchor="middle">£27.5m</text><rect class="s3" x="401.6" y="48.5" width="156.8" height="59.7"/><text class="val" x="480.0" y="82.4" text-anchor="middle">£12.8m</text><rect class="s4" x="401.6" y="28.0" width="156.8" height="20.5"/><text class="val" x="480.0" y="42.3" text-anchor="middle">£4.4m</text><text class="tk" x="480.0" y="326.0" text-anchor="middle">Participating</text><line class="axis" x1="60" y1="28" x2="60" y2="308"/><line class="axis" x1="60" y1="308" x2="620" y2="308"/><rect class="s1" x="60" y="344" width="11" height="11" rx="2"/><text class="lgd" x="76" y="354">Founders</text><rect class="s2" x="170" y="344" width="11" height="11" rx="2"/><text class="lgd" x="186" y="354">Series B</text><rect class="s3" x="280" y="344" width="11" height="11" rx="2"/><text class="lgd" x="296" y="354">Series A</text><rect class="s4" x="390" y="344" width="11" height="11" rx="2"/><text class="lgd" x="406" y="354">Seed</text></svg><figcaption>The same £60m exit, two preference regimes. Flipping to "participating" moves ~£12m from the founders/team column to the investors.</figcaption></figure>
 <h3>CONVERSION: TAKE THE PREF OR CONVERT TO COMMON</h3>
 
 <p>The non-participating choice — take the preference, or convert to common — has a clean break-even. An investor converts when their ownership percentage of the total proceeds exceeds their preference. In the example, Series B's break-even is £20m ÷ 25% = <strong>£80m</strong>: below an £80m exit it clings to its £20m pref; above it, converting to common is worth more and it drops the preference. The preference is downside insurance that the investor voluntarily discards once the upside is big enough. This is exactly why, in genuine home-run exits, preferences become irrelevant — everyone converts to common and proceeds split by ownership, as intuition would suggest. Preferences only bite in the mediocre and bad outcomes, which is precisely where most of the distribution lives.</p>
@@ -1596,6 +1669,20 @@
 
 <p>A <strong>fund-of-funds</strong> is both an LP (to the underlying VC funds) and a fund (to its own investors). It exists to solve two problems for smaller or less specialised LPs: <strong>diversification</strong> (one commitment buys exposure to 10–20 underlying funds and hundreds of companies) and <strong>access</strong> (an experienced FoF may get into oversubscribed top-tier funds that a small pension never could). The cost is a <strong>second fee layer</strong> — you pay the FoF's fees on top of the underlying funds' 2-and-20, which drags net returns. FoFs justify this only if their manager selection genuinely outperforms. For a new GP, FoFs and government programmes are often the most reachable institutional LPs, because backing emerging managers is part of their stated mandate.</p>
 
+<div class="callout"><div class="cl">▸ Worked example</div><p>How much does that second fee layer actually cost? Follow <strong>£100</strong> of an LP's money through a fund that generates a <strong>3.0x gross</strong> multiple, and compare investing directly against going through a fund-of-funds. To keep it simple, treat management fees as a lifetime total (2% a year for ten years ≈ 20% of committed capital, and 1% a year ≈ 10%), and charge carry on gains above the capital returned.</p>
+<p>Investing <strong>directly</strong> in the underlying fund: the £100 turns into £300 gross; the fund's 2% management fee takes £20, leaving £280; its 20% carry on the £180 of gains above capital takes another £36. The LP nets <strong>£244 — a 2.44x multiple</strong>.</p>
+<p>Now route the same £100 through a <strong>fund-of-funds</strong> charging 1-and-5. The FoF collects that same £244 from the underlying fund, then applies its <em>own</em> layer: a 1% management fee takes £10, leaving £234; a 5% carry on the £134 of gains above capital takes £6.70. The LP nets <strong>£227.30 — a 2.27x multiple</strong>.</p>
+<div class="tblwrap"><table class="dt"><thead><tr><th>Step (per £100 committed)</th><th>Amount</th><th>Running value</th></tr></thead><tbody>
+<tr><td>Gross proceeds from the underlying fund (3.0x)</td><td>+£300.00</td><td>£300.00</td></tr>
+<tr><td>Underlying fund management fee (2% × 10 yrs)</td><td>−£20.00</td><td>£280.00</td></tr>
+<tr><td>Underlying fund carried interest (20% of £180 gain)</td><td>−£36.00</td><td>£244.00</td></tr>
+<tr><td><strong>Net to a direct LP</strong></td><td></td><td><strong>£244.00 (2.44x)</strong></td></tr>
+<tr><td>FoF management fee (1% × 10 yrs)</td><td>−£10.00</td><td>£234.00</td></tr>
+<tr><td>FoF carried interest (5% of £134 gain)</td><td>−£6.70</td><td>£227.30</td></tr>
+<tr><td><strong>Net to the FoF's LP</strong></td><td></td><td><strong>£227.30 (2.27x)</strong></td></tr>
+</tbody></table></div>
+<p>The second fee layer alone costs this LP <strong>£16.70 per £100</strong> — about <strong>7% of the direct net result</strong> — turning a 2.44x into a 2.27x. That gap is exactly the hurdle the FoF's manager selection must clear: to leave its investors better off than a direct commitment, the FoF has to pick funds that outperform the average by more than roughly 0.17x of net multiple. Diversification and access can be worth paying for — but only if the selection edge is real.</p></div>
+
 <h3>THE UK AND EU LP LANDSCAPE</h3>
 
 <p>The European LP base differs from the US in structure and scale, and the differences matter enormously for a UK/EU GP.</p>
@@ -1632,6 +1719,113 @@
 <li><span class="name"><a href="https://www.gov.uk/government/publications/local-government-pension-scheme-asset-pooling/local-government-pension-scheme-asset-pooling">GOV.UK — LGPS asset pooling</a></span><span class="desc">The reform consolidating UK local-authority pensions into large pools with growing private-market mandates.</span></li>
 </ul>
 </template>
+<template id="tpl-glossary">
+<p class="lede">Venture capital runs on a dense private vocabulary — a wall of acronyms that each compress a real mechanic. This sheet gathers the terms used across the handbook in one place, grouped by where they live in the lifecycle. Skim it once, then use it as a lookup.</p>
+
+<h3>The fund</h3>
+<div class="tblwrap"><table class="dt"><thead><tr><th>Term</th><th>What it means</th></tr></thead><tbody>
+<tr><td>VC</td><td>Venture capital — investing institutional money into high-growth private startups in exchange for equity.</td></tr>
+<tr><td>LP — Limited Partner</td><td>The investor <em>in</em> a fund (pension, endowment, family office, fund-of-funds). Supplies ~98–99% of the capital; passive, with liability capped at what it commits.</td></tr>
+<tr><td>GP — General Partner</td><td>The manager who runs the fund: sources, invests, sits on boards, exits. Earns the fee and the carry.</td></tr>
+<tr><td>LPA — Limited Partnership Agreement</td><td>The contract governing the fund — fees, carry, term, waterfall, key-person and reporting rules.</td></tr>
+<tr><td>GP commit</td><td>The GP's own money invested in the fund (historically ~1–2%) — "skin in the game" aligning GP and LP.</td></tr>
+<tr><td>Committed vs called (paid-in) capital</td><td>Committed = the LP's total promise. Called / paid-in = what has actually been drawn down so far.</td></tr>
+<tr><td>Capital call / drawdown</td><td>The GP's demand that LPs wire a portion of their commitment, usually within ~10 business days.</td></tr>
+<tr><td>Vintage (year)</td><td>The year a fund began investing — the basis for benchmarking it against peer funds.</td></tr>
+<tr><td>Dry powder</td><td>Committed capital not yet deployed.</td></tr>
+<tr><td>Recycling</td><td>Reinvesting early proceeds/fees instead of distributing them, so more than ~84% of the fund reaches companies.</td></tr>
+<tr><td>FoF — Fund-of-funds</td><td>A fund that invests in other funds — diversification and access, at the cost of a second fee layer.</td></tr>
+<tr><td>SPV — Special Purpose Vehicle</td><td>A one-off entity pooling investors for a single deal.</td></tr>
+<tr><td>VCT — Venture Capital Trust</td><td>A UK listed, tax-advantaged fund vehicle for retail investors in small companies.</td></tr>
+<tr><td>LPAC — LP Advisory Committee</td><td>A subset of LPs who vote on conflicts and valuation matters.</td></tr>
+<tr><td>Side letter / MFN</td><td>A bilateral agreement giving a specific LP bespoke terms; a most-favoured-nation clause lets them claim any better term given to another LP.</td></tr>
+</tbody></table></div>
+
+<h3>Fees &amp; returns</h3>
+<div class="tblwrap"><table class="dt"><thead><tr><th>Term</th><th>What it means</th></tr></thead><tbody>
+<tr><td>"2 and 20"</td><td>The classic fee model: ~2% annual management fee + 20% carried interest.</td></tr>
+<tr><td>Management fee</td><td>Annual fee (~2% of committed capital) that funds the firm's operations; usually steps down over time.</td></tr>
+<tr><td>Carried interest (carry)</td><td>The GP's share of profits (~20%), paid only after LPs get their capital back (and any hurdle).</td></tr>
+<tr><td>Hurdle rate / preferred return</td><td>A minimum annual return (often 8%) LPs must receive before the GP earns carry. Common in PE; often absent in early-stage VC.</td></tr>
+<tr><td>Waterfall</td><td>The order in which exit proceeds are distributed: return of capital → hurdle → GP catch-up → 80/20 split.</td></tr>
+<tr><td>IRR — Internal Rate of Return</td><td>The annualised, timing-sensitive return. Flatters early markups and is gameable via timing; treat with suspicion.</td></tr>
+<tr><td>MOIC — Multiple on Invested Capital</td><td>Total value ÷ capital invested into deals. Often quoted per deal, gross of fees.</td></tr>
+<tr><td>TVPI — Total Value to Paid-In</td><td>(Distributions + residual NAV) ÷ paid-in. Total value, realised + paper. TVPI = DPI + RVPI.</td></tr>
+<tr><td>DPI — Distributions to Paid-In</td><td>Cash actually returned ÷ paid-in. The honest, un-spinnable cash-on-cash metric.</td></tr>
+<tr><td>RVPI — Residual Value to Paid-In</td><td>Current NAV ÷ paid-in — the unrealised, still-on-paper half.</td></tr>
+<tr><td>NAV — Net Asset Value</td><td>The fund's own estimate of what its still-held positions are worth today.</td></tr>
+<tr><td>PME — Public Market Equivalent</td><td>A benchmark comparing fund cash flows against a public index (did it beat the S&amp;P 500?).</td></tr>
+<tr><td>J-curve</td><td>The shape of fund value over time: negative early (fees + write-downs), rising later as winners exit.</td></tr>
+<tr><td>Gross vs net</td><td>Gross = the investments' performance; net = what the LP receives after fees and carry.</td></tr>
+<tr><td>Power law</td><td>The distribution of VC returns: a few extreme winners dominate, most investments lose money.</td></tr>
+<tr><td>Fund returner</td><td>A single investment whose proceeds equal or exceed the entire fund.</td></tr>
+</tbody></table></div>
+
+<h3>Rounds &amp; instruments</h3>
+<div class="tblwrap"><table class="dt"><thead><tr><th>Term</th><th>What it means</th></tr></thead><tbody>
+<tr><td>Pre-seed / seed / Series A, B, C…</td><td>Successive financing rounds, each priced higher if milestones are hit; letters denote the share class issued.</td></tr>
+<tr><td>Pre-money / post-money</td><td>Company value before / after the new investment. Post = pre + cheque. Ownership = cheque ÷ post-money.</td></tr>
+<tr><td>SAFE — Simple Agreement for Future Equity</td><td>A YC instrument: cash now for shares later, no debt, no maturity. Post-money SAFEs fix the holder's % at signing.</td></tr>
+<tr><td>ASA — Advance Subscription Agreement</td><td>The UK, SEIS/EIS-compatible deferred-equity instrument: irreversible, converts within ≤6 months, no interest.</td></tr>
+<tr><td>CLN / convertible note</td><td>A loan that converts to equity at the next round; carries interest and a maturity date (unlike a SAFE).</td></tr>
+<tr><td>Valuation cap</td><td>A ceiling on the valuation at which a SAFE/ASA converts — rewards early investors when the round prices higher.</td></tr>
+<tr><td>Discount</td><td>A percentage reduction (10–20%) off the round price at which a SAFE/ASA converts.</td></tr>
+<tr><td>Pro-rata rights</td><td>The right (not obligation) to invest in future rounds to maintain ownership %. UK: pre-emption rights.</td></tr>
+<tr><td>ESOP / option pool</td><td>Employee Share Option Pool — equity reserved for hires (typically 10–15%), usually carved from the pre-money.</td></tr>
+<tr><td>SEIS — Seed Enterprise Investment Scheme</td><td>UK relief: 50% income-tax relief on up to £200k/yr into very early companies (raising up to £250k).</td></tr>
+<tr><td>EIS — Enterprise Investment Scheme</td><td>UK relief: 30% income-tax relief on up to £1m/yr into larger early-stage raises (up to £10m/yr per company).</td></tr>
+<tr><td>ARR / MRR</td><td>Annual / Monthly Recurring Revenue — the standard subscription-revenue measures.</td></tr>
+<tr><td>Burn / runway</td><td>Burn = net monthly cash consumed; runway = months of cash left at that burn.</td></tr>
+</tbody></table></div>
+
+<h3>Cap table &amp; term sheet</h3>
+<div class="tblwrap"><table class="dt"><thead><tr><th>Term</th><th>What it means</th></tr></thead><tbody>
+<tr><td>Cap table</td><td>The ledger of who owns what — every security issued and its holder.</td></tr>
+<tr><td>Fully-diluted (FD)</td><td>Issued shares + everything that could become a share (whole option pool, SAFEs, notes, warrants). The denominator investors price against.</td></tr>
+<tr><td>Dilution</td><td>The fall in ownership % as new shares are issued — inevitable, and fine if valuation rises faster.</td></tr>
+<tr><td>Down round</td><td>A round priced lower than the previous one — dilutive and often triggers anti-dilution.</td></tr>
+<tr><td>Liquidation preference</td><td>Preferred holders' right to be paid before common at exit. "1×" = money back first; a multiple pays more.</td></tr>
+<tr><td>Participating vs non-participating</td><td>Non-part: take the preference <em>or</em> convert to common. Participating ("double-dip"): take the preference <em>and</em> share the rest.</td></tr>
+<tr><td>Anti-dilution</td><td>Protects an investor's price in a down round. Full ratchet (harsh) vs broad-based weighted average (market standard).</td></tr>
+<tr><td>Drag-along / tag-along</td><td>Drag: a majority can force the minority to sell. Tag: the minority can join a major holder's sale on the same terms.</td></tr>
+<tr><td>Protective provisions</td><td>Investor veto rights over key actions (selling the company, new rounds, changing share rights).</td></tr>
+<tr><td>No-shop / exclusivity</td><td>A binding clause barring the founder from shopping the round while the lead completes diligence.</td></tr>
+<tr><td>Vesting (cliff; single/double trigger)</td><td>Founders/employees earn shares over time (typically 4 years, 1-year cliff). Acceleration on a sale (single) or sale + termination (double).</td></tr>
+</tbody></table></div>
+
+<h3>Sourcing, diligence &amp; exits</h3>
+<div class="tblwrap"><table class="dt"><thead><tr><th>Term</th><th>What it means</th></tr></thead><tbody>
+<tr><td>Deal flow</td><td>The stream of investable opportunities reaching a firm — its volume, quality, and velocity.</td></tr>
+<tr><td>Proprietary deal flow</td><td>The (often overstated) claim of seeing good companies before competitors; really earned early access + trust.</td></tr>
+<tr><td>TAM / SAM / SOM</td><td>Total / Serviceable / Obtainable market — nested measures of market size.</td></tr>
+<tr><td>CAC — Customer Acquisition Cost</td><td>Fully-loaded cost to win one customer.</td></tr>
+<tr><td>LTV — Lifetime Value</td><td>Gross-margin profit a customer generates before churning. Healthy LTV:CAC is ≥ ~3:1.</td></tr>
+<tr><td>CAC payback</td><td>Months of margin to recover CAC; under ~12 months is the rough benchmark.</td></tr>
+<tr><td>NRR — Net Revenue Retention</td><td>Revenue from existing customers over time (expansion − churn). Above 100% means the base compounds.</td></tr>
+<tr><td>Cohort analysis</td><td>Grouping customers by join date to see whether they stay — the check a topline growth number hides.</td></tr>
+<tr><td>Data room</td><td>The permissioned repository of documents an investor reviews during diligence.</td></tr>
+<tr><td>M&amp;A</td><td>Merger &amp; acquisition — the most common exit; a strategic or financial buyer purchases the company.</td></tr>
+<tr><td>IPO — Initial Public Offering</td><td>Listing shares on a public exchange. Rare, headline-grabbing; insiders face a post-listing lock-up.</td></tr>
+<tr><td>S-1</td><td>The US SEC registration document filed ahead of an IPO.</td></tr>
+<tr><td>Secondary</td><td>Sale of <em>existing</em> shares (not new ones) for liquidity while the company stays private.</td></tr>
+<tr><td>Acquihire</td><td>An acquisition made mainly for the team; the product is usually wound down.</td></tr>
+<tr><td>Earnout</td><td>Deferred acquisition consideration, paid only if post-deal targets are met.</td></tr>
+</tbody></table></div>
+
+<h3>People &amp; bodies</h3>
+<div class="tblwrap"><table class="dt"><thead><tr><th>Term</th><th>What it means</th></tr></thead><tbody>
+<tr><td>Angel</td><td>A wealthy individual investing their own money, typically at the earliest stages.</td></tr>
+<tr><td>Scout</td><td>An operator given small cheques by a fund to spot deals in their niche.</td></tr>
+<tr><td>Crossover fund</td><td>A fund investing in both late-stage private and public equities.</td></tr>
+<tr><td>SWF — Sovereign Wealth Fund</td><td>A state-owned investment vehicle; very large, long-horizon LP.</td></tr>
+<tr><td>YC — Y Combinator</td><td>The dominant startup accelerator; author of the SAFE.</td></tr>
+<tr><td>NVCA</td><td>National Venture Capital Association (US) — publisher of the model legal documents.</td></tr>
+<tr><td>BVCA / UK Private Capital</td><td>The UK private equity &amp; venture trade body — model documents, data, standards.</td></tr>
+<tr><td>ILPA</td><td>Institutional Limited Partners Association — LP-side reporting and LPA standards.</td></tr>
+<tr><td>EIF — European Investment Fund</td><td>The pan-European cornerstone LP for venture funds.</td></tr>
+<tr><td>British Business Bank</td><td>The UK government-owned economic-development bank; a cornerstone LP in UK venture (via British Patient Capital).</td></tr>
+</tbody></table></div>
+</template>
 
 <script>
   var phases = [
@@ -1656,9 +1850,11 @@
     "lp-world":              {t:"The LP world"}
   };
 
+  var refs = { "glossary": {t:"Glossary & acronyms"} };
+
   var topicOrder = [];
   phases.forEach(function(p){ p.keys.forEach(function(k){ topicOrder.push(k); }); });
-  var order = ["start"].concat(topicOrder);
+  var order = ["start"].concat(topicOrder).concat(Object.keys(refs));
 
   function phaseOf(key){
     return phases.filter(function(p){ return p.keys.indexOf(key)!==-1; })[0];
@@ -1669,6 +1865,7 @@
   // ---- render helpers ----
   function labelOf(k){
     if(k==="start") return {s:"Overview", t:"Overview"};
+    if(refs[k]) return {s:"Reference", t:refs[k].t};
     return {s:phaseOf(k).name, t:topics[k].t};
   }
   function pager(k){
@@ -1714,6 +1911,16 @@
       + '</div>';
   }
 
+  function refPane(key){
+    var tpl = document.getElementById("tpl-"+key);
+    return '<div class="pane">'
+      + '<p class="eyebrow">Reference</p>'
+      + '<h2 class="title">'+refs[key].t+'</h2>'
+      + (tpl ? tpl.innerHTML : '')
+      + pager(key)
+      + '</div>';
+  }
+
   // ---- state / routing ----
   var visited = {};
   var railEl = document.getElementById("rail");
@@ -1737,6 +1944,7 @@
 
   function render(key){
     if(key==="start") panel.innerHTML = startPane();
+    else if(refs[key]) panel.innerHTML = refPane(key);
     else panel.innerHTML = chapterPane(key);
 
     if(key!=="start") visited[key]=true;
