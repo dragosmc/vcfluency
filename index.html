@@ -257,7 +257,11 @@
     }
     .rail{position:static;height:auto;width:100%;flex:none;border-right:none;
       border-bottom:1px solid var(--line);display:none;padding:18px 20px 26px;}
-    .rail.open{display:block;}
+    .rail.open{
+      display:block;position:fixed;inset:0;z-index:25;
+      overflow-y:auto;background:var(--bg);border-bottom:none;
+      padding:66px 22px 48px;
+    }
     .rail .masthead{display:none;}
     main{padding:28px 20px 80px;}
     .phasegrid{grid-template-columns:1fr;}
