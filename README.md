@@ -47,4 +47,4 @@ DNS propagation takes minutes to a few hours. Once the custom domain verifies in
 
 - **OG image:** Open Graph and Twitter meta tags are set, but no social-preview image is included yet. Add an `og.png` (1200×630) at the repo root and reference it with `<meta property="og:image" content="https://vcfluency.com/og.png">` for rich link previews.
 - Keep it a static site — no framework unless there's a clear reason.
-- No analytics or trackers have been added.
+- **Analytics:** Cloudflare Web Analytics (a cookieless, privacy-first JS beacon) is loaded before `</body>`. It sets no cookies and stores no per-visitor identifiers, so no cookie-consent banner is required. It is the only third-party request besides Google Fonts.
